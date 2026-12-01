@@ -3,6 +3,8 @@ title: "Bhutan"
 created: 2026-06-19
 updated: 2026-06-19
 status: seed
+tags:
+  - caving
 region: "[[Asia]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/asia/bhutan
 catalog-type: "region"

@@ -3,6 +3,8 @@ title: "Solomon Islands"
 created: 2026-06-19
 updated: 2026-06-19
 status: seed
+tags:
+  - caving
 region: "[[Oceania]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/pacific/solomon-islands
 catalog-type: "region"

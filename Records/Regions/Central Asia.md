@@ -1,6 +1,8 @@
 ---
 region: "[[Asia]]"
 title: "Central Asia"
+created: 2026-10-27
+updated: 2026-12-01
 status: seed
 tags:
   - caving

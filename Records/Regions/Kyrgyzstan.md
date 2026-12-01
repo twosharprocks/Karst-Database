@@ -3,6 +3,8 @@ title: "Kyrgyzstan"
 created: 2026-06-19
 updated: 2026-06-19
 status: seed
+tags:
+  - caving
 region: "[[Central Asia]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/asia/kyrgyz-republic
 catalog-type: "region"

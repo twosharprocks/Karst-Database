@@ -3,6 +3,8 @@ title: "Minamidaito (South Daito)"
 created: 2026-06-19
 updated: 2026-06-28
 status: seed
+tags:
+  - caving
 region: "[[Okinawa]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/asia/japan
 catalog-type: "region"

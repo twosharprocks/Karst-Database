@@ -3,6 +3,8 @@ title: West Timor
 created: 2026-06-19
 updated: 2026-10-22
 status: seed
+tags:
+  - caving
 region: "[[Indonesia]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/asia/indonesia
 catalog-type: region

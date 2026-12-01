@@ -3,6 +3,8 @@ title: "Pacific North-West"
 created: 2026-06-19
 updated: 2026-06-19
 status: seed
+tags:
+  - caving
 region: "[[United States]]"
 catalog-type: "region"
 ---

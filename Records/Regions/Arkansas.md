@@ -3,6 +3,8 @@ title: "Arkansas"
 created: 2026-06-19
 updated: 2026-06-19
 status: seed
+tags:
+  - caving
 region: "[[United States]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/americas/united-states-america
 catalog-type: "region"

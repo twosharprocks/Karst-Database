@@ -3,6 +3,8 @@ title: "Cyprus"
 created: 2026-06-19
 updated: 2026-06-19
 status: seed
+tags:
+  - caving
 region: "[[Europe]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/cyprus
 catalog-type: "region"

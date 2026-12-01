@@ -3,6 +3,8 @@ title: "Seychelles"
 created: 2026-06-19
 updated: 2026-06-19
 status: seed
+tags:
+  - caving
 region: "[[Africa]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/africa/seychelles
 catalog-type: "region"
