@@ -23,4 +23,4 @@ Yemen is a parent region used to organise cave notes. More specific administrati
 
 # References
 
-- [Cave Regions](https://github.com/twosharprocks/digitalgarden/blob/0fb1180950c91c217348506dff0bd6e1e087ea87/content/posts/Cave%20Regions.md)
+- [Cave Regions](https://github.com/twosharprocks/digitalgarden/blob/b68068d705e862ef7512b5b1ae70323b619b7843/content/posts/Cave%20Regions.md)
