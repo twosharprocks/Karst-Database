@@ -1,7 +1,7 @@
 ---
 title: "Bakers Cave - 5L285"
 created: 2025-04-23
-updated: 2026-10-13
+updated: 2026-12-10
 status: seed
 tags:
   - caving
@@ -68,10 +68,7 @@ The instrument panel is located on the left-hand side wall next to the office. T
 Let me know if you'd like this formatted for signage, briefing sheets, or digital distribution.
 
 ## Survey
-TML Data: Bakers.tml
-KML Survey: Baker's Cave
-
-- [site - 04f3fc3a-b57547cc](../../Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/KML_Data/Baker%27s%20Cave.kml)
+TML Data: [Bakers](../../Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/MNemo_Data/Bakers.tml)
 
 # Source notes
 

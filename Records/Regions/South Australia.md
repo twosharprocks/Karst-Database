@@ -17,6 +17,8 @@ catalog-type: "region"
 
 # Caves
 
+- [5L0153 - Fowlyard Cave](../South%20Australia/5L0153%20-%20Fowlyard%20Cave.md)
+- [5L026-27 - Five Corners Cave](../South%20Australia/5L026-27%20-%20Five%20Corners%20Cave.md)
 - [9 Gwendoline Street](../South%20Australia/9%20Gwendoline%20Street.md)
 - [A18](../South%20Australia/A18.md)
 - [Backyard Cave](../South%20Australia/Backyard%20Cave.md)
@@ -150,13 +152,11 @@ catalog-type: "region"
 - [Fenced Trees (Walnut Cave-)](../South%20Australia/Fenced%20Trees%20%28Walnut%20Cave-%29.md)
 - [Fifty Four Foot Pond - Mismark-](../South%20Australia/Fifty%20Four%20Foot%20Pond%20-%20Mismark-.md)
 - [Fire-Escape Cave - Location TBC](../South%20Australia/Fire-Escape%20Cave%20-%20Location%20TBC.md)
-- [Five Corners Cave](../South%20Australia/Five%20Corners%20Cave.md)
 - [Forest Clearing](../South%20Australia/Forest%20Clearing.md)
 - [Forest Clearing - 647de08c](../South%20Australia/Forest%20Clearing%20-%20647de08c.md)
 - [Forest Clearing - ad115724](../South%20Australia/Forest%20Clearing%20-%20ad115724.md)
 - [Forest Clearing - bb810b92](../South%20Australia/Forest%20Clearing%20-%20bb810b92.md)
 - [Forest Fossil Cave](../South%20Australia/Forest%20Fossil%20Cave.md)
-- [Fowlyard Cave](../South%20Australia/Fowlyard%20Cave.md)
 - [Frosted Floor Cave](../South%20Australia/Frosted%20Floor%20Cave.md)
 - [George Varcoe Cave - Location TBC](../South%20Australia/George%20Varcoe%20Cave%20-%20Location%20TBC.md)
 - [Giant's Cave](../South%20Australia/Giant%27s%20Cave.md)

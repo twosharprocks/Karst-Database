@@ -1,7 +1,7 @@
 ---
 title: "Mount Gambier - Lower South East"
 created: 2026-06-19
-updated: 2026-10-19
+updated: 2026-12-10
 status: seed
 tags:
   - caving
