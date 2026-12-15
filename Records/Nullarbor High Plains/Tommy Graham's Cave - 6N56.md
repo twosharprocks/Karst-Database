@@ -53,7 +53,6 @@ N56-CEG8105 (in prep)
 - **https://www.youtube.com/watch?v=-8EcYqws7Nk:** Youtube video showing entrance and blue water
 
 ## Images
-- [Tommy Grahams Cave - 6N-56](../../Assets/792042d6914bbab67481b0d8df4645470f8f4b82095144512c4b4c41dfd25e45.jpg)
 - [Tommy Graham's Entrance - Image 02](../../Assets/e3c74a6c243d13bf83ea82912b7147cc0a826390ea870a08221b6b2a2a65704e.jpg)
 - [Tommy Graham's Entrance - 6N-56](../../Assets/792042d6914bbab67481b0d8df4645470f8f4b82095144512c4b4c41dfd25e45.jpg)
 - [Tommy Graham's Entrance - Image 01](../../Assets/bb24d62ab37dbe218c701101da2716184ad0da070ec1fed72c0eac2b0ac0ea7c.jpg)

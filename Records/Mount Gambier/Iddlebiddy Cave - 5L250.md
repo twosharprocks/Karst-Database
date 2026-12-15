@@ -58,7 +58,7 @@ The entrance is via a locked hatch that opens to reveal a solution tube about 8m
 
 # Maps
 
-5L250 - Iddlebiddy - Will Passos (Dec 2023).pdf
+[5L250 - Iddlebiddy survey by Will Passos (Dec 2023)](../../Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/5L250%20-%20Iddlebiddy%20-%20Will%20Passos%20%28Dec%202023%29.pdf)
 
 ## Survey
 TML Data: Iddlebiddy.tml

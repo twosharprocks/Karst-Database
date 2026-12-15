@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Mudhole.kml</name>
+	<Style id="LineColor14000">
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>2</width>
+		</LineStyle>
+	</Style>
+	<StyleMap id="LineColor15000">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#LineColor14000</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#LineColor160000</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="LineColor160000">
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>2</width>
+		</LineStyle>
+	</Style>
+	<Folder>
+		<name>Survey - Mudhole</name>
+		<Style id="LineColor">
+			<LineStyle>
+				<color>ff0000ff</color>
+				<width>2</width>
+			</LineStyle>
+		</Style>
+		<Placemark>
+			<name>Mudhole</name>
+			<styleUrl>#LineColor15000</styleUrl>
+			<LineString>
+				<coordinates>
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark>
+			<name>Mudhole</name>
+			<styleUrl>#LineColor15000</styleUrl>
+			<LineString>
+				<coordinates>
+					140.548435,-37.751267,-0 140.548435,-37.751267,-0 140.5483761931586,-37.75124575648932,-5.89 140.5483659718552,-37.7512216661226,-9.94 140.5483633825624,-37.75116701502973,-13.95 140.5483522011224,-37.75114724664017,-16.39 140.5483137082194,-37.75109187408837,-19.05 140.5483088488094,-37.75109920654214,-20.87 
+				</coordinates>
+			</LineString>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>
