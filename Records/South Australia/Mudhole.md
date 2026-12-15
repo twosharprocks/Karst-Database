@@ -42,7 +42,7 @@ access_and_warnings: "Forestry"
 [Mudhole](../../Assets/abc65d09c726c94a4d944e86a20499d19574b37bb1897cf5c5d8381bba1595f4.kml)
 
 ## Images
-- [L0097 - Mudhole - Image 01](../../Assets/ea3ca055469cbc480f3b0d4d97670d6bdddd53d788dc71c1824c0fae5045aead.jpg)
+- [L0097 - Mudhole - Image 01](../../Assets/120e9f975d60c20ea64499f5a7c577fc45f9f6305757f78122471403f54b9013.jpg)
 - [L0097 - Mudhole - Image 02](../../Assets/65362031aefd605c9023f5069d5d14f0e7324e263025c3d6dd4e678283e40f99.jpg)
 
 # Source notes
