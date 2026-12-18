@@ -24,4 +24,4 @@ Uruguay is a parent region used to organise cave notes. More specific administra
 
 # References
 
-- [Cave Regions](https://github.com/twosharprocks/digitalgarden/blob/99f85289a80cb9d968d043b7c3dcd0d3e3274604/content/posts/Cave%20Regions.md)
+- [Cave Regions](https://github.com/twosharprocks/digitalgarden/blob/09853c2b78e3f7cd966e04e70a5312293565b532/content/posts/Cave%20Regions.md)
