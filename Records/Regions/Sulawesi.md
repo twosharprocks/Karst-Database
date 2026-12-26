@@ -1,7 +1,7 @@
 ---
 title: "Sulawesi"
 created: 2026-06-19
-updated: 2026-10-31
+updated: 2026-12-23
 status: seed
 tags:
   - caving
@@ -93,7 +93,7 @@ catalog-type: "region"
 
 # Cave Notes
 
-Sulawesi - Indonesia is listed under [Oceania](Oceania.md) in [Cave Regions](https://github.com/twosharprocks/digitalgarden/blob/09853c2b78e3f7cd966e04e70a5312293565b532/content/posts/Cave%20Regions.md).
+Sulawesi - Indonesia is listed under [Oceania](Oceania.md) in [Cave Regions](Cave%20Regions.md).
 
 # About
 
@@ -101,6 +101,10 @@ Sulawesi - Indonesia is listed under [Oceania](Oceania.md) in [Cave Regions](htt
 - Water temp: 25-28 degrees (comfortable in a wetsuit)
 - Newer caves: Percolation ongoing (reduced vis on return)
 - Highly diverse caves: long/shallow, deep/decompression, sumps
+
+# Banggai Islands
+- [Membanggai Travel](https://www.facebook.com/groups/sulawesitourism/permalink/1149335854146198/)
+- 
 
 # Kolaka (South East Sulawesi)
 - [Danau Biru](https://maps.app.goo.gl/kn3CNMFfJMthdch26)

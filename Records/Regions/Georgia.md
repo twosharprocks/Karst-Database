@@ -1,7 +1,7 @@
 ---
 title: "Georgia"
 created: 2026-06-19
-updated: 2026-09-11
+updated: 2026-12-23
 status: seed
 tags:
   - caving
@@ -41,3 +41,4 @@ Sataplia and [Tskaltubo](https://en.wikipedia.org/wiki/Tsqaltubo) Karst
 
 - [Source](https://en.wikipedia.org/wiki/Tsqaltubo)
 - [Source](https://www.instagram.com/caving_georgia/?hl=en)
+- [Speleo Club - EGRSI](https://www.facebook.com/CLUBEGRISI)

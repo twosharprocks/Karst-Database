@@ -1,7 +1,7 @@
 ---
 title: "United States"
 created: 2026-06-18
-updated: 2026-10-31
+updated: 2026-12-23
 status: seed
 tags:
   - expeditions
@@ -44,3 +44,4 @@ catalog-type: "region"
 - [Welch Spring](../United%20States/Welch%20Spring.md)
 # Misc
 - [Morton Salt (Ohio) - Google Maps](https://maps.app.goo.gl/Jvs3qEgacuthAK4BA) - Underground Salt mine now flooding with water?
+- [Groundwater Academy - Free eBooks](https://groundwateracademy.org/books/)

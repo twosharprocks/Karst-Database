@@ -1,7 +1,7 @@
 ---
 title: "Thailand"
 created: 2026-06-19
-updated: 2026-09-11
+updated: 2026-12-23
 status: seed
 tags:
   - caving
@@ -21,6 +21,7 @@ No records are included in this section of the prepared update.
 - [Bat Cave - 89b378de](../Thailand/Bat%20Cave%20-%2089b378de.md)
 - [Boh Yah Mines](../Thailand/Boh%20Yah%20Mines.md)
 - [Khao Sok](../Thailand/Khao%20Sok.md)
+- [Klang Cave](../Thailand/Klang%20Cave.md)
 - [Long Cave](../Thailand/Long%20Cave.md)
 - [Sre Keow](../Thailand/Sre%20Keow.md)
 - [Tham Din Pieng cave](../Thailand/Tham%20Din%20Pieng%20cave.md)
@@ -72,8 +73,9 @@ Sakon Nakhon Province (Isan)
 - **Krabi Province (Ao Luk, Phang Nga)** – Extensive karst, known for submerged and semi-submerged cave systems. Popular with tech divers.
 	- Tham Lumphor / Nong Tao karst area (8.381, 98.736)
 		- _Tham Nong Tao / Turtle Swamp Cave_.
-		- ![Thailand - Tham Nong Tao.jpg (Water)](../../Assets/99e323269c49a08e2f0eb8f3d0ee4abd56cd5fd1498b7d11ffe2978af4d76af7.jpg)
+		![Thailand - Tham Nong Tao.jpg (Water)](../../Assets/99e323269c49a08e2f0eb8f3d0ee4abd56cd5fd1498b7d11ffe2978af4d76af7.jpg)
 	- Tham Sra Kaeo (8.168790, 98.807632)
+	- [Klang Cave](../Thailand/Klang%20Cave.md)
 - **Trang Province** – Bordering Malaysia, these areas include deep limestone formations with limited but promising cave exploration potential.
 - **Chiang Mai/Chiang Rai** (Northern Thailand) – Contains dry karst systems, some caves may include sumps, but most exploration is land-based.
 

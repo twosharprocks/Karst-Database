@@ -1,7 +1,7 @@
 ---
 title: "Brazil"
 created: 2026-06-19
-updated: 2026-09-11
+updated: 2026-12-24
 status: seed
 tags:
   - caving
@@ -49,3 +49,10 @@ Contact Joffer Fernandes - d'Iraquara region
 # Source notes
 
 SBAE Mapping - https://www.facebook.com/gabriel.hez.54/posts/pfbid02S26UKjGh8tUZd7SFHtRkoT3gZBkgFe96xADZc4kHi7SgbGCaTiEtH91ZSrXwECD1l
+
+Terra Ronca Expedition with [Wolff Diving (Tulum)](https://wolffdiving.com/)
+-
+
+# References
+
+- [Instagram Post](https://www.instagram.com/p/DYaEMQ3RodJ0o1f-F-bPS3lbl5vF1ZeBSjRq6g0/)

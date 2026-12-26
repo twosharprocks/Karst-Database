@@ -35,4 +35,4 @@ Australia is a parent region used to organise cave notes. More specific administ
 
 # References
 
-- [Cave Regions](https://github.com/twosharprocks/digitalgarden/blob/09853c2b78e3f7cd966e04e70a5312293565b532/content/posts/Cave%20Regions.md)
+- [Cave Regions](Cave%20Regions.md)
