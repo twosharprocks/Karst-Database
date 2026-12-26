@@ -1,28 +1,58 @@
 ---
 title: "Beacon Woods - Smokehouse Pond"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Pasco County"
+address: "7520, Fairlawn Dr, Pasco County, Florida, USA, 34667"
 latitude: 28.347767999999974
 longitude: -82.689122
-suburb: "Pasco County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/94a428ea-cb2b-4fba-8006-05e366cb5f24.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "0 m"
-address: "7520, Fairlawn Dr, Pasco County, Florida, USA, 34667"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/94a428ea-cb2b-4fba-8006-05e366cb5f24.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Beacon Woods - Smokehouse Pond
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Pasco County
+- **Address:** 7520, Fairlawn Dr, Pasco County, Florida, USA, 34667
+- **Latitude:** 28.347768
+- **Longitude:** -82.689122
+- **Altitude:** 0 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 The Beacon Woods cave system was connected to [Wayne's World](Wayne%27s%20World.md)  (School Sink) in June 2002 by the South East Exploration Team (S.E.E. Team).  This created  a system with about 60,000 linear feet of explored passage.  The system has been on-and-off  explored for almost 30 years starting in the late 1970's.  Currently the system is closed  to the public.  In order to get permission to dive the system you must first contact the  Beacon Woods Civic Association.  The Beacon Woods system consists of at least 6 windows.  The southern most being Round Sink  and the northern most being Smokehouse Pond.   In the past, most dives were staged out of Round Sink.  There is a pretty good deco trapeze  from 10' to 40' and deco ladder of sorts from 50' to 90'.  Be careful as these can get  pretty tangled up with the debris in the sink.  Looking at the overview map  from Coastal Karst Foundation, you  can see that most of the Beacon Woods system is east of US-19 and north of SR-52 in  Bayonet Point, FL.

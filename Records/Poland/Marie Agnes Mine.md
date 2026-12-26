@@ -1,38 +1,91 @@
 ---
 title: "Marie Agnes Mine"
-created: 2023-08-13
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Mine"
-latitude: 50.776122999999984
-longitude: 16.444564000000014
-state: "Lower Silesian Voivodeship"
-suburb: "Świdnica County"
 aliases:
   - "Sztolnia Marie-Agnes"
 region: "[[Poland]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/7c8b80cb-244e-4b1a-aede-295476fb2738.html"
-catalog-type: "cave"
-altitude: "294 m"
+state: "Lower Silesian Voivodeship"
+suburb: "Świdnica County"
 address: "Równoległa doroga, Świdnica County, Lower Silesian Voivodeship, POL, 58"
-source: "GoogleMaps"
-cave_rating: "Advanced"
+latitude: 50.776122999999984
+longitude: 16.444564000000014
+altitude: "294 m"
 vertical_access: "No"
 exploration_potential: "Low"
+goes_to_water: "Yes"
+rating: TDI Full Cave
+cave_rating: "Advanced"
 tourism_potential: "Low"
 disabled_access_potential: "Low"
-goes_to_water: "Yes"
+source: "GoogleMaps"
+cavedb: "https://app.cavedb.net/share/7c8b80cb-244e-4b1a-aede-295476fb2738.html"
+tags:
+  - caving
+status: seed
+created: 2023-08-13
+updated: 2026-10-13
 ---
 
-# About
+# Marie Agnes Mine
+
+## Overview
 
 Max Depth 11m
 Three levels (two flooded)
 
-# Additional Notes
+## Details
+
+### Identification
+
+- **Feature type:** Mine
+- **Aliases:** Sztolnia Marie-Agnes
+
+### Location
+
+- **Region:** Poland
+- **State:** Lower Silesian Voivodeship
+- **Suburb:** Świdnica County
+- **Address:** Równoległa doroga, Świdnica County, Lower Silesian Voivodeship, POL, 58
+- **Latitude:** 50.776123
+- **Longitude:** 16.444564
+- **Altitude:** 294 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** Low
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+
+### Amenities
+
+- **Tourism potential:** Low
+- **Disabled access potential:** Low
+
+### Sources and verification
+
+- **Source:** GoogleMaps
+
+## Maps
+
+- [Marie Agnes Mine - home-section-2](../../Assets/1bbeae30f2bc8a26462ac1b2f676edcee8e901d65a49827e77f1440c4c73aeaf.jpg)
+- [Marie Agnes Mine - home-section-1](../../Assets/bd0915a85c84abcc7d736c65ad71f9a69fe3ef22db3c8512a38031bf30bed829.jpg)
+
+## Images
+
+- [Marie Agnes Mine - Plan001-p-1080](../../Assets/3eaeedf5485fecf46f5a4104e5c3fa29c1c00dec05cd6c6d68ec16000958d511.png)
+- [Marie Agnes Mine - home-section-2](../../Assets/1bbeae30f2bc8a26462ac1b2f676edcee8e901d65a49827e77f1440c4c73aeaf.jpg)
+- [Marie Agnes Mine - home-section-1](../../Assets/bd0915a85c84abcc7d736c65ad71f9a69fe3ef22db3c8512a38031bf30bed829.jpg)
+
+## Notes
 
 - **Marie-Agnes Project:** https://themarieagnesproject.com/
 
@@ -54,18 +107,7 @@ Now it’s time for the right-side corridor.  Start by diving into the lower one
 ‍Enjoy and safe dives!
 - **Facebook Group:** https://www.facebook.com/groups/710375809606239
 
-# Maps
-
-- [Marie Agnes Mine - home-section-2](../../Assets/1bbeae30f2bc8a26462ac1b2f676edcee8e901d65a49827e77f1440c4c73aeaf.jpg)
-- [Marie Agnes Mine - home-section-1](../../Assets/bd0915a85c84abcc7d736c65ad71f9a69fe3ef22db3c8512a38031bf30bed829.jpg)
-
-# Images
-
-- [Marie Agnes Mine - Plan001-p-1080](../../Assets/3eaeedf5485fecf46f5a4104e5c3fa29c1c00dec05cd6c6d68ec16000958d511.png)
-- [Marie Agnes Mine - home-section-2](../../Assets/1bbeae30f2bc8a26462ac1b2f676edcee8e901d65a49827e77f1440c4c73aeaf.jpg)
-- [Marie Agnes Mine - home-section-1](../../Assets/bd0915a85c84abcc7d736c65ad71f9a69fe3ef22db3c8512a38031bf30bed829.jpg)
-
-# References
+## References
 
 - [GoogleMaps](https://goo.gl/maps/xckzNSXAtXTiDVZt8)
 - [c7b5159f-ca46-4030-8748-cf130a3515ec](https://www.youtube.com/watch?v=tC2qN7fNmgI)

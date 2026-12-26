@@ -1,16 +1,28 @@
 ---
 title: "Radavc Spring"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Kosovo]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Radavc Spring
+
+## Details
+
+### Location
+
+- **Region:** Kosovo
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 - **Radavc Spring (Vrella e Radavcit)** – A powerful karst spring near Peja that forms the source of the White Drin River. This is the **most promising known site for cave diving in Kosovo**. The resurgence feeds a river directly from the base of a limestone cliff and may conceal extensive submerged passageways. International speleological teams have surveyed parts of the dry cave above the spring, but the submerged portions remain largely unexplored.
 
@@ -18,6 +30,6 @@ Kosovo is a **karst-rich, speleologically active country** with **strong potenti
 
 Radavc Spring (White Drin Source), 42.7886, 20.2642,
 
-# References
+## References
 
 - [Kosovo](../Regions/Kosovo.md)

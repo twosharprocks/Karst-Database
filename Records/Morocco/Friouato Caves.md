@@ -1,31 +1,72 @@
 ---
 title: "Friouato Caves"
-created: 2024-07-28
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 34.104738
-longitude: -4.072425000000067
-state: "فاس - مكناس"
-suburb: "باب بودير"
 aliases:
   - "Gouffre de Friouato"
 region: "[[Morocco]]"
-cavedb: "https://app.cavedb.net/share/b3b5a367-fd79-4c81-8ef5-6ec484c694c0.html"
-catalog-type: "cave"
-altitude: "1469 m"
+state: "فاس - مكناس"
+suburb: "باب بودير"
 address: "باب بودير, فاس - مكناس, MAR"
-source: "https://en.m.wikipedia.org/wiki/Friouato_caves"
+latitude: 34.104738
+longitude: -4.072425000000067
+altitude: "1469 m"
 exploration_potential: "VeryHigh"
-tourism_potential: "Low"
 goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+tourism_potential: "Low"
+source: "https://en.m.wikipedia.org/wiki/Friouato_caves"
+cavedb: "https://app.cavedb.net/share/b3b5a367-fd79-4c81-8ef5-6ec484c694c0.html"
+tags:
+  - caving
+status: seed
+created: 2024-07-28
+updated: 2026-10-13
 ---
 
-# Source notes
+# Friouato Caves
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** Gouffre de Friouato
+
+### Location
+
+- **Region:** Morocco
+- **State:** فاس - مكناس
+- **Suburb:** باب بودير
+- **Address:** باب بودير, فاس - مكناس, MAR
+- **Latitude:** 34.104738
+- **Longitude:** -4.072425
+- **Altitude:** 1469 m
+
+### Cave and exploration data
+
+- **Exploration potential:** VeryHigh
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Water type:** Fresh
+- **Tidal:** No
+
+### Amenities
+
+- **Tourism potential:** Low
+
+### Sources and verification
+
+- **Source:** <https://en.m.wikipedia.org/wiki/Friouato_caves>
+
+## Images
+
+- [Friouato Caves - Gouffre332](../../Assets/a200572ac1b6e94628d8d47d638a8d51615a8016c31460682c381976c3697c4b.jpg)
+
+## Source notes
 
 "A cave diving expedition by Exeter University Speleological Society passed two static sumps in 1969 to discover more large chambers and shafts. The system ends in a massive choke of boulders. This may well be the same massive choke of boulders that can be seen at the end of the upstream passages of the nearby Grotte du Chiker; this choke was also discovered in 1969 by the same group of cavers."
 UPDATE AS OF APRIL 2024: THE CAVES ARE CLOSED INDEFINENTLY.
@@ -38,11 +79,7 @@ One of the most extensive cave systems in North Africa, the Friouato Caves reach
 
 A spelunking expedition by a group from Exeter University discovered other sections of the caves in 1969, locating expansive chambers and a collection of boulders. Calcium carbonate stalactites and stalagmites can be found inside the cave system along with large limestone tables. Today, visitors to Taza can, for less than 100 dirhams, explore the caves themselves, along with a local guide.
 
-# Images
-
-- [Friouato Caves - Gouffre332](../../Assets/a200572ac1b6e94628d8d47d638a8d51615a8016c31460682c381976c3697c4b.jpg)
-
-# References
+## References
 
 - [Wikipedia](https://en.m.wikipedia.org/wiki/Friouato_caves)
 - [Atlas Obscura](https://www.atlasobscura.com/places/friouato-caves)

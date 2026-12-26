@@ -1,19 +1,23 @@
 ---
 title: "Baucau District"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "region"
+region: "[[Timor-Leste]]"
 tags:
   - caving
-region: "[[Timor-Leste]]"
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Sub-regions
+# Baucau District
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
+
+- **Region:** Timor-Leste
+
+## Caves
 
 - [Lilawehú](../Baucau%20District/Lilaweh%C3%BA.md)
 - [Lilawy Cave](../Baucau%20District/Lilawy%20Cave.md)

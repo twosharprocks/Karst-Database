@@ -1,29 +1,59 @@
 ---
 title: "King's Spring"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Citrus County"
+address: "1085-1115, N Cres Dr, Citrus County, Florida, USA, 34429"
 latitude: 28.879670000000033
 longitude: -82.59887000000003
-suburb: "Citrus County"
-region: "[[United States]]"
-rating: TDI Open Water Scuba Diver
-cavedb: "https://app.cavedb.net/share/150c7f79-a383-45b6-aa89-00d12b1b9e27.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "0 m"
-address: "1085-1115, N Cres Dr, Citrus County, Florida, USA, 34429"
+goes_to_water: "Yes"
+rating: TDI Open Water Scuba Diver
 cave_rating: "OpenWater"
 highest_cave_rating: "Basic"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/150c7f79-a383-45b6-aa89-00d12b1b9e27.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# King's Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Citrus County
+- **Address:** 1085-1115, N Cres Dr, Citrus County, Florida, USA, 34429
+- **Latitude:** 28.87967
+- **Longitude:** -82.59887
+- **Altitude:** 0 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Open Water Scuba Diver
+- **Cave rating:** OpenWater
+- **Highest recorded cave rating:** Basic
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

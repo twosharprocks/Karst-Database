@@ -1,36 +1,71 @@
 ---
 title: "Junction Cave"
-created: 2023-06-28
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+system_name: "[[Wombeyan Caves]]"
+region: "[[Australia]]"
+sub-region: "[[New South Wales]]"
+suburb: "Wombeyan Caves"
+address: "Caves Trak, [[Wombeyan Caves]], New South Wales, AUS, 2580"
 latitude: -34.31592599999999
 longitude: 149.96444399999996
-suburb: "Wombeyan Caves"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/cb9b0b5e-08e2-4a42-a034-a4a3cdbc3eea.html"
-catalog-type: "cave"
-sub-region: "[[New South Wales]]"
 altitude: "566 m"
-address: "Caves Trak, [[Wombeyan Caves]], New South Wales, AUS, 2580"
-system_name: "[[Wombeyan Caves]]"
-source: "National Parks NSW"
 vertical_access: "No"
 exploration_potential: "Low"
 tourism_potential: "Medium"
+source: "National Parks NSW"
+cavedb: "https://app.cavedb.net/share/cb9b0b5e-08e2-4a42-a034-a4a3cdbc3eea.html"
+tags:
+  - caving
+status: seed
+created: 2023-06-28
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Junction Cave
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **System name:** Wombeyan Caves
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** New South Wales
+- **Suburb:** Wombeyan Caves
+- **Address:** Caves Trak, Wombeyan Caves, New South Wales, AUS, 2580
+- **Latitude:** -34.315926
+- **Longitude:** 149.964444
+- **Altitude:** 566 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** Low
+
+### Amenities
+
+- **Tourism potential:** Medium
+
+### Sources and verification
+
+- **Source:** National Parks NSW
+
+## Notes
 
 Junction Cave was officially 'discovered' in 1897 and opened to the public in 1906. The cave was completely refurbished for its centenary in 1997, yet the unique formations of stalactites and stalagmites you’ll see here have been created over millions of years. Junction Cave is renowned for its rich colours, spectacular shawls and flowstones. The Junction has 350 steps.
 
 Visiting Junction Cave is just a short walk, yet one that will amaze you.  Enter this spectacular underground world and surround yourself with the rich colours, spectacular shawls and flowstones of this beautiful show cave.
 
-# Source notes
+## Source notes
 
-## ASF slide images
+### ASF slide images
 
 Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves the catalogue description and links to its source record.
 
@@ -72,6 +107,6 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 
 <!-- ASF slide images: end -->
 
-# References
+## References
 
 - [National Parks NSW](https://www.nationalparks.nsw.gov.au/things-to-do/show-caves/junction-cave)

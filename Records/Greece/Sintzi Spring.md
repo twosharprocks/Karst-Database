@@ -1,29 +1,70 @@
 ---
 title: "Sintzi Spring"
-created: 2023-08-20
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 37.76168054078943
-longitude: 22.341242730617523
+region: "[[Greece]]"
 state: "Decentralized Administration of Peloponnese, Western Greece and the Ionian"
 suburb: "Peloponnese Region"
-region: "[[Greece]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/cbd6e4b6-e0f4-435f-8d94-e97c5ef7b53d.html"
-catalog-type: "cave"
-altitude: "638 m"
 address: "Odos Hvris Onomasia, Peloponnese Region, Decentralized Administration of Peloponnese, Western Greece and the Ionian, GRC, 220 02"
-cave_rating: "Advanced"
+latitude: 37.76168054078943
+longitude: 22.341242730617523
+altitude: "638 m"
 vertical_access: "No"
 exploration_potential: "Medium"
-tourism_potential: "Low"
 goes_to_water: "Yes"
+rating: TDI Full Cave
+cave_rating: "Advanced"
+tourism_potential: "Low"
+cavedb: "https://app.cavedb.net/share/cbd6e4b6-e0f4-435f-8d94-e97c5ef7b53d.html"
+tags:
+  - caving
+status: seed
+created: 2023-08-20
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Sintzi Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Greece
+- **State:** Decentralized Administration of Peloponnese, Western Greece and the Ionian
+- **Suburb:** Peloponnese Region
+- **Address:** Odos Hvris Onomasia, Peloponnese Region, Decentralized Administration of Peloponnese, Western Greece and the Ionian, GRC, 220 02
+- **Latitude:** 37.761681
+- **Longitude:** 22.341243
+- **Altitude:** 638 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** Medium
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+
+### Amenities
+
+- **Tourism potential:** Low
+
+## Images
+
+- [Sintzi Spring - sinzi](../../Assets/c741d132c222f7956a5bdb2cb163159f3e98b1b5641580cf54640f509a2ccf99.jpg)
+- [Sintzi Spring - sintzi](../../Assets/e9b1e6382e5860d36c9f1a53568277f2e5197aeff04c2c5cce77c0a6bb9576a1.jpg)
+
+## Notes
 
 - **GoogleTravel:** https://www.google.al/travel/entity/key/ChkI4sz_l-uPkLoFGg0vZy8xMWJ3aDRxdmJ6EAQ
 - **Showcaves:** https://www.showcaves.com/english/gr/springs/Sintzi.html
@@ -44,12 +85,7 @@ Generally the visibility is very good but it differentiates depending on the sea
 - **divers24:** https://divers24.com/sintzi-cave-exploration-polish-divers-double-success-in-greece/
 - **Addicted2H2O:** https://addicted2h2o.com/sintzi/
 
-# Images
-
-- [Sintzi Spring - sinzi](../../Assets/c741d132c222f7956a5bdb2cb163159f3e98b1b5641580cf54640f509a2ccf99.jpg)
-- [Sintzi Spring - sintzi](../../Assets/e9b1e6382e5860d36c9f1a53568277f2e5197aeff04c2c5cce77c0a6bb9576a1.jpg)
-
-# References
+## References
 
 - [GoogleMaps](https://goo.gl/maps/iC2g127oQq8qTXu37)
 - [Youtube](https://www.youtube.com/watch?v=KwgcUHyZHPA)

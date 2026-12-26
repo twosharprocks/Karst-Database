@@ -1,34 +1,68 @@
 ---
 title: "Yubdura Cave"
-created: 2023-04-16
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Australia]]"
+sub-region: "[[Western Australia]]"
+suburb: "Shire of Dundas"
+address: "Shire of Dundas, Western Australia, AUS, 6443"
 latitude: -32.08455169270843
 longitude: 126.52369648218155
-suburb: "Shire of Dundas"
-region: "[[Australia]]"
-rating: CDAA Advanced Cave, TDI Full Cave
-cavedb: "https://app.cavedb.net/share/aa49fd5c-5ea0-4404-897a-8016d4ca0d9f.html"
-catalog-type: "cave"
-sub-region: "[[Western Australia]]"
 altitude: "8 m"
-address: "Shire of Dundas, Western Australia, AUS, 6443"
-cave_rating: "Advanced"
 vertical_access: "No"
 exploration_potential: "High"
 goes_to_water: "Yes"
+rating: CDAA Advanced Cave, TDI Full Cave
+cave_rating: "Advanced"
 water_type: "Salt"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/aa49fd5c-5ea0-4404-897a-8016d4ca0d9f.html"
+tags:
+  - caving
+status: seed
+created: 2023-04-16
+updated: 2026-10-13
 ---
 
-# About
+# Yubdura Cave
+
+## Overview
 
 Line into water - connects to Olwolgin?
 
-# Images
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Western Australia
+- **Suburb:** Shire of Dundas
+- **Address:** Shire of Dundas, Western Australia, AUS, 6443
+- **Latitude:** -32.084552
+- **Longitude:** 126.523696
+- **Altitude:** 8 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** High
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** CDAA Advanced Cave, TDI Full Cave
+- **Cave rating:** Advanced
+- **Water type:** Salt
+- **Tidal:** No
+
+## Images
 
 - [Yubdura Cave - Image 04](../../Assets/205a8dc395d3a001ff4ff26316917a5b5810bdd8fdd4db58464508411cd4f90e.jpg)
 - [Yubdura Cave - Image 05](../../Assets/304a218cb58d7e56b96bc88ded00641a7beef569334b6f9584559e077afe5843.jpg)

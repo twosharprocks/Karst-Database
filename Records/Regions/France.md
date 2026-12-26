@@ -1,20 +1,36 @@
 ---
 title: "France"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Europe]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/france
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# France
 
-No records are included in this section of the prepared update.
+## Overview
 
-# Caves
+- [Lot - France](Lot%20-%20France.md) - [Emergence du Russel](https://thecavetobe.com/) - Speak to Peter Alexander (Also about Ushuaia)
+	- No rules, lots of support, need connections
+- Dive in Ardennes - no support, need dive van
+- Idea: Buy van, travel/dive Europe?
+- Dordogne
+
+## Details
+
+### Location
+
+- **Region:** Europe
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/europe/france>
+
+## Caves
 
 - [Avalanches](../France/Avalanches.md)
 - [Aven du Remejadou](../France/Aven%20du%20Remejadou.md)
@@ -90,11 +106,3 @@ No records are included in this section of the prepared update.
 - [Source du Moulin de Cacrey](../France/Source%20du%20Moulin%20de%20Cacrey.md)
 - [Source Du Planey](../France/Source%20Du%20Planey.md)
 - [Trou Madame](../France/Trou%20Madame.md)
-
-# About
-
-- [Lot - France](Lot%20-%20France.md) - [Emergence du Russel](https://thecavetobe.com/) - Speak to Peter Alexander (Also about Ushuaia)
-	- No rules, lots of support, need connections
-- Dive in Ardennes - no support, need dive van
-- Idea: Buy van, travel/dive Europe?
-- Dordogne

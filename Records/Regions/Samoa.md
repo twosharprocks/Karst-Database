@@ -1,22 +1,27 @@
 ---
-catalog-type: region
 title: Samoa
-created: 2026-06-18
-updated: 2026-06-18
-status: seed
+catalog-type: region
+region:
+sub-region:
+map: https://www.google.com/maps/place/
+smarttraveller: https://www.smartraveller.gov.au/destinations/pacific/samoa
 tags:
   - trips
   - expeditions
-region:
-sub-region:
-smarttraveller: https://www.smartraveller.gov.au/destinations/pacific/samoa
-map: https://www.google.com/maps/place/
+status: seed
+created: 2026-06-18
+updated: 2026-06-18
 ---
 
-# About
+# Samoa
 
-# Caves
-- 
-# Trips
-- 
+## Details
+
+### Sources and verification
+
+- **Map:** <https://www.google.com/maps/place/>
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/pacific/samoa>
+
+## Trips
+
 ---

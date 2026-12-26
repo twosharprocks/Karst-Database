@@ -1,20 +1,23 @@
 ---
-catalog-type: region
 title: Dinaric Karst Belt
-created: 2025-06-29
-updated: 2025-06-29
-status: seed
+catalog-type: region
+region:
+sub-region:
+map: https://www.google.com/maps/place/
+smarttraveller: www.smartraveller.gov.au/destinations/
 tags:
   - interests
   - trips
   - expeditions
-region:
-sub-region:
-smarttraveller: www.smartraveller.gov.au/destinations/
-map: https://www.google.com/maps/place/
+status: seed
+created: 2025-06-29
+updated: 2025-06-29
 ---
 
-# About
+# Dinaric Karst Belt
+
+## Overview
+
 The **Dinaric Karst Belt** (aka **Dinaric Alps Karst** or **Dinarides Karst**) 
 - One of the most extensive and well-developed karst regions in Europe, 
 - Stretches along the western Balkan Peninsula. 
@@ -30,12 +33,18 @@ Spans the following countries:
 - [Kosovo](Kosovo.md)
 - [North Macedonia](North%20Macedonia.md) - fringe southern and western zones
 - [Italy](Italy.md) - northeastern edge near the Karst Plateau/Carso region, bordering Slovenia
-# Caves
-- 
-# Trips
+
+## Details
+
+### Sources and verification
+
+- **Map:** <https://www.google.com/maps/place/>
+- **Travel advice:** www.smartraveller.gov.au/destinations/
+
+## Trips
 
 ---
 
-# References
+## References
 
 - [Dinaric Karst Aquifer System](http://diktas.iwlearn.org/the-diktas-area/project-area)

@@ -1,17 +1,30 @@
 ---
 title: "Blue Creek Resurgence"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[New Zealand]]"
 sub-region: "[[South Island - New Zealand]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Blue Creek Resurgence
+
+## Details
+
+### Location
+
+- **Region:** New Zealand
+- **Subregion:** South Island - New Zealand
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 - Blue Creek Resurgence - Tapawera
 	- [Google Maps](https://maps.app.goo.gl/NRaU3MGyQLR9duaF9)
@@ -22,6 +35,6 @@ verification: "unverified"
         * [Trimix Divers](http://www.trimixdivers.com/trimix5/?p=4961)
         * Guidelines 76, sept 2001, pg 7
 
-# References
+## References
 
 - [New Zealand](../Regions/New%20Zealand.md)

@@ -1,32 +1,70 @@
 ---
 title: "Stockyard Gully Caves"
-created: 2023-07-02
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+system_name: "Stockyard Gully Caves"
+region: "[[Australia]]"
+sub-region: "[[Western Australia]]"
+suburb: "Warradarge"
+address: "Warradarge, Western Australia, AUS, 6518"
 latitude: -29.939762
 longitude: 115.10169999999994
-suburb: "Warradarge"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/f99b4a2c-e821-4ed2-a84e-2c64496c03f4.html"
-catalog-type: "cave"
-sub-region: "[[Western Australia]]"
 altitude: "51 m"
-address: "Warradarge, Western Australia, AUS, 6518"
-system_name: "Stockyard Gully Caves"
-source: "TrailsWA"
 exploration_potential: "Low"
 tourism_potential: "Medium"
 disabled_access_potential: "Low"
+source: "TrailsWA"
+cavedb: "https://app.cavedb.net/share/f99b4a2c-e821-4ed2-a84e-2c64496c03f4.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-02
+updated: 2026-10-13
 ---
 
-# About
+# Stockyard Gully Caves
+
+## Overview
 
 250m long tunnel that experiences flooding - where does the water go?!?!?!
 
-# Additional Notes
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **System name:** Stockyard Gully Caves
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Western Australia
+- **Suburb:** Warradarge
+- **Address:** Warradarge, Western Australia, AUS, 6518
+- **Latitude:** -29.939762
+- **Longitude:** 115.1017
+- **Altitude:** 51 m
+
+### Cave and exploration data
+
+- **Exploration potential:** Low
+
+### Amenities
+
+- **Tourism potential:** Medium
+- **Disabled access potential:** Low
+
+### Sources and verification
+
+- **Source:** TrailsWA
+
+## Images
+
+- [Stockyard Gully Caves - stockyard-gully3](../../Assets/98095d027fceb26c8f602d8aedebfbfcfca34cc7d16626b47368929c98fd0b68.jpg)
+- [Stockyard Gully Caves - stockyard-gully2](../../Assets/2ff4448bb19ed6111c34bbf90186e26f29f8e75bb2355cb2921b854c690f1c6a.jpg)
+- [Stockyard Gully Caves - stockyard-gully](../../Assets/33fc551a57d6ae9deccd52cc51f42f45a315c5248935ea705303e551c8bef617.jpg)
+
+## Notes
 
 - **Explore Parks:** https://exploreparks.dbca.wa.gov.au/park/stockyard-gully-reserve
 
@@ -64,12 +102,6 @@ Why these caves receive so little attention is hard to understand. The change fr
 "Small side tunnels cut through the limestone, but previous investigation has shown they only lead to dead ends."
 "Michael was a great guide and told stories of past floods here. The water disappears into the underground limestone not out to larger riverways or the sea."
 
-# Images
-
-- [Stockyard Gully Caves - stockyard-gully3](../../Assets/98095d027fceb26c8f602d8aedebfbfcfca34cc7d16626b47368929c98fd0b68.jpg)
-- [Stockyard Gully Caves - stockyard-gully2](../../Assets/2ff4448bb19ed6111c34bbf90186e26f29f8e75bb2355cb2921b854c690f1c6a.jpg)
-- [Stockyard Gully Caves - stockyard-gully](../../Assets/33fc551a57d6ae9deccd52cc51f42f45a315c5248935ea705303e551c8bef617.jpg)
-
-# References
+## References
 
 - [TrailsWA](https://trailswa.com.au/trails/trail/stockyard-gully-cave-trail-stockyard-gully-reserve)

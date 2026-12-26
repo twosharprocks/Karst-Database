@@ -1,22 +1,31 @@
 ---
 title: "Romania"
-created: 2026-06-18
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "[[Europe]]"
+map: https://www.google.com/maps/place/
+smarttraveller: https://www.smartraveller.gov.au/destinations/europe/romania
 tags:
   - expeditions
   - caving
-smarttraveller: https://www.smartraveller.gov.au/destinations/europe/romania
-map: https://www.google.com/maps/place/
-region: "[[Europe]]"
-catalog-type: "region"
+status: seed
+created: 2026-06-18
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Romania
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
+
+- **Region:** Europe
+
+### Sources and verification
+
+- **Map:** <https://www.google.com/maps/place/>
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/europe/romania>
+
+## Caves
 
 - [Cetatea Radesei](../Romania/Cetatea%20Radesei.md)
 - [Humpleu Cave](../Romania/Humpleu%20Cave.md)
@@ -25,7 +34,7 @@ No records are included in this section of the prepared update.
 - [Ponorici Cioclovina](../Romania/Ponorici%20Cioclovina.md)
 - [Şesuri Pothole](../Romania/%C5%9Eesuri%20Pothole.md)
 
-# Cave Notes
+## Notes
 
 Izbucul Tăuzului, 46.5117, 22.6903, 
 - Deep resurgence linked to [Humpleu Cave](../Romania/Humpleu%20Cave.md); explored beyond 85m.   
@@ -39,6 +48,6 @@ Izbucul Galbenei, 46.5543, 22.7234,
 - Scenic resurgence emerging from cliff wall; linked to deep cave system above.
 [Ponora Cave](https://www.facebook.com/groups/caversgroup/posts/10161500910203639/) - Transylvania Royal Forest
 
-# References
+## References
 
 - [Kolozsvári Amatőr Barlangász Klub / Clubul Speologilor Amatori Cluj](https://www.facebook.com/groups/2205123638/user/100064502208009/)

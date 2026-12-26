@@ -1,20 +1,28 @@
 ---
 title: "Jamaica"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Central America]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/americas/jamaica
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Jamaica
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
+
+- **Region:** Central America
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/americas/jamaica>
+
+## Caves
 
 - [Breeze Hole River Cave](../Jamaica/Breeze%20Hole%20River%20Cave.md)
 - [Bristol Cave](../Jamaica/Bristol%20Cave.md)
@@ -24,11 +32,11 @@ No records are included in this section of the prepared update.
 - [Green Grotto Caves](../Jamaica/Green%20Grotto%20Caves.md)
 - [Quashies River Cave](../Jamaica/Quashies%20River%20Cave.md)
 
-# Source notes
+## Source notes
 
 - https://www.jamaicancaves.org/ & https://www.jamaicancaves.org/gps.htm
 - [Map of Cave sites in Jamaica](https://www.facebook.com/photo/?fbid=1305137410618046&set=pcb.10160839007363639) & [more detailed map](https://www.facebook.com/photo?fbid=1305137713951349&set=pcb.10160839007363639)
 
-# References
+## References
 
 - [Facebook Post with book excerpts](https://www.facebook.com/groups/caversgroup/posts/10160838712948639/)

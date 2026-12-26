@@ -1,29 +1,59 @@
 ---
 title: "Shepherd Spring"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Wakulla County"
+address: "Florida National Scenic Highwater Trail, Wakulla County, Florida, USA, 32327"
 latitude: 30.12529699999999
 longitude: -84.28573900000004
-suburb: "Wakulla County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/22985e9e-3b56-4e39-a029-8367a8d6cf1c.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "1 m"
-address: "Florida National Scenic Highwater Trail, Wakulla County, Florida, USA, 32327"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/22985e9e-3b56-4e39-a029-8367a8d6cf1c.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Shepherd Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Wakulla County
+- **Address:** Florida National Scenic Highwater Trail, Wakulla County, Florida, USA, 32327
+- **Latitude:** 30.125297
+- **Longitude:** -84.285739
+- **Altitude:** 1 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

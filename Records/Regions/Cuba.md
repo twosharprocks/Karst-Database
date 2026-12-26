@@ -1,20 +1,38 @@
 ---
 title: "Cuba"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Central America]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/americas/cuba
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Cuba
 
-No records are included in this section of the prepared update.
+## Overview
 
-# Caves
+Grupo Cársico - only cave-diving club in Cuba
+
+Trips organised by [TechDiving Cuba](https://www.instagram.com/techdivingcuba/) ([Albert Lorenzo](https://www.facebook.com/alberto.lorenzoluya/))
+- [Spring 2025](https://www.instagram.com/p/DHmurSEM-rz/)
+- Supported by [Guerrilla Cave Diving](https://www.instagram.com/guerrilla.cave.diving) ([Ruben Castillejo](https://www.facebook.com/Cocina.de.Guerrilla.Sukaldea/))
+- [Regular expeditions Oct/Nov & Jan/Feb/March](https://www.facebook.com/groups/795192310689730/permalink/2646317708910505)
+- [Tech Diving Cuba](https://www.techdivingcuba.com/) - [Facebook](https://www.facebook.com/techdivingcuba) & [Instagram](https://www.instagram.com/techdivingcuba)
+
+## Details
+
+### Location
+
+- **Region:** Central America
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/americas/cuba>
+
+## Caves
 
 - [Bellamar Caves](../Cuba/Bellamar%20Caves.md)
 - [Cenote Cuba-Checoslovaquia](../Cuba/Cenote%20Cuba-Checoslovaquia.md)
@@ -34,17 +52,7 @@ No records are included in this section of the prepared update.
 - [Poza de Manzanillo](../Cuba/Poza%20de%20Manzanillo.md)
 - [Poza Negra](../Cuba/Poza%20Negra.md)
 
-# About
-
-Grupo Cársico - only cave-diving club in Cuba
-
-Trips organised by [TechDiving Cuba](https://www.instagram.com/techdivingcuba/) ([Albert Lorenzo](https://www.facebook.com/alberto.lorenzoluya/))
-- [Spring 2025](https://www.instagram.com/p/DHmurSEM-rz/)
-- Supported by [Guerrilla Cave Diving](https://www.instagram.com/guerrilla.cave.diving) ([Ruben Castillejo](https://www.facebook.com/Cocina.de.Guerrilla.Sukaldea/))
-- [Regular expeditions Oct/Nov & Jan/Feb/March](https://www.facebook.com/groups/795192310689730/permalink/2646317708910505)
-- [Tech Diving Cuba](https://www.techdivingcuba.com/) - [Facebook](https://www.facebook.com/techdivingcuba) & [Instagram](https://www.instagram.com/techdivingcuba)
-
-# Cave Notes
+## Notes
 
 Holguin
 - [Tanque Azul](https://mapcarta.com/N7906023645) (Blue Tank) 
@@ -57,6 +65,6 @@ Playa Giron (Bay of Pigs) - LOTS of water visible from satellite
 
 [Cuban Cuskell Conservation & Exploration Project](https://www.instagram.com/p/DJfaO6Tv-Pq/)
 
-# References
+## References
 
 - [Source](https://web.archive.org/web/20170413194401/https://www.telegraph.co.uk/travel/destinations/caribbean/cuba/articles/is-this-seaside-town-cubas-best-kept-secret/)

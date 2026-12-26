@@ -1,21 +1,27 @@
 ---
 title: Cave Regions
-created: 2026-06-19
-updated: 2026-10-22
-status: seed
+catalog-type: index
 tags:
   - expeditions
   - caving
-catalog-type: index
+status: seed
+created: 2026-06-19
+updated: 2026-10-22
 ---
 
+# Cave Regions
+
+## Overview
+
 Cave regions are organised from broad geography down to country pages, local cave regions, and individual cave or dive-site notes.
-## Resources
+### Resources
 - [GrottoCenter](https://grottocenter.org/)
 - [ASF KID](http://kid.caves.org.au/kid/users/search/standard)
 - [MapCarta](https://mapcarta.com/)
 - [Google Earth](https://earth.google.com/web/)
-# [Africa](Africa.md)
+
+## [Africa](Africa.md)
+
   - [Algeria](Algeria.md)
   - [Angola](Angola.md)
   - [Burundi](Burundi.md)
@@ -45,7 +51,9 @@ Cave regions are organised from broad geography down to country pages, local cav
   - [Tunisia](Tunisia.md)
   - [Uganda](Uganda.md)
   - [Zimbabwe](Zimbabwe.md)
-# [Asia](Asia.md)
+
+## [Asia](Asia.md)
+
   - [Afghanistan](Afghanistan.md)
   - [Bhutan](Bhutan.md)
   - [Cambodia](Cambodia.md)
@@ -80,7 +88,9 @@ Cave regions are organised from broad geography down to country pages, local cav
   - [Taiwan](Taiwan.md)
   - [Thailand](Thailand.md)
   - [Vietnam](Vietnam.md)
-# [Central America](Central%20America.md)
+
+## [Central America](Central%20America.md)
+
   - [Bahamas](Bahamas.md)
   - [Belize](Belize.md)
   - [Cayman Islands](Cayman%20Islands.md)
@@ -92,7 +102,9 @@ Cave regions are organised from broad geography down to country pages, local cav
   - [Mexico](Mexico.md)
     - [Yucatan](Yucatan.md)
   - [Puerto Rico](Puerto%20Rico.md)
-# [Europe](Europe.md)
+
+## [Europe](Europe.md)
+
   - [Albania](Albania.md)
   - [Armenia](Armenia.md)
   - [Austria](Austria.md)
@@ -133,7 +145,9 @@ Cave regions are organised from broad geography down to country pages, local cav
   - [Switzerland](Switzerland.md)
   - [Ukraine](Ukraine.md)
   - [United Kingdom](United%20Kingdom.md)
-# [Middle East](Middle%20East.md)
+
+## [Middle East](Middle%20East.md)
+
   - [Iran](Iran.md)
   - [Iraq](Iraq.md)
   - [Israel](Israel.md)
@@ -144,7 +158,9 @@ Cave regions are organised from broad geography down to country pages, local cav
   - [Saudi Arabia](Saudi%20Arabia.md)
   - [Türkiye-Turkey](T%C3%BCrkiye-Turkey.md)
   - [Yemen](Yemen.md)
-# [North America](North%20America.md)
+
+## [North America](North%20America.md)
+
   - [Bermuda](Bermuda.md)
   - [Canada](Canada.md)
   - [United States](United%20States.md)
@@ -153,7 +169,9 @@ Cave regions are organised from broad geography down to country pages, local cav
     - [Pacific North-West](Pacific%20North-West.md)
     - [Tennessee](Tennessee.md)
     - [Texas](Texas.md)
-# [Oceania](Oceania.md)
+
+## [Oceania](Oceania.md)
+
   - [Australia](Australia.md)
     - [ACT](ACT.md)
     - [Christmas Island](Christmas%20Island.md)
@@ -176,7 +194,9 @@ Cave regions are organised from broad geography down to country pages, local cav
   - [Timor-Leste](Timor-Leste.md)
   - [Tonga](Tonga.md)
   - [Vanuatu](Vanuatu.md)
-# [South America](South%20America.md)
+
+## [South America](South%20America.md)
+
   - [Argentina](Argentina.md)
   - [Bolivia](Bolivia.md)
   - [Brazil](Brazil.md)
@@ -187,7 +207,8 @@ Cave regions are organised from broad geography down to country pages, local cav
   - [Uruguay](Uruguay.md)
   - [Venezuela](Venezuela.md)
 
-# Regions
+## Regions
+
 - [Africa](Africa.md)
 - [Asia](Asia.md)
 - [Azerbaijan](Azerbaijan.md)

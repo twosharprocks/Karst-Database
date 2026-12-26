@@ -1,26 +1,44 @@
 ---
 title: "Surface Feature (NW) - f772fe66"
-created: 2023-08-04
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "NotFound"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Tantanoola"
+address: "Benara HD Line Rd, Tantanoola, South Australia, AUS, 5280"
 latitude: -37.749679000000015
 longitude: 140.560155
-suburb: "Tantanoola"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/f772fe66-d6b4-4f73-9b16-ac1014f669e5.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
 altitude: "57 m"
-address: "Benara HD Line Rd, Tantanoola, South Australia, AUS, 5280"
+cavedb: "https://app.cavedb.net/share/f772fe66-d6b4-4f73-9b16-ac1014f669e5.html"
+tags:
+  - caving
+status: seed
+created: 2023-08-04
+updated: 2026-10-13
 ---
 
-# About
+# Surface Feature (NW) - f772fe66
+
+## Overview
 
 BC 23/9/2023: No visible signs of anything interesting
 
-# Images
+## Details
+
+### Identification
+
+- **Feature type:** Not Found
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Tantanoola
+- **Address:** Benara HD Line Rd, Tantanoola, South Australia, AUS, 5280
+- **Latitude:** -37.749679
+- **Longitude:** 140.560155
+- **Altitude:** 57 m
+
+## Images
 
 - [Surface Feature (NW) - Image 01](../../Assets/0c2ac3a947e538adbd11310c4df56197047a1b8a926ee8eb899339cceac29e2f.jpg)

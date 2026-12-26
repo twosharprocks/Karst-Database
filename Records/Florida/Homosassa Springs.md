@@ -1,29 +1,59 @@
 ---
 title: "Homosassa Springs"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Citrus County"
+address: "9247-9299, State Hwy 490A, Citrus County, Florida, USA, 34448"
 latitude: 28.798963000000015
 longitude: -82.588322
-suburb: "Citrus County"
-region: "[[United States]]"
-rating: TDI Open Water Scuba Diver
-cavedb: "https://app.cavedb.net/share/5f4ace45-bebe-4716-9f7a-42c3b8ca7509.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "1 m"
-address: "9247-9299, State Hwy 490A, Citrus County, Florida, USA, 34448"
+goes_to_water: "Yes"
+rating: TDI Open Water Scuba Diver
 cave_rating: "OpenWater"
 highest_cave_rating: "OpenWater"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/5f4ace45-bebe-4716-9f7a-42c3b8ca7509.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Homosassa Springs
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Citrus County
+- **Address:** 9247-9299, State Hwy 490A, Citrus County, Florida, USA, 34448
+- **Latitude:** 28.798963
+- **Longitude:** -82.588322
+- **Altitude:** 1 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Open Water Scuba Diver
+- **Cave rating:** OpenWater
+- **Highest recorded cave rating:** OpenWater
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

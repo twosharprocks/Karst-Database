@@ -1,19 +1,31 @@
 ---
 title: "Choirokoitia Cave"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Cyprus]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Choirokoitia Cave
+
+## Details
+
+### Location
+
+- **Region:** Cyprus
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 - **Choirokoitia Cave**, **[Ayios Georgios Cave](Ayios%20Georgios%20Cave.md)**, and **[Moutti tou Avak](Moutti%20tou%20Avak.md)** are known dry caves.
 
-# References
+## References
 
 - [Cyprus](../Regions/Cyprus.md)

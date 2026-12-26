@@ -1,21 +1,35 @@
 ---
 title: "Karst Feature - 119e6dc2"
-created: 2023-07-28
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Mount Schank"
+address: "Kerrs Ln, Mount Schank, South Australia, AUS, 5291"
 latitude: -37.971389999999985
 longitude: 140.65262800000005
-suburb: "Mount Schank"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/119e6dc2-7dba-4061-bfff-6fef75849af7.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
 altitude: "19 m"
-address: "Kerrs Ln, Mount Schank, South Australia, AUS, 5291"
+cavedb: "https://app.cavedb.net/share/119e6dc2-7dba-4061-bfff-6fef75849af7.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-28
+updated: 2026-10-13
 ---
 
-# About
+# Karst Feature - 119e6dc2
+
+## Overview
 
 Identified by CA
+
+## Details
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Mount Schank
+- **Address:** Kerrs Ln, Mount Schank, South Australia, AUS, 5291
+- **Latitude:** -37.97139
+- **Longitude:** 140.652628
+- **Altitude:** 19 m

@@ -1,29 +1,59 @@
 ---
 title: "Weeki Wachee Spring"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Hernando County"
+address: "6183, US-19, Hernando County, Florida, USA, 34606"
 latitude: 28.517016000000012
 longitude: -82.57336499999997
-suburb: "Hernando County"
-region: "[[United States]]"
-rating: TDI Open Water Scuba Diver
-cavedb: "https://app.cavedb.net/share/94c95049-ad7c-4fb2-b0ec-df3504f32e6c.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "4 m"
-address: "6183, US-19, Hernando County, Florida, USA, 34606"
+goes_to_water: "Yes"
+rating: TDI Open Water Scuba Diver
 cave_rating: "OpenWater"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/94c95049-ad7c-4fb2-b0ec-df3504f32e6c.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Weeki Wachee Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Hernando County
+- **Address:** 6183, US-19, Hernando County, Florida, USA, 34606
+- **Latitude:** 28.517016
+- **Longitude:** -82.573365
+- **Altitude:** 4 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Open Water Scuba Diver
+- **Cave rating:** OpenWater
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

@@ -1,25 +1,59 @@
 ---
 title: "Chinhoyi Caves"
-created: 2023-08-14
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Zimbabwe]]"
+suburb: "Makonde"
+address: "Makonde, ZWE"
 latitude: -17.356074000000007
 longitude: 30.12909300000001
-suburb: "Makonde"
-region: "[[Zimbabwe]]"
-cavedb: "https://app.cavedb.net/share/e8ecf61c-62dd-41fa-91f8-3c25a6aeaa07.html"
-catalog-type: "cave"
 altitude: "1236 m"
-address: "Makonde, ZWE"
-source: "GoogleMaps"
-tourism_potential: "Medium"
 goes_to_water: "Yes"
+tourism_potential: "Medium"
+source: "GoogleMaps"
+cavedb: "https://app.cavedb.net/share/e8ecf61c-62dd-41fa-91f8-3c25a6aeaa07.html"
+tags:
+  - caving
+status: seed
+created: 2023-08-14
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Chinhoyi Caves
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Zimbabwe
+- **Suburb:** Makonde
+- **Address:** Makonde, ZWE
+- **Latitude:** -17.356074
+- **Longitude:** 30.129093
+- **Altitude:** 1236 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Amenities
+
+- **Tourism potential:** Medium
+
+### Sources and verification
+
+- **Source:** GoogleMaps
+
+## Images
+
+- [Chinhoyi Caves - Chinhoyi_caves,_Zimbabwe](../../Assets/681784a2f895bf07dc072a1e204e6d0360bd7e58d0baeb1e4594ec95e8ad664f.jpg)
+- [Chinhoyi Caves - chinhoyi-caves](../../Assets/4eb0137203e3bf2e6f94d64ddfad55dd6a5712c53623bef69e9fe793df862009.jpg)
+
+## Notes
 
 "The Wonder Hole is the main feature of the caves. It is a large cavern with a collapsed roof, dropping vertically for 46m to the Sleeping Pool. The Sleeping Pool remains the main attraction of these caves; a marvelous site for both divers and non-divers. The pool is believed to be 91m depending on the season and it is connected to a series of much deeper underground tunnels. It remains a complete fascination to divers as the pool’s temperature stays at a constant 22 Degrees Celsius all year round. The Sleeping Pool’s warm cobalt blue waters have gained popularity amongst cave divers who have gone as deep as 136m. Its actual depth remains a mystery; adding to the charming nature of this place. Quiet a place like no other, Chinhoyi Caves is a must-visit for the best cave diving experience and scenic views."
 - **GoogleMaps:** https://goo.gl/maps/uJa6KUKvCcEZ7vGc6
@@ -27,12 +61,7 @@ goes_to_water: "Yes"
 
 "The cave system is composed of limestone and dolomite. The main cave contains a pool of cobalt blue water, which is popularly called Sleeping Pool or Chirorodziva ("Pool of the Fallen").[2] Divers have discovered a submarine passage leading from the [Bat Cave](../South%20Australia/Bat%20Cave.md), a subchamber of the Dark Cave to another room known as the Blind Cave. Diving is possible in the caves all year round, with temperatures never beyond the 22 to 24 °C (72 to 75 °F) range with zero thermocline. Visibility is high, and 50 metres (160 ft) and above is not unusual. This site is often visited by diving expedition teams of technical divers that perform ultra deep diving. It is not uncommon for dives in excess of 100 metres (330 ft) to be made here by experienced technical divers. A campsite, run by the National Parks Authority, and a motel are located on-site."
 
-# Images
-
-- [Chinhoyi Caves - Chinhoyi_caves,_Zimbabwe](../../Assets/681784a2f895bf07dc072a1e204e6d0360bd7e58d0baeb1e4594ec95e8ad664f.jpg)
-- [Chinhoyi Caves - chinhoyi-caves](../../Assets/4eb0137203e3bf2e6f94d64ddfad55dd6a5712c53623bef69e9fe793df862009.jpg)
-
-# References
+## References
 
 - [TravelEssenceMag](https://travelessencemag.com/a-deep-dive-at-chinhoyi-caves-whats-on-offer/)
 - [6c511145-68e1-4dd3-b350-acb6528f6f61](https://www.youtube.com/watch?v=CNNWe3opAMc)

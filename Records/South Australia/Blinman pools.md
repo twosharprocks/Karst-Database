@@ -1,33 +1,72 @@
 ---
 title: "Blinman pools"
-created: 2023-04-16
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Sinkhole"
-latitude: -31.119223790534704
-longitude: 138.69934290647507
-suburb: "Blinman"
 aliases:
   - "Rocky Waterhole"
 region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/34b4ca03-4ff0-40d4-8592-e6f69c6ca2c0.html"
-catalog-type: "cave"
 sub-region: "[[South Australia]]"
-altitude: "583 m"
+suburb: "Blinman"
 address: "North Flinders Rd, Blinman, South Australia, AUS, 5730"
-source: "GoogleMaps"
+latitude: -31.119223790534704
+longitude: 138.69934290647507
+altitude: "583 m"
 vertical_access: "No"
-tourism_potential: "Medium"
 goes_to_water: "Yes"
+tourism_potential: "Medium"
+source: "GoogleMaps"
+cavedb: "https://app.cavedb.net/share/34b4ca03-4ff0-40d4-8592-e6f69c6ca2c0.html"
+tags:
+  - caving
+status: seed
+created: 2023-04-16
+updated: 2026-10-13
 ---
 
-# About
+# Blinman pools
+
+## Overview
 
 Blinman
 
-# Additional Notes
+## Details
+
+### Identification
+
+- **Feature type:** Sinkhole
+- **Aliases:** Rocky Waterhole
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Blinman
+- **Address:** North Flinders Rd, Blinman, South Australia, AUS, 5730
+- **Latitude:** -31.119224
+- **Longitude:** 138.699343
+- **Altitude:** 583 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Amenities
+
+- **Tourism potential:** Medium
+
+### Sources and verification
+
+- **Source:** GoogleMaps
+
+## Images
+
+- [Blinman pools - blinman-pools-flinders-ranges](../../Assets/bc2ba6b79470b5d244fd19c2f78707c1c02164f5c2168ad0a0070c0cede04347.jpg)
+
+## Notes
 
 - **GoogleMaps:** https://goo.gl/maps/DXj1MyM6s6fn19hc7
 
@@ -40,10 +79,6 @@ Blinman
 
 The two spring-fed creeks keep the first pool filled with water all year round. The second pool is low in summer, but after big rains it can fill up to 3 metres. At these times, the cool green waters stretch about 20-30 metres across. The Blinman Pools, with their pretty waterfalls, have been popular picnic spots since the 1800s."
 
-# Images
-
-- [Blinman pools - blinman-pools-flinders-ranges](../../Assets/bc2ba6b79470b5d244fd19c2f78707c1c02164f5c2168ad0a0070c0cede04347.jpg)
-
-# References
+## References
 
 - [AllTrails.com](https://www.alltrails.com/trail/australia/south-australia/blinman-pools-walking-trail)

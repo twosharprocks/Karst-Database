@@ -1,20 +1,40 @@
 ---
 title: "Western Australia"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "[[Australia]]"
 tags:
   - caving
-region: "[[Australia]]"
-catalog-type: "region"
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Western Australia
+
+## Overview
+
+* Cape Range (Exmouth)
+	- [Feb 2022 fire revealed many caves](https://www.abc.net.au/news/2022-03-01/bushfire-uncovers-hidden-caves-in-national-park-near-exmouth/100868132)
+	- Kuddumurra (Ken's) Cave
+	- Potential for ocean-side entrances
+* Kimberley
+	- [Zebedee Thermal Springs](https://www.westernaustralia.com/en/Attraction/Zebedee_Springs/596327b2c9d4859822a7f1e1) & Emma Gorge
+	- [Waterfall Cave](../Western%20Australia/Waterfall%20Cave.md)
+	- Ord River
+	- [Kija Blue](https://www.cavediving.net.au/index.php/siteinfo/?site=60)
+
+## Details
+
+### Location
+
+- **Region:** Australia
+
+## Sub-regions
 
 - [Nullarbor High Plains](Nullarbor%20High%20Plains.md)
 - [Roe Plains](Roe%20Plains.md)
 
-# Caves
+## Caves
 
 - [Alvarium Cave](../Western%20Australia/Alvarium%20Cave.md)
 - [Arramall Cave](../Western%20Australia/Arramall%20Cave.md)
@@ -164,19 +184,7 @@ catalog-type: "region"
 - [Yubdura Cave](../Western%20Australia/Yubdura%20Cave.md)
 - [Yudenda Rockhole-](../Western%20Australia/Yudenda%20Rockhole-.md)
 
-# About
-
-* Cape Range (Exmouth)
-	- [Feb 2022 fire revealed many caves](https://www.abc.net.au/news/2022-03-01/bushfire-uncovers-hidden-caves-in-national-park-near-exmouth/100868132)
-	- Kuddumurra (Ken's) Cave
-	- Potential for ocean-side entrances
-* Kimberley
-	- [Zebedee Thermal Springs](https://www.westernaustralia.com/en/Attraction/Zebedee_Springs/596327b2c9d4859822a7f1e1) & Emma Gorge
-	- [Waterfall Cave](../Western%20Australia/Waterfall%20Cave.md)
-	- Ord River
-	- [Kija Blue](https://www.cavediving.net.au/index.php/siteinfo/?site=60)
-
-# Source notes
+## Source notes
 
 * [List of Cave names in WA (Wikipedia)](https://en.wikipedia.org/wiki/List_of_caves_in_Western_Australia)
 * [MapCarta (Good for Nullabor & Cape Range)](https://mapcarta.com/)

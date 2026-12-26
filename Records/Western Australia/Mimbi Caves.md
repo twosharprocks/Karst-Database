@@ -1,24 +1,26 @@
 ---
 title: "Mimbi Caves"
-created: 2025-01-03
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Australia]]"
+sub-region: "[[Western Australia]]"
+suburb: "Shire of Halls Creek"
+address: "Shire of Halls Creek, Western Australia, AUS, 6770"
 latitude: -18.722739999999988
 longitude: 126.06863999999996
-suburb: "Shire of Halls Creek"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/4600405d-cdac-430f-94f9-5a77f679ba1d.html"
-catalog-type: "cave"
-sub-region: "[[Western Australia]]"
 altitude: "237 m"
-address: "Shire of Halls Creek, Western Australia, AUS, 6770"
 access_and_warnings: "- [Source](https://www.mimbicaves.com.au/)"
+cavedb: "https://app.cavedb.net/share/4600405d-cdac-430f-94f9-5a77f679ba1d.html"
+tags:
+  - caving
+status: seed
+created: 2025-01-03
+updated: 2026-10-13
 ---
 
-# About
+# Mimbi Caves
+
+## Overview
 
 From [https://www.showcaves.com/english/au/caves/Mimbi.html](https://www.showcaves.com/english/au/caves/Mimbi.html)
 
@@ -29,3 +31,23 @@ The Mimbi Caves formed inside Devonian limestone and were a place of deep spirit
 The tours do not require any caving, nevertheless the caves are not developed as show caves. There are no trails and no light, the walk into the caves is uneven. The floor is mostly level, but it might be necessary to climb or stoop, good walking shoes are advisable. Helmets are provided, lamps if necessary too. We recommend walking shoes, sun protection, water, if you have bring your own helmet with headlamp. The caves are dry, so there is low danger to get dirty.
 
 There is also a new campground with modern infrastructure. That's a good way to make it to the 8 o'clock tour.
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Western Australia
+- **Suburb:** Shire of Halls Creek
+- **Address:** Shire of Halls Creek, Western Australia, AUS, 6770
+- **Latitude:** -18.72274
+- **Longitude:** 126.06864
+- **Altitude:** 237 m
+
+### Access and warnings
+
+- **Access notes:** - \[Source\](https://www.mimbicaves.com.au/)

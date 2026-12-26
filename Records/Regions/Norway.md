@@ -1,20 +1,35 @@
 ---
 title: "Norway"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Europe]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/norway
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Norway
 
-No records are included in this section of the prepared update.
+## Overview
 
-# Caves
+* Jani Santala - Black Duck Diving
+* Orca Snorkelling in Lofoten
+
+Plura Cave in Rana, Norway, is accessible for diving year-round
+
+## Details
+
+### Location
+
+- **Region:** Europe
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/europe/norway>
+
+## Caves
 
 - [Jordbrugrotta](../Norway/Jordbrugrotta.md)
 - [Litjåga](../Norway/Litj%C3%A5ga.md)
@@ -22,14 +37,7 @@ No records are included in this section of the prepared update.
 - [Plura](../Norway/Plura.md)
 - [Tjoarvekrajgge](../Norway/Tjoarvekrajgge.md)
 
-# About
-
-* Jani Santala - Black Duck Diving
-* Orca Snorkelling in Lofoten
-
-Plura Cave in Rana, Norway, is accessible for diving year-round
-
-# Cave Notes
+## Notes
 
 - Jordbrugrotta Farm, [Plura](https://ngdf.shorthandstories.com/?page_id=421&lang=en#section-English-JQuw9Txawq) in Rana
     * [Plura Week](http://ngdf.no/?page_id=421&lang=en) (Friday Week 31 to Friday Week 32), Organised by [NGDF](https://www.facebook.com/NorskGrottedykkerforbund/) 
@@ -46,6 +54,6 @@ Plura Cave in Rana, Norway, is accessible for diving year-round
 	* In Røyrvik, there are several caves that have been explored and are still being explored. The caves are shallow, and here it is nice to use side-mounted equipment.
 * Dumdalen - https://www.youtube.com/watch?v=U1c83mvyRH8
 
-# Source notes
+## Source notes
 
 [Baltic Circle Diving tour](https://balticcirclediving.com/) (May-Sept 2019) Tiff Norberg

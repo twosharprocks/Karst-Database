@@ -1,19 +1,41 @@
 ---
 title: "Victoria"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "[[Australia]]"
 tags:
   - caving
-region: "[[Australia]]"
-catalog-type: "region"
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Victoria
+
+## Overview
+
+* [Elk River](http://www.cavediving.net.au/index.php/siteinfo/?site=56) - [Buchan Caves](../Victoria/Buchan%20Caves.md)
+* “Hutchinson property” near Casterton?
+* Daylesford? Where is the spring water coming from?
+* Bendigo
+	* [Calivil/Renmark Aquifer](https://geoscience-unclassified.s3.amazonaws.com/ERPublications/reports/maps/hydrogeology/G27199_hydrogeol_Bendigo-Deniliquin_250k_600dpi_colour.pdf?response-content-disposition=inline%3B%20filename%3D%22G27199_hydrogeol_Bendigo-Deniliquin_250k_600dpi_colour.pdf%22&response-content-type=application%2Fpdf&AWSAccessKeyId=AKIAILARA4VCSSNMR2YQ&Expires=1731306337&Signature=4dM%2F7m4Rbl%2FpmujRBfTorY2EPe0%3D)
+* Limestone Cliff Regions
+	* [Twelve Apostles](https://www.google.com/maps/place/Twelve+Apostles/@-38.6704241,143.11058,2332m/data=!3m1!1e3!4m6!3m5!1s0xaa829e11284f6811:0xd1ed6bbc329b8df0!8m2!3d-38.6621015!4d143.1050917!16zL20vMDEyZjBu?entry=ttu&g_ep=EgoyMDI0MTEwNi4wIKXMDSoASAFQAw%3D%3D)
+	* Loch Ard Gorge
+	* London Arch (formerly London Bridge)
+	* [The Grotto](../Victoria/The%20Grotto.md)
+	* Bay of Islands Coastal Park
+
+## Details
+
+### Location
+
+- **Region:** Australia
+
+## Sub-regions
 
 - [Byaduk Caves](Byaduk%20Caves.md)
 
-# Caves
+## Caves
 
 - [Bats Ridge Cave - Location TBC](../Victoria/Bats%20Ridge%20Cave%20-%20Location%20TBC.md)
 - [Big Cave](../Victoria/Big%20Cave.md)
@@ -119,29 +141,15 @@ catalog-type: "region"
 - [Winnap Sinkholes - dcb00f2f](../Victoria/Winnap%20Sinkholes%20-%20dcb00f2f.md)
 - [Yumbuk Cave Network](../Victoria/Yumbuk%20Cave%20Network.md)
 
-# About
+## Images
 
-* [Elk River](http://www.cavediving.net.au/index.php/siteinfo/?site=56) - [Buchan Caves](../Victoria/Buchan%20Caves.md)
-* “Hutchinson property” near Casterton?
-* Daylesford? Where is the spring water coming from?
-* Bendigo
-	* [Calivil/Renmark Aquifer](https://geoscience-unclassified.s3.amazonaws.com/ERPublications/reports/maps/hydrogeology/G27199_hydrogeol_Bendigo-Deniliquin_250k_600dpi_colour.pdf?response-content-disposition=inline%3B%20filename%3D%22G27199_hydrogeol_Bendigo-Deniliquin_250k_600dpi_colour.pdf%22&response-content-type=application%2Fpdf&AWSAccessKeyId=AKIAILARA4VCSSNMR2YQ&Expires=1731306337&Signature=4dM%2F7m4Rbl%2FpmujRBfTorY2EPe0%3D)
-* Limestone Cliff Regions
-	* [Twelve Apostles](https://www.google.com/maps/place/Twelve+Apostles/@-38.6704241,143.11058,2332m/data=!3m1!1e3!4m6!3m5!1s0xaa829e11284f6811:0xd1ed6bbc329b8df0!8m2!3d-38.6621015!4d143.1050917!16zL20vMDEyZjBu?entry=ttu&g_ep=EgoyMDI0MTEwNi4wIKXMDSoASAFQAw%3D%3D)
-	* Loch Ard Gorge
-	* London Arch (formerly London Bridge)
-	* [The Grotto](../Victoria/The%20Grotto.md)
-	* Bay of Islands Coastal Park
+- [Victoria - F098-006](../../Assets/0c92ab19112062aaf8a9bf57158339a431395df4b3bf128e7f88b0e2234124ad.jpg)
 
-# Trips
+## Trips
 
 - Photogrammetry - [Grace Cave](../Mount%20Gambier%20-%20Lower%20South%20East/Grace%20Cave.md), Bat Ridge, Glenelg River
 
-# Source notes
+## Source notes
 
 [Agriculture Victoria](https://vro.agriculture.vic.gov.au/dpi/vro/glenregn.nsf/pages/landform_sites_sig_map) - Sites of Geological and Geomorphological Significance
  [Volcanic Cave Areas in Victoria](http://st1.asflib.net/MEDIA/ASF-CD/ASF-M-00026/SRK/GKR/WebPages/VCAreas.htm)
-
-# Images
-
-- [Victoria - F098-006](../../Assets/0c92ab19112062aaf8a9bf57158339a431395df4b3bf128e7f88b0e2234124ad.jpg)

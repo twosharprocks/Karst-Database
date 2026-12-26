@@ -1,20 +1,33 @@
 ---
 title: Goa Matano Spring
-created: 2026-10-22
-updated: 2026-10-22
-status: seed
 catalog-type: cave
-tags:
-  - caving
 region: "[[Sulawesi]]"
 sub-region: "[[Muna Island]]"
 verification: unverified
+tags:
+  - caving
+status: seed
+created: 2026-10-22
+updated: 2026-10-22
 ---
 
-# Notes
+# Goa Matano Spring
+
+## Details
+
+### Location
+
+- **Region:** Sulawesi
+- **Subregion:** Muna Island
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 - Goa Matano Spring, -5.4271, 122.5664, Emergent spring near cave entrance west of Matano; part of dynamic karst drainage system.
 
-# References
+## References
 
 - [Muna Island](../Regions/Muna%20Island.md)

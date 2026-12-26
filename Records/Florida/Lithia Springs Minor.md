@@ -1,26 +1,53 @@
 ---
 title: "Lithia Springs Minor"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Lithia"
+address: "Lithia Springs Rd, Lithia, Florida, USA, 33547"
 latitude: 27.865229999999997
 longitude: -82.231
-suburb: "Lithia"
-region: "[[United States]]"
-cavedb: "https://app.cavedb.net/share/4a06eb30-75a2-4a62-b6e2-8d393764caf4.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "4 m"
-address: "Lithia Springs Rd, Lithia, Florida, USA, 33547"
 goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/4a06eb30-75a2-4a62-b6e2-8d393764caf4.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Lithia Springs Minor
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Lithia
+- **Address:** Lithia Springs Rd, Lithia, Florida, USA, 33547
+- **Latitude:** 27.86523
+- **Longitude:** -82.231
+- **Altitude:** 4 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

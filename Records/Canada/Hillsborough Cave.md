@@ -1,28 +1,55 @@
 ---
 title: "Hillsborough Cave"
-created: 2023-08-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 45.902240000000006
-longitude: -64.67849000000001
-state: "New Brunswick"
-suburb: "Hillsborough Parish"
 aliases:
   - "White Cave"
   - "Gypsum Cave"
 region: "[[Canada]]"
-cavedb: "https://app.cavedb.net/share/1d8b3296-79f3-4d95-b9d1-0337dd809e97.html"
-catalog-type: "cave"
-altitude: "73 m"
+state: "New Brunswick"
+suburb: "Hillsborough Parish"
 address: "798, Fairview Rd, Hillsborough Parish, New Brunswick, CAN, E4H"
-source: "Trailpeak.com"
+latitude: 45.902240000000006
+longitude: -64.67849000000001
+altitude: "73 m"
 tourism_potential: "Medium"
+source: "Trailpeak.com"
+cavedb: "https://app.cavedb.net/share/1d8b3296-79f3-4d95-b9d1-0337dd809e97.html"
+tags:
+  - caving
+status: seed
+created: 2023-08-11
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Hillsborough Cave
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** White Cave; Gypsum Cave
+
+### Location
+
+- **Region:** Canada
+- **State:** New Brunswick
+- **Suburb:** Hillsborough Parish
+- **Address:** 798, Fairview Rd, Hillsborough Parish, New Brunswick, CAN, E4H
+- **Latitude:** 45.90224
+- **Longitude:** -64.67849
+- **Altitude:** 73 m
+
+### Amenities
+
+- **Tourism potential:** Medium
+
+### Sources and verification
+
+- **Source:** Trailpeak.com
+
+## Notes
 
 - **Magnificentrocks:** https://magnificentrocks-rochesmagnifique.ca/the_periods-les_periodes/lower_carboniferous-carbonifere_inferieur/familiar_landscapes-paysages_familiers/gypsum_caves_hillsborough-hillsborough_grottes_de_gypse-eng/
 
@@ -33,7 +60,7 @@ tourism_potential: "Medium"
 The caves are open to the public on cave trekking tours called White Caves Adventure offered by the Baymount Outdoor Adventure Inc. The tours take three hours, including the walk to the cave entrance and back. The caves are not difficult, but its necessary to stoop and there is one three meter long crawl. The cave is rather cold, warm clothes are recommended. Also caveing gear if poassible, sturdy shoes, gloves. Helmet and headlamp are provided."
 - **Cancaver.ca:** https://www.cancaver.ca/prov/nb/white.htm
 
-# References
+## References
 
 - [Youtube](https://www.youtube.com/watch?v=CL7oqlxDlts)
 - [Trailpeak.com](https://trailpeak.com/trails/hillsborough-cave-near-moncton-nb-10618)

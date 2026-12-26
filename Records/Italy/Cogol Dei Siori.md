@@ -1,27 +1,55 @@
 ---
 title: "Cogol Dei Siori"
-created: 2023-06-30
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 45.84476699999999
-longitude: 11.668157999999949
-state: "Veneto"
-suburb: "Valbrenta"
 aliases:
   - "Grotte Di Oliero"
 region: "[[Italy]]"
-cavedb: "https://app.cavedb.net/share/322b2b43-d7a1-4ecb-9554-9242dd84d5ca.html"
-catalog-type: "cave"
-altitude: "153 m"
+state: "Veneto"
+suburb: "Valbrenta"
 address: "60A, Via Oliero di Sotto, Valbrenta, Veneto, ITA, 36029"
+latitude: 45.84476699999999
+longitude: 11.668157999999949
+altitude: "153 m"
 exploration_potential: "Medium"
 goes_to_water: "Yes"
+cavedb: "https://app.cavedb.net/share/322b2b43-d7a1-4ecb-9554-9242dd84d5ca.html"
+tags:
+  - caving
+status: seed
+created: 2023-06-30
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Cogol Dei Siori
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** Grotte Di Oliero
+
+### Location
+
+- **Region:** Italy
+- **State:** Veneto
+- **Suburb:** Valbrenta
+- **Address:** 60A, Via Oliero di Sotto, Valbrenta, Veneto, ITA, 36029
+- **Latitude:** 45.844767
+- **Longitude:** 11.668158
+- **Altitude:** 153 m
+
+### Cave and exploration data
+
+- **Exploration potential:** Medium
+- **Goes to water:** Yes
+
+## Images
+
+- [Cogol Dei Siori - 584_system](../../Assets/1f1950e09e1c61ee66a2486acfc57df9022bfb5e460f06dfaa0bb559adabba64.gif)
+
+## Notes
 
 Description: The entrance has a rectangular shape about 3 feet high and 12 wide at the bottom and the Oliero river flows very strong. Up the River for 20 meters, we are facing a small lake that sinks to 13 meters. From this pond, fed by the siphon below the water that comes out the form, along with the source of the Caves of his place, the river Oliero.
 
@@ -37,10 +65,6 @@ At the bottom of the pond open the tunnel to -12 m. The gallery is conveyed to t
 
 The passage discovered by Bolanz is on the right of the mill, while proceeding along the left leads to a narrow vertical slot, very difficult to cross, but not impossible, also leads to the continuation of the siphon, which changes completely after the mill's aspect. After rolling the gallery becomes much higher and wider, this means that you do not receive more than the current. Both the walls and the ceiling look like a cave in the rock erodes easily, and in fact the floor is completely littered with boulders of collapse. From this point the tunnel began to sink rapidly and reaches a depth of -55, and then continue up and down, a slight drop down to -80 where, after traveling 880 meters from the entrance, opening a vast hall whose continuation has not yet been found.
 
-# Images
-
-- [Cogol Dei Siori - 584_system](../../Assets/1f1950e09e1c61ee66a2486acfc57df9022bfb5e460f06dfaa0bb559adabba64.gif)
-
-# References
+## References
 
 - [Cave Atlas](http://caveatlas.com/systems/system.asp?ID=584&co=IT)

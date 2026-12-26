@@ -1,19 +1,23 @@
 ---
 title: "Mount Gambier - Lower South East"
-created: 2026-06-19
-updated: 2026-12-10
-status: seed
+catalog-type: "region"
+region: "[[South Australia]]"
 tags:
   - caving
-region: "[[South Australia]]"
-catalog-type: "region"
+status: seed
+created: 2026-06-19
+updated: 2026-12-10
 ---
 
-# Sub-regions
+# Mount Gambier - Lower South East
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
+
+- **Region:** South Australia
+
+## Caves
 
 - [5L019 - Englebrecht's East](5L019%20-%20Englebrecht%27s%20East.md)
 - [5L20 - Englebrecht's West](../Mount%20Gambier%20-%20Lower%20South%20East/5L20%20-%20Englebrecht%27s%20West.md)
@@ -55,11 +59,11 @@ No records are included in this section of the prepared update.
 - [The Sisters Sinkhole - 5L43-44](../Mount%20Gambier%20-%20Lower%20South%20East/The%20Sisters%20Sinkhole%20-%205L43-44.md)
 - [The Three Sisters - 5L13](../Mount%20Gambier%20-%20Lower%20South%20East/The%20Three%20Sisters%20-%205L13.md)
 
-# Source notes
+## Source notes
 
 Site Bookings
 
-# References
+## References
 
 - [Lower South East Cave Reference (Horne, 1993)](../../Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/Lower%20South%20East%20Cave%20Reference%20%28Horne%2C%201993%29.pdf)
 - [Cavities in Mt Gambier Township (Mott) - MAP](../../Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/Cavities%20in%20Mt%20Gambier%20Township%20%28Mott%29.pdf)

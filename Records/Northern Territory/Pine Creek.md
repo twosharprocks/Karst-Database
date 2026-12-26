@@ -1,24 +1,38 @@
 ---
 title: "Pine Creek"
-created: 2023-04-16
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
+region: "[[Australia]]"
+sub-region: "[[Northern Territory]]"
+suburb: "Pine Creek"
+address: "Goldfields Rd, Pine Creek, Northern Territory, AUS, 0847"
 latitude: -13.828000847524208
 longitude: 131.82904422283173
-suburb: "Pine Creek"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/d5bdd13a-a509-495f-9d53-f11276bfd74e.html"
-catalog-type: "cave"
-sub-region: "[[Northern Territory]]"
 altitude: "206 m"
-address: "Goldfields Rd, Pine Creek, Northern Territory, AUS, 0847"
+cavedb: "https://app.cavedb.net/share/d5bdd13a-a509-495f-9d53-f11276bfd74e.html"
+tags:
+  - caving
+status: seed
+created: 2023-04-16
+updated: 2026-10-13
 ---
 
-# Source notes
+# Pine Creek
 
-## Trimix Divers — Pine Creek
+## Details
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Northern Territory
+- **Suburb:** Pine Creek
+- **Address:** Goldfields Rd, Pine Creek, Northern Territory, AUS, 0847
+- **Latitude:** -13.828001
+- **Longitude:** 131.829044
+- **Altitude:** 206 m
+
+## Source notes
+
+### Trimix Divers — Pine Creek
 
 OK, it’s out of the bag. NT has a new freshwater dive site located a few weeks ago by Dr Jeff Swann from Darwin. The info he gathered from the Mines Department confirmed a max depth of 135m in the old goldmine open cut shaft of Pine Creek, 224km south of Darwin. It is a large (250m x 700m) site, blue in appearance with good access via the approach road on the South East corner of the lake. Water quality is confirmed as good with plans to make it a public recreation area in the near future. It is certainly considerably healthier than Rum Jungle!
 On Saturday, Dr Natasha Mitchell, Dr Jeff Swann and I dived the site. Jeff and Tash dived to 56m finding 5m viz in the first 20m opening out to 8m below that, temperature a cool (for NT) 24 degrees. I dived to 72m, finding the step cut mine to continue downwards, confirming the information previously given. Dim daylight was still present at 72m, although lights were required. In our surface interval we used a zodiac, portable sounder and compass to plot the rough layout of the site. Unfortunately the sounder (rated to 200m) would not give us readings past 79m, but we did manage to plot the area it doesn’t read, giving us a good indication of where the depth is. Future efforts will hopefully reveal official plans of the site otherwise a decent survey will be conducted.
@@ -27,6 +41,6 @@ On Monday, Jack Martins, Claire Elliott and I returned, Jack and Claire doing an
 
 Thanks to Jeff Swann for finding such a bottler of a site. It will certainly make an ideal sinkhole/trimix training site for NT divers.
 
-# References
+## References
 
 - [Trimix Divers — Pine Creek](https://www.trimixdivers.com/trimix5/?p=4893)

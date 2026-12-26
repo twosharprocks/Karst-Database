@@ -1,24 +1,49 @@
 ---
 title: "Ryles Spring"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+address: "USA"
 latitude: 28.686919999999986
 longitude: -82.61416600000001
-region: "[[United States]]"
-cavedb: "https://app.cavedb.net/share/b5f00638-ddd9-4ef4-87de-a7f716fca301.html"
-catalog-type: "cave"
 altitude: "1 m"
-address: "USA"
 goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/b5f00638-ddd9-4ef4-87de-a7f716fca301.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Ryles Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Address:** USA
+- **Latitude:** 28.68692
+- **Longitude:** -82.614166
+- **Altitude:** 1 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

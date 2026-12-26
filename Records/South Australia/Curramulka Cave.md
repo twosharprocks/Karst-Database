@@ -1,13 +1,20 @@
 ---
 title: Curramulka Cave
-created: 2026-04-13
-updated: 2026-08-30
-status: seed
+catalog-type: "cave"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
 tags:
   - caving
-region: "[[Australia]]"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
+status: seed
+created: 2026-04-13
+updated: 2026-08-30
 ---
 
+# Curramulka Cave
 
+## Details
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia

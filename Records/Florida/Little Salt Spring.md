@@ -1,29 +1,59 @@
 ---
 title: "Little Salt Spring"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Sarasota County"
+address: "6879-6995, W Price Blvd, Sarasota County, Florida, USA, 34287"
 latitude: 27.07449600000001
 longitude: -82.23325599999998
-suburb: "Sarasota County"
-region: "[[United States]]"
-rating: TDI Open Water Scuba Diver
-cavedb: "https://app.cavedb.net/share/10a6d156-0b79-4ba3-834a-456f7c257b7c.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "6 m"
-address: "6879-6995, W Price Blvd, Sarasota County, Florida, USA, 34287"
+goes_to_water: "Yes"
+rating: TDI Open Water Scuba Diver
 cave_rating: "OpenWater"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/10a6d156-0b79-4ba3-834a-456f7c257b7c.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Little Salt Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Sarasota County
+- **Address:** 6879-6995, W Price Blvd, Sarasota County, Florida, USA, 34287
+- **Latitude:** 27.074496
+- **Longitude:** -82.233256
+- **Altitude:** 6 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Open Water Scuba Diver
+- **Cave rating:** OpenWater
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 31.
 

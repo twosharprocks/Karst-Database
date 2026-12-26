@@ -1,30 +1,52 @@
 ---
 title: "Arch Cave"
-created: 2023-06-28
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Australia]]"
+sub-region: "[[New South Wales]]"
+suburb: "Borenore"
+address: "Arch Trak, Borenore, New South Wales, AUS, 2800"
 latitude: -33.254092000000014
 longitude: 148.93805099999997
-suburb: "Borenore"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/41f92938-7190-4f47-b714-2cfb50191811.html"
-catalog-type: "cave"
-sub-region: "[[New South Wales]]"
 altitude: "684 m"
-address: "Arch Trak, Borenore, New South Wales, AUS, 2800"
 source: "National Parks NSW"
+cavedb: "https://app.cavedb.net/share/41f92938-7190-4f47-b714-2cfb50191811.html"
+tags:
+  - caving
+status: seed
+created: 2023-06-28
+updated: 2026-10-13
 ---
 
-# About
+# Arch Cave
+
+## Overview
 
 Borenore Karst Conservation Reserve
 
-# Source notes
+## Details
 
-## ASF slide images
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** New South Wales
+- **Suburb:** Borenore
+- **Address:** Arch Trak, Borenore, New South Wales, AUS, 2800
+- **Latitude:** -33.254092
+- **Longitude:** 148.938051
+- **Altitude:** 684 m
+
+### Sources and verification
+
+- **Source:** National Parks NSW
+
+## Source notes
+
+### ASF slide images
 
 Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves the catalogue description and links to its source record.
 
@@ -48,6 +70,6 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 
 <!-- ASF slide images: end -->
 
-# References
+## References
 
 - [National Parks NSW](https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/arch-loop-track/map)

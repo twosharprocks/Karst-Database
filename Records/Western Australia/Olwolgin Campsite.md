@@ -1,20 +1,36 @@
 ---
 title: "Olwolgin Campsite"
-created: 2024-07-05
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Campsite"
+region: "[[Australia]]"
+sub-region: "[[Western Australia]]"
+suburb: "Madura"
+address: "Madura, Western Australia, AUS, 6443"
 latitude: -32.07842299999999
 longitude: 126.534088
-suburb: "Madura"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/bc0e912a-76f3-4846-89f0-d616acdc64d8.html"
-catalog-type: "cave"
-sub-region: "[[Western Australia]]"
 altitude: "13 m"
-address: "Madura, Western Australia, AUS, 6443"
+cavedb: "https://app.cavedb.net/share/bc0e912a-76f3-4846-89f0-d616acdc64d8.html"
+tags:
+  - caving
+status: seed
+created: 2024-07-05
+updated: 2026-10-13
 ---
 
+# Olwolgin Campsite
 
+## Details
+
+### Identification
+
+- **Feature type:** Campsite
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Western Australia
+- **Suburb:** Madura
+- **Address:** Madura, Western Australia, AUS, 6443
+- **Latitude:** -32.078423
+- **Longitude:** 126.534088
+- **Altitude:** 13 m

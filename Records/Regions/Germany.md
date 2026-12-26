@@ -1,20 +1,32 @@
 ---
 title: "Germany"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Europe]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/germany
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Germany
 
-No records are included in this section of the prepared update.
+## Overview
 
-# Caves
+Miltitz Chalk Mine (Leipzig), Nuttlar Mine (Bestwig)
+
+## Details
+
+### Location
+
+- **Region:** Europe
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/europe/germany>
+
+## Caves
 
 - [Aachtopf](../Germany/Aachtopf.md)
 - [Blaues Auge](../Germany/Blaues%20Auge.md)
@@ -34,7 +46,3 @@ No records are included in this section of the prepared update.
 - [Schwalefeld](../Germany/Schwalefeld.md)
 - [Wimsener Höhle](../Germany/Wimsener%20H%C3%B6hle.md)
 - [Wulfbachquellhöhle](../Germany/Wulfbachquellh%C3%B6hle.md)
-
-# About
-
-Miltitz Chalk Mine (Leipzig), Nuttlar Mine (Bestwig)

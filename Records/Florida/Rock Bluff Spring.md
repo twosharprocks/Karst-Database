@@ -1,29 +1,59 @@
 ---
 title: "Rock Bluff Spring"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Gilchrist County"
+address: "6560, Unnamed Road, Gilchrist County, Florida, USA, 32619"
 latitude: 29.79889000000003
 longitude: -82.918968
-suburb: "Gilchrist County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/5fced255-20a5-4408-a819-37bbc2e6e9f0.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "4 m"
-address: "6560, Unnamed Road, Gilchrist County, Florida, USA, 32619"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/5fced255-20a5-4408-a819-37bbc2e6e9f0.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Rock Bluff Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Gilchrist County
+- **Address:** 6560, Unnamed Road, Gilchrist County, Florida, USA, 32619
+- **Latitude:** 29.79889
+- **Longitude:** -82.918968
+- **Altitude:** 4 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

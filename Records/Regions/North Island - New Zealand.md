@@ -1,19 +1,23 @@
 ---
 title: "North Island - New Zealand"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "region"
+region: "[[New Zealand]]"
 tags:
   - caving
-region: "[[New Zealand]]"
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Sub-regions
+# North Island - New Zealand
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
+
+- **Region:** New Zealand
+
+## Caves
 
 - [Aranui Cave](../North%20Island%20-%20New%20Zealand/Aranui%20Cave.md)
 - [Gardner's Gut](../North%20Island%20-%20New%20Zealand/Gardner%27s%20Gut.md)

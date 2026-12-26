@@ -1,21 +1,34 @@
 ---
 title: "Lobo Cave"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Philippines]]"
 sub-region: "[[Samar]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Lobo Cave
+
+## Details
+
+### Location
+
+- **Region:** Philippines
+- **Subregion:** Samar
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 - [Lobo Cave](https://www.facebook.com/groups/caversgroup/posts/10161613837108639) 
 	- https://www.facebook.com/100070070856617/videos/3645016909127224/
 
-# References
+## References
 
 - [Philippines](../Regions/Philippines.md)

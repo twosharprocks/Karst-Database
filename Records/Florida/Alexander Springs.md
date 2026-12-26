@@ -1,25 +1,51 @@
 ---
 title: "Alexander Springs"
-created: 2023-07-23
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Sinkhole"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Astor"
+address: "NF-445-4.9F, Astor, Florida, USA, 32102"
 latitude: 29.081310523384673
 longitude: -81.57610416412354
-suburb: "Astor"
-region: "[[United States]]"
-cavedb: "https://app.cavedb.net/share/1853f41e-1fdd-4129-90bc-9b9867eaa151.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "3 m"
-address: "NF-445-4.9F, Astor, Florida, USA, 32102"
-source: "CaveAtlas"
 goes_to_water: "Yes"
+source: "CaveAtlas"
+cavedb: "https://app.cavedb.net/share/1853f41e-1fdd-4129-90bc-9b9867eaa151.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-23
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Alexander Springs
+
+## Details
+
+### Identification
+
+- **Feature type:** Sinkhole
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Astor
+- **Address:** NF-445-4.9F, Astor, Florida, USA, 32102
+- **Latitude:** 29.081311
+- **Longitude:** -81.576104
+- **Altitude:** 3 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Sources and verification
+
+- **Source:** CaveAtlas
+
+## Notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 
@@ -29,6 +55,6 @@ Description - Alexander Spring issues from a conical depression and has a large 
 
 Utilization - Alexander Spring is in the Ocala National Forest. Camping, swimming, scuba diving, and canoeing are available with full facilities.
 
-# References
+## References
 
 - [CaveAtlas](http://www.caveatlas.com/systems/system.asp?ID=114&co=US)

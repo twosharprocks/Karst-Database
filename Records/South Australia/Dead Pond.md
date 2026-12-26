@@ -1,24 +1,50 @@
 ---
 title: "Dead Pond"
-created: 2023-08-10
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Sinkhole"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Eight Mile Creek"
+address: "208, Galpins Rd, Eight Mile Creek, South Australia, AUS, 5291"
 latitude: -38.02498400000002
 longitude: 140.826281
-suburb: "Eight Mile Creek"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/7bd9f2c0-fe2a-4d4e-806c-ac8187e7251f.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
 altitude: "5 m"
-address: "208, Galpins Rd, Eight Mile Creek, South Australia, AUS, 5291"
-source: "MapCarta"
 goes_to_water: "Yes"
+source: "MapCarta"
+cavedb: "https://app.cavedb.net/share/7bd9f2c0-fe2a-4d4e-806c-ac8187e7251f.html"
+tags:
+  - caving
+status: seed
+created: 2023-08-10
+updated: 2026-10-13
 ---
 
-# References
+# Dead Pond
+
+## Details
+
+### Identification
+
+- **Feature type:** Sinkhole
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Eight Mile Creek
+- **Address:** 208, Galpins Rd, Eight Mile Creek, South Australia, AUS, 5291
+- **Latitude:** -38.024984
+- **Longitude:** 140.826281
+- **Altitude:** 5 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Sources and verification
+
+- **Source:** MapCarta
+
+## References
 
 - [MapCarta](https://mapcarta.com/W329604014)

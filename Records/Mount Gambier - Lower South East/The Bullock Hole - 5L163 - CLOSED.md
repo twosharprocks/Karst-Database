@@ -1,32 +1,66 @@
 ---
 title: "The Bullock Hole - 5L163 - CLOSED"
-created: 2026-06-18
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
-region: "[[South Australia]]"
+catalog-type: "cave"
 feature_type: "Sinkhole"
+reference: "L0163"
+region: "[[South Australia]]"
+sub-region: "[[Mount Gambier - Lower South East]]"
+suburb: "Mount Schank"
+address: "Sisters Rd, Mount Schank, South Australia, AUS, 5291"
 latitude: -37.893111000000005
 longitude: 140.65254900000002
-suburb: "Mount Schank"
-cavedb: "https://app.cavedb.net/share/fc947a71-c4a6-4a8d-94ed-b798155958c9.html"
-catalog-type: "cave"
-sub-region: "[[Mount Gambier - Lower South East]]"
 altitude: "16 m"
-address: "Sisters Rd, Mount Schank, South Australia, AUS, 5291"
-reference: "L0163"
-source: "Forestry SA"
 exploration_potential: "High"
 goes_to_water: "Yes"
-maximum_depth: "50 m"
 water_type: "Fresh"
 tidal: "No"
+maximum_depth: "50 m"
+source: "Forestry SA"
+cavedb: "https://app.cavedb.net/share/fc947a71-c4a6-4a8d-94ed-b798155958c9.html"
+tags:
+  - caving
+status: seed
+created: 2026-06-18
+updated: 2026-10-13
 ---
 
-# Source notes
+# The Bullock Hole - 5L163 - CLOSED
 
-## Lower South East Cave Reference — Page 318
+## Details
+
+### Identification
+
+- **Feature type:** Sinkhole
+- **Reference:** L0163
+
+### Location
+
+- **Region:** South Australia
+- **Subregion:** Mount Gambier - Lower South East
+- **Suburb:** Mount Schank
+- **Address:** Sisters Rd, Mount Schank, South Australia, AUS, 5291
+- **Latitude:** -37.893111
+- **Longitude:** 140.652549
+- **Altitude:** 16 m
+
+### Cave and exploration data
+
+- **Exploration potential:** High
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Water type:** Fresh
+- **Tidal:** No
+- **Maximum depth:** 50 m
+
+### Sources and verification
+
+- **Source:** Forestry SA
+
+## Source notes
+
+### Lower South East Cave Reference — Page 318
 
 The Bullock Hole is a favourite and classic-cave diving sinkhole in the Mount Gambier area.
 Located close to several other famous large "cenote"-style sinkholes on the property known as Barnoolut Estate, The Bullock Hole looks quite impressive when viewed from its sheer overhanging walls. Its calm water is usually fantastically-clear... a very enticing sight indeed for keen cave divers!
@@ -35,7 +69,7 @@ This sloping passage is actually more like an elongated room about five metres h
 A previous Manager of the property, Mr. Reg Watson, recently recounted the story surrounding the naming of The Bullock Hole. It relates to an occasion in the early 1920s when a large bullock (a castrated bull, for those city slickers who are ignorant about such things!) fell into the unfenced sinkhole and survived on hay which was lowered to it for several days, until it was finally extricated with the aid of a wooden block and tackle and two horses... an incident which was repeated in 1971 or 72, when another bullock fell in
 The feature entered CEGSA's Records sometime around 1975, when Ian D. Lewis was tidying up the Records during his monumental efforts to produce his "South Australian Cave Reference Book".
 
-# References
+## References
 
 - [Lower South East Cave Reference (Horne, 1993)](../../Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/Lower%20South%20East%20Cave%20Reference%20%28Horne%2C%201993%29.pdf)
 - [Cave Diving Down Under — 5L-163.gif](https://www.cavediving.net.au/images/articles/maps/5L-163.gif)

@@ -1,26 +1,30 @@
 ---
 title: "Gabon"
-created: 2026-09-11
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "[[Africa]]"
 tags:
   - caving
-region: "[[Africa]]"
-catalog-type: "region"
+status: seed
+created: 2026-09-11
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Gabon
 
-No records are included in this section of the prepared update.
-
-# Caves
-
-- [Mbenaltembe cave](../Gabon/Mbenaltembe%20cave.md)
-
-# About
+## Overview
 
 Gabon is a parent region used to organise cave notes. More specific administrative locations remain in each cave note's metadata.
 
-# References
+## Details
+
+### Location
+
+- **Region:** Africa
+
+## Caves
+
+- [Mbenaltembe cave](../Gabon/Mbenaltembe%20cave.md)
+
+## References
 
 - [Cave Regions](Cave%20Regions.md)

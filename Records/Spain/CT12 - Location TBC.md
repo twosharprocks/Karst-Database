@@ -1,35 +1,67 @@
 ---
 title: "CT12 - Location TBC"
-created: 2023-06-29
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 37.545915000000036
-longitude: -1.1718200000000252
-state: "Región de Murcia"
-suburb: "Cartagena"
 aliases:
   - "The Horseshoe"
 region: "[[Spain]]"
-cavedb: "https://app.cavedb.net/share/13341822-38de-42d1-9a74-08875551d1f8.html"
-catalog-type: "cave"
-altitude: "26 m"
+state: "Región de Murcia"
+suburb: "Cartagena"
 address: "Cartagena, Región de Murcia, ESP, 30868"
+latitude: 37.545915000000036
+longitude: -1.1718200000000252
+altitude: "26 m"
 vertical_access: "No"
 exploration_potential: "Medium"
-tourism_potential: "Medium"
 goes_to_water: "Yes"
+tourism_potential: "Medium"
+cavedb: "https://app.cavedb.net/share/13341822-38de-42d1-9a74-08875551d1f8.html"
+tags:
+  - caving
+status: seed
+created: 2023-06-29
+updated: 2026-10-13
 ---
 
-# About
+# CT12 - Location TBC
+
+## Overview
 
 Location estimated by Youtube video (https://www.youtube.com/watch?v=MtE2F48qz08) and numerous site descriptions.
 
 This location for CT12 does NOT correspond to the map shown in the GUE research document. CT12 is definitely in La Loberica, so likely GUE misidentification
 
-# Additional Notes
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** The Horseshoe
+
+### Location
+
+- **Region:** Spain
+- **State:** Región de Murcia
+- **Suburb:** Cartagena
+- **Address:** Cartagena, Región de Murcia, ESP, 30868
+- **Latitude:** 37.545915
+- **Longitude:** -1.17182
+- **Altitude:** 26 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** Medium
+- **Goes to water:** Yes
+
+### Amenities
+
+- **Tourism potential:** Medium
+
+## Notes
 
 CT12 & [Cueva Del Agua](Cueva%20Del%20Agua.md) – Cave Diving
 
@@ -51,7 +83,7 @@ I asked to dive to one of many Air Bubbles found inside the cave. This one being
 ----
 "The cave of La Loberica - the mouths of five caves with unusual flora and fauna, incluidng "La Herradura (the horseshoe, CT12), La Catedral (CT11) and La Cueva de los Enamorados (the cave of the beloved, CT17)."
 
-# References
+## References
 
 - [Youtube](https://www.youtube.com/watch?v=MtE2F48qz08)
 - [Shaun Yeo](https://www.shaunyeophotography.com/post/ct12-cueva-del-agua-cave-diving)

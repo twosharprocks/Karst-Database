@@ -1,29 +1,59 @@
 ---
 title: "Branford Spring"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Suwannee County"
+address: "614, SW Ivey Memorial Park Dr, Suwannee County, Florida, USA, 32008"
 latitude: 29.954538000000014
 longitude: -82.92881
-suburb: "Suwannee County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/583de1b1-f6c2-43a2-a69b-876242a046fa.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "3 m"
-address: "614, SW Ivey Memorial Park Dr, Suwannee County, Florida, USA, 32008"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/583de1b1-f6c2-43a2-a69b-876242a046fa.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Branford Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Suwannee County
+- **Address:** 614, SW Ivey Memorial Park Dr, Suwannee County, Florida, USA, 32008
+- **Latitude:** 29.954538
+- **Longitude:** -82.92881
+- **Altitude:** 3 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

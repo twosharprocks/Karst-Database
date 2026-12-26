@@ -1,22 +1,31 @@
 ---
 title: "Serbia"
-created: 2026-06-18
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "[[Europe]]"
+map: https://www.google.com/maps/place/
+smarttraveller: https://www.smartraveller.gov.au/destinations/europe/serbia
 tags:
   - expeditions
   - caving
-smarttraveller: https://www.smartraveller.gov.au/destinations/europe/serbia
-map: https://www.google.com/maps/place/
-region: "[[Europe]]"
-catalog-type: "region"
+status: seed
+created: 2026-06-18
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Serbia
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
+
+- **Region:** Europe
+
+### Sources and verification
+
+- **Map:** <https://www.google.com/maps/place/>
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/europe/serbia>
+
+## Caves
 
 - [Lazareva Pećina](../Serbia/Lazareva%20Pe%C4%87ina.md)
 - [Resava Spring](../Serbia/Resava%20Spring.md)
@@ -24,7 +33,7 @@ No records are included in this section of the prepared update.
 - [Vrelo Krupaje](../Serbia/Vrelo%20Krupaje.md)
 - [Vrelo Mlave](../Serbia/Vrelo%20Mlave.md)
 
-# Cave Notes
+## Notes
 
 [Vrelo Mlave](../Serbia/Vrelo%20Mlave.md), 44.1952, 21.7864, 
 - Powerful spring near Žagubica; explored to 80m depth.  

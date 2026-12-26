@@ -1,38 +1,75 @@
 ---
 title: "Cave Island"
-created: 2023-07-23
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: -34.990172
-longitude: 148.63780999999994
-suburb: "Yass Valley Council"
 aliases:
   - "Cave Flat"
-region: "[[Australia]]"
-rating: CDAA Cave, TDI Intro to Cave
-cavedb: "https://app.cavedb.net/share/ae437d0c-e4bd-4559-b286-b2ec172f8c30.html"
-catalog-type: "cave"
-sub-region: "[[New South Wales]]"
-altitude: "357 m"
-address: "2373, Burrinjuck Rd, Yass Valley Council, New South Wales, AUS, 2582"
 system_name: "[[Burrinjuck Dam]]"
-source: "TrimixDivers"
-cave_rating: "Cave"
-highest_cave_rating: "Advanced"
+region: "[[Australia]]"
+sub-region: "[[New South Wales]]"
+suburb: "Yass Valley Council"
+address: "2373, Burrinjuck Rd, Yass Valley Council, New South Wales, AUS, 2582"
+latitude: -34.990172
+longitude: 148.63780999999994
+altitude: "357 m"
 exploration_potential: "High"
 goes_to_water: "Yes"
+rating: CDAA Cave, TDI Intro to Cave
+cave_rating: "Cave"
+highest_cave_rating: "Advanced"
 water_type: "Fresh"
 tidal: "No"
+source: "TrimixDivers"
+cavedb: "https://app.cavedb.net/share/ae437d0c-e4bd-4559-b286-b2ec172f8c30.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-23
+updated: 2026-10-13
 ---
 
-# About
+# Cave Island
+
+## Overview
 
 Numerous caves in area (see https://www.trimixdivers.com/trimix5/?page_id=4378)
 
-# Additional Notes
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** Cave Flat
+- **System name:** Burrinjuck Dam
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** New South Wales
+- **Suburb:** Yass Valley Council
+- **Address:** 2373, Burrinjuck Rd, Yass Valley Council, New South Wales, AUS, 2582
+- **Latitude:** -34.990172
+- **Longitude:** 148.63781
+- **Altitude:** 357 m
+
+### Cave and exploration data
+
+- **Exploration potential:** High
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** CDAA Cave, TDI Intro to Cave
+- **Cave rating:** Cave
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+### Sources and verification
+
+- **Source:** TrimixDivers
+
+## Notes
 
 Cave Flat is after the Yass turnoff on the fwy now known as [Burrinjuck Dam](Burrinjuck%20Dam.md). This is not far from Canberra Australia’s Capital City .
 
@@ -42,6 +79,6 @@ The formations in these black limestone caves are WHITE so they stand out. The m
 
 As you can see in photos below. top pic is at 70% and bottom one at 7%.Here is a good link to find out Dam levels. There is approx 25 caves in this region only 3 are worth diving.
 
-# References
+## References
 
 - [Trimix Divers — Cave Island](https://www.trimixdivers.com/trimix5/?page_id=4378)

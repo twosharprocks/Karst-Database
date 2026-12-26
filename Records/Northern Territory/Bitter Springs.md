@@ -1,26 +1,45 @@
 ---
 title: "Bitter Springs"
-created: 2023-04-16
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
+region: "[[Australia]]"
+sub-region: "[[Northern Territory]]"
+suburb: "Mataranka"
+address: "Bitter Spgs, Mataranka, Northern Territory, AUS, 0852"
 latitude: -14.912523675439502
 longitude: 133.0896770954132
-suburb: "Mataranka"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/82187449-63f2-4b51-a6c3-b613b2a798b2.html"
-catalog-type: "cave"
-sub-region: "[[Northern Territory]]"
 altitude: "131 m"
-address: "Bitter Spgs, Mataranka, Northern Territory, AUS, 0852"
 exploration_potential: "Low"
 goes_to_water: "Yes"
+cavedb: "https://app.cavedb.net/share/82187449-63f2-4b51-a6c3-b613b2a798b2.html"
+tags:
+  - caving
+status: seed
+created: 2023-04-16
+updated: 2026-10-13
 ---
 
-# Source notes
+# Bitter Springs
 
-## Trimix Divers — Bitter Springs
+## Details
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Northern Territory
+- **Suburb:** Mataranka
+- **Address:** Bitter Spgs, Mataranka, Northern Territory, AUS, 0852
+- **Latitude:** -14.912524
+- **Longitude:** 133.089677
+- **Altitude:** 131 m
+
+### Cave and exploration data
+
+- **Exploration potential:** Low
+- **Goes to water:** Yes
+
+## Source notes
+
+### Trimix Divers — Bitter Springs
 
 Located near the township of Mataranka NT, these springs have the same source and characteristics as the more famous Mataranka Hot Springs with several notable differences.
 The water seeping out of the limestone at Bitter Springs comes from multpile point sources distributes over an area of perhaps 50m x 10m. Most are from small holes in the detritus filled floor of the spring’s waterway. None are penetrable. The water is crystal clear with a beautful blue tinge to it. It is a constant 34C and this is warmed by the limestone that holds and supplies it, not by any geothermal processes (same for Mataranka Hot Springs and [Katherine Hot Springs](Katherine%20Hot%20Springs.md)).
@@ -29,6 +48,6 @@ It is called Bitter Springs because the water actually does taste bitter ! There
 
 There are many caves and sinkholes in the area surrounding Mataranka. They are in the same limestone that supplies water to the Bitter, Mataranka & [Katherine Hot Springs](Katherine%20Hot%20Springs.md). It is quite possible and likely that some of these features will enable access to the (shallow) aquifer and make possible access to new cave diving sites.
 
-# References
+## References
 
 - [Trimix Divers — Bitter Springs](https://www.trimixdivers.com/trimix5/?p=4885)

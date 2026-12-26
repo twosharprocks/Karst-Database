@@ -1,20 +1,33 @@
 ---
 title: "Ono Spring Water"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Japan]]"
 sub-region: "[[Akiyoshidai]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Ono Spring Water
+
+## Details
+
+### Location
+
+- **Region:** Japan
+- **Subregion:** Akiyoshidai
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 - Ono Spring Water
 
-# References
+## References
 
 - [Akiyoshidai](../Regions/Akiyoshidai.md)

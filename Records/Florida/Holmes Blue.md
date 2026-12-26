@@ -1,29 +1,59 @@
 ---
 title: "Holmes Blue"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Holmes County"
+address: "1809, Hand, Holmes County, Florida, USA, 32464"
 latitude: 30.851670000000013
 longitude: -85.88584700000001
-suburb: "Holmes County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/c0666cbf-ca8f-42c3-b6bc-d699337084ad.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "15 m"
-address: "1809, Hand, Holmes County, Florida, USA, 32464"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/c0666cbf-ca8f-42c3-b6bc-d699337084ad.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Holmes Blue
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Holmes County
+- **Address:** 1809, Hand, Holmes County, Florida, USA, 32464
+- **Latitude:** 30.85167
+- **Longitude:** -85.885847
+- **Altitude:** 15 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

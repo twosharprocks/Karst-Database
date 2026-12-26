@@ -1,56 +1,104 @@
 ---
 title: "Molnár János"
-created: 2023-07-05
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 47.518100000000004
-longitude: 19.035930000000008
-state: "Budapest"
-suburb: "Budapest"
 aliases:
   - "Molnár János-barlang"
-region: "[[Hungary]]"
-rating: TDI Intro to Cave
-cavedb: "https://app.cavedb.net/share/bb631d82-d186-4aa4-ae7c-3a8804b916fc.html"
-catalog-type: "cave"
-altitude: "109 m"
-address: "46, Frankel Leó út, Budapest, Budapest, HUN, 1023"
 system_name: "Molnár János"
+region: "[[Hungary]]"
+state: "Budapest"
+suburb: "Budapest"
+address: "46, Frankel Leó út, Budapest, Budapest, HUN, 1023"
+latitude: 47.518100000000004
+longitude: 19.035930000000008
+altitude: "109 m"
+vertical_access: "No"
+entry_type: "Shore"
+entry_difficulty: "Easy"
+surveyed_length: "6000 m"
+exploration_potential: "Medium"
+goes_to_water: "Yes"
+rating: TDI Intro to Cave
 cave_rating: "Cave"
 highest_cave_rating: "Advanced"
-vertical_access: "No"
-exploration_potential: "Medium"
-tourism_potential: "Low"
-disabled_access_potential: "Low"
-goes_to_water: "Yes"
-surveyed_length: "6000 m"
+difficulty: "Hard"
 water_type: "Fresh"
 tidal: "No"
 temperature: "18–27 °C"
-difficulty: "Hard"
-entry_difficulty: "Easy"
-entry_type: "Shore"
+parking: "Excellent"
 has_showers: "Yes"
 has_toilets: "Yes"
 has_phone: "Yes"
 food: "Outstanding"
 family: "Outstanding"
-parking: "Excellent"
+tourism_potential: "Low"
+disabled_access_potential: "Low"
+cavedb: "https://app.cavedb.net/share/bb631d82-d186-4aa4-ae7c-3a8804b916fc.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-05
+updated: 2026-10-13
 ---
 
-# About
+# Molnár János
+
+## Overview
 
 The first underwater explorations started in 1950’s. In the 70’s and 80’s the divers of the FTSK Delfin dive club successfully explored and charted more than 400 meters of the cave system. They dived regularly this “old part” but in 2002 they found a new passage. The new part was huge, for example they charted a 86 meters long, 15 meters high and 27 meters wide hall. The cave system stretches out to more than 6 kilometres, but there are still plenty to discover in the depth.
 
-# Source notes
+## Details
 
-Cave system you say? Warm water you say? Who's up for a bit of urban diving?! 🤿
-Beneath the streets of central Budapest lies a vast underwater cave system heated by geothermal springs. With access literally hidden behind a curtain (!), 27 °C (80 °F) water in the upper layers, and at least 3.6 miles of passages (with more still unexplored), we reckon this has to be one of the most appealing city breaks out there!
+### Identification
 
-# Images
+- **Feature type:** Cave
+- **Aliases:** Molnár János-barlang
+- **System name:** Molnár János
+
+### Location
+
+- **Region:** Hungary
+- **State:** Budapest
+- **Suburb:** Budapest
+- **Address:** 46, Frankel Leó út, Budapest, Budapest, HUN, 1023
+- **Latitude:** 47.5181
+- **Longitude:** 19.03593
+- **Altitude:** 109 m
+
+### Access and warnings
+
+- **Vertical access:** No
+- **Entry type:** Shore
+- **Entry difficulty:** Easy
+
+### Cave and exploration data
+
+- **Surveyed length:** 6000 m
+- **Exploration potential:** Medium
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Intro to Cave
+- **Cave rating:** Cave
+- **Highest recorded cave rating:** Advanced
+- **Difficulty:** Hard
+- **Water type:** Fresh
+- **Tidal:** No
+- **Temperature:** 18–27 °C
+
+### Amenities
+
+- **Parking:** Excellent
+- **Showers:** Yes
+- **Toilets:** Yes
+- **Phone:** Yes
+- **Food:** Outstanding
+- **Family:** Outstanding
+- **Tourism potential:** Low
+- **Disabled access potential:** Low
+
+## Images
 
 - [Molnár János - Image 07](../../Assets/280d60e152e642f06e44ac2c8d3d0c626833cfb383b5699722dcf9821dc4c2f4.jpg)
 - [Molnár János - Molnar Janos](../../Assets/5f9ae55a6ce3b01ab6a2ae26a0583cd64ea70f3775cbd4ad7ca00481a6d8aee6.jpg)
@@ -64,7 +112,12 @@ Beneath the streets of central Budapest lies a vast underwater cave system heate
 - [Molnár János - Image 01](../../Assets/fe5c5e04ef75a92bc901a6af0d0d1faf31b7ea99a9a35344366a7ffd914d61e6.jpg)
 - [Molnár János - Image 06](../../Assets/ee892dae7032a7e9faf2c76d1582927b9d4379c8d5141ef1912ad81d3a25e9b2.jpg)
 
-# References
+## Source notes
+
+Cave system you say? Warm water you say? Who's up for a bit of urban diving?! 🤿
+Beneath the streets of central Budapest lies a vast underwater cave system heated by geothermal springs. With access literally hidden behind a curtain (!), 27 °C (80 °F) water in the upper layers, and at least 3.6 miles of passages (with more still unexplored), we reckon this has to be one of the most appealing city breaks out there!
+
+## References
 
 - [Facebook](https://www.facebook.com/fourthelementdive/posts/pfbid02ZnsDp1B5QsprAerkWxvHX9neV8VtCb45QaVa82zfAYN3dXKUZAc2Ct5ooAfkyELUl)
 - [CNN Travel](https://edition.cnn.com/2025/08/18/travel/budapest-diving-molnar-janos-cave)

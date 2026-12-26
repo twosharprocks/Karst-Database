@@ -1,15 +1,23 @@
 ---
 title: "Central America"
-created: 2026-03-29
-updated: 2026-10-28
-status: seed
+catalog-type: "region"
+region: "[[North America]]"
 tags:
   - caving
-region: "[[North America]]"
-catalog-type: "region"
+status: seed
+created: 2026-03-29
+updated: 2026-10-28
 ---
 
-# Sub-regions
+# Central America
+
+## Details
+
+### Location
+
+- **Region:** North America
+
+## Sub-regions
 
 - [Bahamas](Bahamas.md)
 - [Belize](Belize.md)
@@ -21,7 +29,3 @@ catalog-type: "region"
 - [Jamaica](Jamaica.md)
 - [Mexico](Mexico.md)
 - [Puerto Rico](Puerto%20Rico.md)
-
-# Caves
-
-No records are included in this section of the prepared update.

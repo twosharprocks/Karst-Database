@@ -1,29 +1,19 @@
 ---
 title: "Vietnam"
-created: 2026-06-19
-updated: 2026-10-31
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Asia]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/asia/vietnam
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-10-31
 ---
 
-# Sub-regions
+# Vietnam
 
-No records are included in this section of the prepared update.
+## Overview
 
-# Caves
-
-- [Ba Phong 1](../Vietnam/Ba%20Phong%201.md)
-- [Dong Son Cung](../Vietnam/Dong%20Son%20Cung.md)
-- [Hang Khe Ry cave system](../Vietnam/Hang%20Khe%20Ry%20cave%20system.md)
-- [Hang Son Doong](../Vietnam/Hang%20Son%20Doong.md)
-- [Múa Cave](../Vietnam/M%C3%BAa%20Cave.md)
-- [Vai Gioi Cave](../Vietnam/Vai%20Gioi%20Cave.md)
-
-# About
 Visit April to August (Dry Season)
 - Avoid Oct-Dec wet season (rain shuts caves)
 
@@ -44,11 +34,30 @@ Phong Nha - [Ke Bang National Park](https://maps.app.goo.gl/YgPCn8SP8coeJGpA7) (
 Quang Tri Province
 - Cha Noi-Khe Gat Area: 472 recorded caves, surveyed length of 254km
 
-# Source notes
+## Details
+
+### Location
+
+- **Region:** Asia
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/asia/vietnam>
+
+## Caves
+
+- [Ba Phong 1](../Vietnam/Ba%20Phong%201.md)
+- [Dong Son Cung](../Vietnam/Dong%20Son%20Cung.md)
+- [Hang Khe Ry cave system](../Vietnam/Hang%20Khe%20Ry%20cave%20system.md)
+- [Hang Son Doong](../Vietnam/Hang%20Son%20Doong.md)
+- [Múa Cave](../Vietnam/M%C3%BAa%20Cave.md)
+- [Vai Gioi Cave](../Vietnam/Vai%20Gioi%20Cave.md)
+
+## Source notes
 
 Philippe Crochet - [Facebook](https://www.facebook.com/PhilippeCrochetPhotographe) and [website](https://www.philippe-crochet.com/)
 Vietnam considering [Digital Nomad visa](https://www.thedigitalnomad.asia/inspiration/digital-nomads/vietnam-digital-nomad-visa/) similar to [Thailand's digital nomad visa](https://www.thedigitalnomad.asia/inspiration/digital-nomads/thailand-digital-nomad-visa/)
 
-# References
+## References
 
 - [Jungle Boss - Adventure Tours](https://junglebosstours.com/)

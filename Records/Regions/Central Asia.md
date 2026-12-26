@@ -1,21 +1,25 @@
 ---
-region: "[[Asia]]"
 title: "Central Asia"
-created: 2026-10-27
-updated: 2026-12-01
-status: seed
+catalog-type: "region"
+region: "[[Asia]]"
 tags:
   - caving
-catalog-type: "region"
+status: seed
+created: 2026-10-27
+updated: 2026-12-01
 ---
 
-# Sub-regions
+# Central Asia
+
+## Details
+
+### Location
+
+- **Region:** Asia
+
+## Sub-regions
 
 - [Kazakhstan](Kazakhstan.md)
 - [Kyrgyzstan](Kyrgyzstan.md)
 - [Tajikistan](Tajikistan.md)
 - [Uzbekistan](Uzbekistan.md)
-
-# Caves
-
-No records are included in this section of the prepared update.

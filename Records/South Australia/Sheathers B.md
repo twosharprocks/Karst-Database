@@ -1,36 +1,69 @@
 ---
 title: "Sheathers B"
-created: 2023-02-04
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "RockyOutcrop"
-latitude: -37.732696369999985
-longitude: 140.75534323
-suburb: "Wandilo"
 aliases:
   - "One Fourty Four"
-region: "[[Australia]]"
-rating: CDAA Cave, TDI Intro to Cave
-cavedb: "https://app.cavedb.net/share/c9d72c9a-fad4-425d-9b1b-270919681590.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
-altitude: "88 m"
-address: "Hinton Rd, Wandilo, South Australia, AUS, 5291"
 reference: "L0144b"
-source: "Forestry SA"
-cave_rating: "Cave"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Wandilo"
+address: "Hinton Rd, Wandilo, South Australia, AUS, 5291"
+latitude: -37.732696369999985
+longitude: 140.75534323
+altitude: "88 m"
 access_and_warnings: "Forestry"
+rating: CDAA Cave, TDI Intro to Cave
+cave_rating: "Cave"
+source: "Forestry SA"
+cavedb: "https://app.cavedb.net/share/c9d72c9a-fad4-425d-9b1b-270919681590.html"
+tags:
+  - caving
+status: seed
+created: 2023-02-04
+updated: 2026-10-13
 ---
 
-# About
+# Sheathers B
+
+## Overview
 
 Collapse - part of Sheathers but no obvious entrance
 
-# Source notes
+## Details
 
-## Lower South East Cave Reference — Page 286
+### Identification
+
+- **Feature type:** Rocky Outcrop
+- **Aliases:** One Fourty Four
+- **Reference:** L0144b
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Wandilo
+- **Address:** Hinton Rd, Wandilo, South Australia, AUS, 5291
+- **Latitude:** -37.732696
+- **Longitude:** 140.755343
+- **Altitude:** 88 m
+
+### Access and warnings
+
+- **Access notes:** Forestry
+
+### Diving data
+
+- **Recorded rating:** CDAA Cave, TDI Intro to Cave
+- **Cave rating:** Cave
+
+### Sources and verification
+
+- **Source:** Forestry SA
+
+## Source notes
+
+### Lower South East Cave Reference — Page 286
 
 Named after a previous landowner, Mr. J.M. Sheather of Wandilo, this interesting cave is more affectionately known simply as "144" by those of us who participated in the early major explorations of the early 1980s.
 The cave was reportedly first discovered sometime around 1963 or thereabouts, after a calf fell into the entrance hole. It was first explored and sketched by caving-type people in January 1972, when a CEGSA party made up of Grant Ellis, Gordon Ninnes, Ruth and Margrett Richardson and L. & B. Copping discovered that the first chamber was a fairly small affair (around 5 metres wide) containing a sizeable 3 metre deep lake, and prophetically, Grant wrote that "underwater exploration may prove worthwhile; ... the appropriate diving gear would be required".
@@ -39,10 +72,10 @@ A. Cox
 During the next 4 years, after a series of additional dives and digs (led by the author), more than half a kilometre of virgin passage had been discovered and mapped, and all but one major potential dig (at the end of the First Tunnel) had been exhausted. Much of the exploration involving the lower passages only took place because the water in the cave dropped almost a metre during that time as the pines grew overhead. This made exploration of almost the entire cave system possible... provided cavers were willing to swim in cold, quicksand-like mud which smelt like a sewer and covered their wetsuits up to their necks!
 The open, sandy entrance was made more secure by the installation of a metal tube and locking plate by the Woods and Forests Department in the mid-1980s.
 
-## Forestry SA
+### Forestry SA
 
 L0144B, Thin Roof: ?, Fence: ?. Dimensions: ? . Features: ?
 
-# References
+## References
 
 - [Lower South East Cave Reference (Horne, 1993)](../../Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/Lower%20South%20East%20Cave%20Reference%20%28Horne%2C%201993%29.pdf)

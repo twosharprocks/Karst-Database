@@ -1,20 +1,28 @@
 ---
 title: "Greece"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Europe]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/greece
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Greece
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
+
+- **Region:** Europe
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/europe/greece>
+
+## Caves
 
 - [Almiros Spring](../Greece/Almiros%20Spring.md)
 - [Aphrodite's Cave](../Greece/Aphrodite%27s%20Cave.md)
@@ -34,11 +42,11 @@ No records are included in this section of the prepared update.
 - [Sintzi Spring](../Greece/Sintzi%20Spring.md)
 - [Sykia Cave](../Greece/Sykia%20Cave.md)
 
-# Cave Notes
+## Notes
 
 - [Ζεστών Νερών (The hot water cave) near Siderocastro, Greece.](https://www.facebook.com/groups/caversgroup/permalink/10161597344538639/)
 	- https://maps.app.goo.gl/xZoGcPzY8uEJpLLG7
 
-# References
+## References
 
 - [Paros Divers - Facebook](https://www.facebook.com/parosdivers/)

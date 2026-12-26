@@ -1,20 +1,30 @@
 ---
-catalog-type: region
 title: Mallorca - Spain
-created: 2026-06-18
-updated: 2026-06-18
-status: seed
-tags:
-  - trips
+catalog-type: region
 region:
 sub-region:
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/spain
+tags:
+  - trips
+status: seed
+created: 2026-06-18
+updated: 2026-06-18
 ---
 
-# About
+# Mallorca - Spain
+
+## Overview
+
 Access is highly restricted - generally scientific research only, land owner relations are restricted
 
-# Caves
+## Details
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/europe/spain>
+
+## Caves
+
 - Avenc de s'Aigo 
 - Vallgornera cave
 - Sa Campana
@@ -23,11 +33,13 @@ Access is highly restricted - generally scientific research only, land owner rel
 - Cova de Cal Pesso
 - Torrent de Pareis
 - Coves de Gènova
-# Trips
+
+## Trips
+
 - [Deon Jones visited Sept 2024](https://www.facebook.com/deon.jones.50951/videos/852200763710860/) - ask him how he got access?!
 
 ---
 
-# Source notes
+## Source notes
 
 Thomas Heise (Caver in Mallorca) - [Facebook](https://www.facebook.com/groups/2205123638/user/523566992/)

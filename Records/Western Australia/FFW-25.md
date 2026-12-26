@@ -1,32 +1,61 @@
 ---
 title: "FFW-25"
-created: 2023-07-01
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "SolutionTube"
-latitude: -21.894000000000005
-longitude: 114.101
-suburb: "North West Cape"
 aliases:
   - "Defense Bore"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/322be30d-e55c-437d-8437-ef5178f4d296.html"
-catalog-type: "cave"
-sub-region: "[[Western Australia]]"
-altitude: "33 m"
-address: "North West Cape, Western Australia, AUS, 6707"
 system_name: "Cape Range"
-source: "Journal"
+region: "[[Australia]]"
+sub-region: "[[Western Australia]]"
+suburb: "North West Cape"
+address: "North West Cape, Western Australia, AUS, 6707"
+latitude: -21.894000000000005
+longitude: 114.101
+altitude: "33 m"
 exploration_potential: "Low"
 goes_to_water: "Yes"
+source: "Journal"
+cavedb: "https://app.cavedb.net/share/322be30d-e55c-437d-8437-ef5178f4d296.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-01
+updated: 2026-10-13
 ---
 
-# About
+# FFW-25
+
+## Overview
 
 Water bore
 
-# References
+## Details
+
+### Identification
+
+- **Feature type:** Solution Tube
+- **Aliases:** Defense Bore
+- **System name:** Cape Range
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Western Australia
+- **Suburb:** North West Cape
+- **Address:** North West Cape, Western Australia, AUS, 6707
+- **Latitude:** -21.894
+- **Longitude:** 114.101
+- **Altitude:** 33 m
+
+### Cave and exploration data
+
+- **Exploration potential:** Low
+- **Goes to water:** Yes
+
+### Sources and verification
+
+- **Source:** Journal
+
+## References
 
 - [Journal](https://journals.plos.org/plosone/article/file?type=printable&id=10.1371/journal.pone.0001618)

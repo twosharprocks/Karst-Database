@@ -1,51 +1,53 @@
 ---
 title: Kilsby's Sinkhole - 5L46
-created: 2026-06-18
-updated: 2026-10-28
-status: seed
-tags:
-  - caving
-region: "[[South Australia]]"
-rating: CDAA Deep Cavern, TDI Cavern
+catalog-type: cave
 feature_type: Sinkhole
-latitude: -37.892382999999995
-longitude: 140.676105
-suburb: The District Council of Grant
 aliases:
   - Kilsby Sinkhole
-cavedb: https://app.cavedb.net/share/4e882f22-006f-4b0b-b618-cf899cd8a5c3.html
-catalog-type: cave
-sub-region: "[[Mount Gambier - Lower South East]]"
-altitude: "18 m"
-address: "525, Unnamed Road, The District Council of Grant, South Australia, AUS, 5291"
 reference: "L0046"
-source: "Forestry SA"
+region: "[[South Australia]]"
+sub-region: "[[Mount Gambier - Lower South East]]"
+suburb: The District Council of Grant
+address: "525, Unnamed Road, The District Council of Grant, South Australia, AUS, 5291"
+latitude: -37.892382999999995
+longitude: 140.676105
+altitude: "18 m"
+access_and_warnings: "Graham Kilsby"
+land_use: "Private farming property"
+vertical_access: "No"
+entry_type: "Shore"
+entry_difficulty: "Intermediate"
+exploration_potential: "Low"
+goes_to_water: "Yes"
+rating: CDAA Deep Cavern, TDI Cavern
 cave_rating: "Basic"
 highest_cave_rating: "Advanced"
-vertical_access: "No"
-exploration_potential: "Low"
-tourism_potential: "High"
-disabled_access_potential: "Low"
-goes_to_water: "Yes"
-minimum_depth: "20 m"
-maximum_depth: "50 m"
+difficulty: "Hard"
 water_type: "Fresh"
 tidal: "No"
-difficulty: "Hard"
-entry_difficulty: "Intermediate"
-entry_type: "Shore"
+minimum_depth: "20 m"
+maximum_depth: "50 m"
+visibility: "Exceptionally clear"
+parking: "Outstanding"
 has_showers: "Yes"
 has_toilets: "Yes"
 has_phone: "Yes"
-parking: "Outstanding"
-access_and_warnings: "Graham Kilsby"
-land_use: "Private farming property"
-visibility: "Exceptionally clear"
+tourism_potential: "High"
+disabled_access_potential: "Low"
+source: "Forestry SA"
 metadata_sources:
   - "land_use, visibility: Cave Diving Down Under, https://www.cavediving.net.au/index.php/siteinfo/?site=33"
+cavedb: https://app.cavedb.net/share/4e882f22-006f-4b0b-b618-cf899cd8a5c3.html
+tags:
+  - caving
+status: seed
+created: 2026-06-18
+updated: 2026-10-28
 ---
 
-# About
+# Kilsby's Sinkhole - 5L46
+
+## Overview
 
 Kilsby Sinkhole is a naturally occurring karst sinkhole located on private property 10 kilometres south-west of Mount Gambier in South Australia. The sinkhole is renowned worldwide for its crystal clear water and extensive open caverns, making it a popular destination for recreational diving. The site is accessible only via prior bookings, which can be made online or by phone.
 
@@ -53,9 +55,76 @@ Kilsby Sinkhole is the only site of its kind in Australia that welcomes snorkell
 
 The sinkhole has an interesting history due to its use as a top-secret space for weapons research in the 1970s, resulting in a range of infrastructure being developed at the site, some of which is still present. An onsite museum space is currently in development which tells the story of this unique site.
 
-# Source notes
+## Details
 
-## Lower South East Cave Reference — Page 102
+### Identification
+
+- **Feature type:** Sinkhole
+- **Aliases:** Kilsby Sinkhole
+- **Reference:** L0046
+
+### Location
+
+- **Region:** South Australia
+- **Subregion:** Mount Gambier - Lower South East
+- **Suburb:** The District Council of Grant
+- **Address:** 525, Unnamed Road, The District Council of Grant, South Australia, AUS, 5291
+- **Latitude:** -37.892383
+- **Longitude:** 140.676105
+- **Altitude:** 18 m
+
+### Access and warnings
+
+- **Access notes:** Graham Kilsby
+- **Land use:** Private farming property
+- **Vertical access:** No
+- **Entry type:** Shore
+- **Entry difficulty:** Intermediate
+
+### Cave and exploration data
+
+- **Exploration potential:** Low
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** CDAA Deep Cavern, TDI Cavern
+- **Cave rating:** Basic
+- **Highest recorded cave rating:** Advanced
+- **Difficulty:** Hard
+- **Water type:** Fresh
+- **Tidal:** No
+- **Minimum depth:** 20 m
+- **Maximum depth:** 50 m
+- **Visibility:** Exceptionally clear
+
+### Amenities
+
+- **Parking:** Outstanding
+- **Showers:** Yes
+- **Toilets:** Yes
+- **Phone:** Yes
+- **Tourism potential:** High
+- **Disabled access potential:** Low
+
+### Sources and verification
+
+- **Source:** Forestry SA
+- **Metadata sources:** land\_use, visibility: Cave Diving Down Under, https://www.cavediving.net.au/index.php/siteinfo/?site=33
+
+## Images
+
+- [L0046 - Kilsbys Hole - 3Y2A5051](../../Assets/8342f9f3d74e0cee5ad8281111aebf4ab9f63c9b7bb32ac8340eb15298583fba.jpeg)
+- [L0046 - Kilsbys Hole - 3Y2A1560](../../Assets/1c6be798d5c252a5380fb8b955e94cf356d18b65043202da07ccb93daff72072.jpeg)
+- [L0046 - Kilsbys Hole - 3Y2A1549](../../Assets/946ce99c0357cfb94cf6ab7bd278e3b9c8deedb7236c550e94ae1356dd590fc4.jpeg)
+- [L0046 - Kilsbys Hole - 3Y2A5088](../../Assets/276bba78a3b60160e9db247266046b10b36cbf98bb6319445b7725b985f043b9.jpeg)
+- [L0046 - Kilsbys Hole - Image 02](../../Assets/038d30724e7612cf2f756cf24ead7a23b40ab124b06da5aae0153abc4e43e970.png)
+- [L0046 - Kilsbys Hole - 3Y2A4991](../../Assets/471064c33104df6b30badf99794f97b1d24fbb2efda07162df35947ea533d2f6.jpeg)
+- [L0046 - Kilsbys Hole - Image 01](../../Assets/cb984a2aea33fdcaddb03668c6475b7928bb1ee2eb825cdc8ea5c8081ccdfd88.png)
+
+## Source notes
+
+### Lower South East Cave Reference — Page 102
 
 This spectacular waterfilled "cenote"-style sinkhole was a very popular cave diving site in the early 1960s. It was reportedly named after the property owner, Mr. Dene F.A. Kilsby, by mem- bers of the Underwater Research Group of South Australia (including Peter Girdler, a prominent present-day cave diver and his regular diving companion, Barry Fowler) sometime prior to April 1962, when Bob Sexton first mentioned the feature in a CEGSA trip report.
 Prior to 1990, when a small sloping ramp was cut down to the lake by Mr. Ross Kilsby from the north-western side of the sinkhole under a smaller roof window, it had 10 metre high overhanging walls all around, making access difficult. The entrance is a triangular-shaped hole about 16 metres along each side, and it cuts right back under on the north-eastern side in a sheltered section of lake some 20 metres further out of daylight.
@@ -66,21 +135,11 @@ Some important palaeontological material (including Thylacoleo sp.) was also rec
 underwater ledge in one area during the mapping study in 1983.
 At the time of this writing, the lease had just moved across to the South Australian Police Depart- ment, and with the support of the Department and the landowner, the CDAA was finalizing negotiations to allow qualified sinkhole divers to visit the feature on a more regular basis.
 
-## Cave Diving Down Under — Kilsby Sinkhole
+### Cave Diving Down Under — Kilsby Sinkhole
 
 The account describes interest from freshwater divers since the 1950s and highlights photography and training.
 
-# Images
-
-- [L0046 - Kilsbys Hole - 3Y2A5051](../../Assets/8342f9f3d74e0cee5ad8281111aebf4ab9f63c9b7bb32ac8340eb15298583fba.jpeg)
-- [L0046 - Kilsbys Hole - 3Y2A1560](../../Assets/1c6be798d5c252a5380fb8b955e94cf356d18b65043202da07ccb93daff72072.jpeg)
-- [L0046 - Kilsbys Hole - 3Y2A1549](../../Assets/946ce99c0357cfb94cf6ab7bd278e3b9c8deedb7236c550e94ae1356dd590fc4.jpeg)
-- [L0046 - Kilsbys Hole - 3Y2A5088](../../Assets/276bba78a3b60160e9db247266046b10b36cbf98bb6319445b7725b985f043b9.jpeg)
-- [L0046 - Kilsbys Hole - Image 02](../../Assets/038d30724e7612cf2f756cf24ead7a23b40ab124b06da5aae0153abc4e43e970.png)
-- [L0046 - Kilsbys Hole - 3Y2A4991](../../Assets/471064c33104df6b30badf99794f97b1d24fbb2efda07162df35947ea533d2f6.jpeg)
-- [L0046 - Kilsbys Hole - Image 01](../../Assets/cb984a2aea33fdcaddb03668c6475b7928bb1ee2eb825cdc8ea5c8081ccdfd88.png)
-
-# References
+## References
 
 - [Lower South East Cave Reference (Horne, 1993)](../../Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/Lower%20South%20East%20Cave%20Reference%20%28Horne%2C%201993%29.pdf)
 - [Cave Diving Down Under — Kilsby Sinkhole](https://www.cavediving.net.au/index.php/siteinfo/?site=33)

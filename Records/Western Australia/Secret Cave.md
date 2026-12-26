@@ -1,29 +1,55 @@
 ---
 title: "Secret Cave"
-created: 2023-04-19
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Australia]]"
+sub-region: "[[Western Australia]]"
+suburb: "Madura"
+address: "Madura, Western Australia, AUS, 6443"
 latitude: -32.08075646831654
 longitude: 126.55862152576447
-suburb: "Madura"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/8e69a1ff-c715-4f60-a3f1-becf1e5f7bd7.html"
-catalog-type: "cave"
-sub-region: "[[Western Australia]]"
 altitude: "13 m"
-address: "Madura, Western Australia, AUS, 6443"
 vertical_access: "No"
 exploration_potential: "Medium"
+cavedb: "https://app.cavedb.net/share/8e69a1ff-c715-4f60-a3f1-becf1e5f7bd7.html"
+tags:
+  - caving
+status: seed
+created: 2023-04-19
+updated: 2026-10-13
 ---
 
-# About
+# Secret Cave
+
+## Overview
 
 BC (5/2023) Large rectangular collapse approx 40x15m. Has multiple ways down without VA equipment. Heavily covered in bushes.  Two potential exploration points identified but maybe more hidden.
 
-# Images
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Western Australia
+- **Suburb:** Madura
+- **Address:** Madura, Western Australia, AUS, 6443
+- **Latitude:** -32.080756
+- **Longitude:** 126.558622
+- **Altitude:** 13 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** Medium
+
+## Images
 
 - [Secret Cave - Image 07](../../Assets/3459c5e2930c056ae682ceabc5d0d92b3821622b3079fa3baec89939d27e027b.jpg)
 - [Secret Cave - Z-_LYx6Q](../../Assets/f2df09210e3d110831006279c4dfd58ac5cda40f5714a171696e0efc8e0b22ef.jpeg)

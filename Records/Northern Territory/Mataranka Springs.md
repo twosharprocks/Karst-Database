@@ -1,28 +1,55 @@
 ---
 title: "Mataranka Springs"
-created: 2023-04-16
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
+region: "[[Australia]]"
+sub-region: "[[Northern Territory]]"
+suburb: "Mataranka"
+address: "642, Homestead Rd, Mataranka, Northern Territory, AUS, 0852"
 latitude: -14.922463274205597
 longitude: 133.13361167907715
-suburb: "Mataranka"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/81022628-d92b-4943-b479-7be4c3703b4a.html"
-catalog-type: "cave"
-sub-region: "[[Northern Territory]]"
 altitude: "128 m"
-address: "642, Homestead Rd, Mataranka, Northern Territory, AUS, 0852"
 vertical_access: "No"
 exploration_potential: "High"
-tourism_potential: "Medium"
 goes_to_water: "Yes"
+tourism_potential: "Medium"
+cavedb: "https://app.cavedb.net/share/81022628-d92b-4943-b479-7be4c3703b4a.html"
+tags:
+  - caving
+status: seed
+created: 2023-04-16
+updated: 2026-10-13
 ---
 
-# Source notes
+# Mataranka Springs
 
-## Trimix Divers — Mataranka Springs
+## Details
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Northern Territory
+- **Suburb:** Mataranka
+- **Address:** 642, Homestead Rd, Mataranka, Northern Territory, AUS, 0852
+- **Latitude:** -14.922463
+- **Longitude:** 133.133612
+- **Altitude:** 128 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** High
+- **Goes to water:** Yes
+
+### Amenities
+
+- **Tourism potential:** Medium
+
+## Source notes
+
+### Trimix Divers — Mataranka Springs
 
 Located some 400km south of Darwin on the Stuart Highway, the hot springs at Mataranka are a popular place for people to stop for a refreshing swim.
 The swimming area has crystal clear water that remains at a constantly delightful temperature (deg C ?). The pools overflow into a small watercourse that is full of life ? fruitbats, frogs, snakes, ospreys etc.
@@ -31,6 +58,6 @@ The water source is within the jungle area at a small hole called The Rainbow Sp
 
 Once the local cave divers have properly sussed it out, trimixdivers will be updated!
 
-# References
+## References
 
 - [Trimix Divers — Mataranka Springs](https://www.trimixdivers.com/trimix5/?p=4891)

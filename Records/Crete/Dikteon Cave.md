@@ -1,19 +1,31 @@
 ---
 title: "Dikteon Cave"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Crete]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Dikteon Cave
+
+## Details
+
+### Location
+
+- **Region:** Crete
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 - **Dikteon Cave (Lasithi Plateau)**: Another cave associated with Zeus. It’s a show cave with large chambers and beautiful formations.
 
-# References
+## References
 
 - [Crete](../Regions/Crete.md)

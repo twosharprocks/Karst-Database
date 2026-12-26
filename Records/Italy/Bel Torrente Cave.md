@@ -1,34 +1,81 @@
 ---
 title: "Bel Torrente Cave"
-created: 2023-06-30
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 40.18516439421444
-longitude: 9.63249385356903
+region: "[[Italy]]"
 state: "Sardegna"
 suburb: "Provincia di Nuoro"
-region: "[[Italy]]"
-rating: TDI Intro to Cave
-cavedb: "https://app.cavedb.net/share/5aefcb54-ec52-477d-a0fb-9da21dc2c24e.html"
-catalog-type: "cave"
-altitude: "10 m"
 address: "Strada Senza Nome, Provincia di Nuoro, Sardegna, ITA, 08040"
-source: "InDEPTH"
-cave_rating: "Cave"
+latitude: 40.18516439421444
+longitude: 9.63249385356903
+altitude: "10 m"
 vertical_access: "No"
 exploration_potential: "High"
 goes_to_water: "Yes"
+rating: TDI Intro to Cave
+cave_rating: "Cave"
+source: "InDEPTH"
+cavedb: "https://app.cavedb.net/share/5aefcb54-ec52-477d-a0fb-9da21dc2c24e.html"
+tags:
+  - caving
+status: seed
+created: 2023-06-30
+updated: 2026-10-13
 ---
 
-# About
+# Bel Torrente Cave
+
+## Overview
 
 2906m Development
 Monk Seal bones found in dashed ellipse on map
 
-# Additional Notes
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Italy
+- **State:** Sardegna
+- **Suburb:** Provincia di Nuoro
+- **Address:** Strada Senza Nome, Provincia di Nuoro, Sardegna, ITA, 08040
+- **Latitude:** 40.185164
+- **Longitude:** 9.632494
+- **Altitude:** 10 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** High
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Intro to Cave
+- **Cave rating:** Cave
+
+### Sources and verification
+
+- **Source:** InDEPTH
+
+## Maps
+
+- [Bel Torrente Cave - Plan-of-Bel-Torrente-Cave-The-ellipse-defines-the-area-from-which-monk-seal-bones-were](../../Assets/c256498706164e89f84d991732ceecc4c61ce6db25459f52b654ce18f34521da.png)
+
+## Images
+
+- [Bel Torrente Cave - Aerial-photograph-of-the-Bel-Torrente-Cave-area-Cave-passages-are-shown-in-black-the](../../Assets/20fb8e71438e41403eac8f5c9fade4042b97029b691c99f40358be3a69e1ec09.png)
+- [Bel Torrente Cave - Fig_1_WP](../../Assets/4dfefcacd92dfe49d6252b7be2b30b7c48b9edf7212f8361acc949c39ea09a96.jpg)
+- [Bel Torrente Cave - 023a9db0bb](../../Assets/8b2c3a7c322b12e63a6f52749de60de5d000fd3c52ac49c188654f756cf8cbed.jpg)
+- [Bel Torrente Cave - Plan-of-Bel-Torrente-Cave-The-ellipse-defines-the-area-from-which-monk-seal-bones-were](../../Assets/c256498706164e89f84d991732ceecc4c61ce6db25459f52b654ce18f34521da.png)
+
+## Notes
 
 The entrance is richly decorated with oysters and mussels. Hydrogen sulfide released by posidonia clouds the water. Polished limestone rounds off the mystical cavern environment. At the 50meter mark we ascend to the surface to explore further and admire huge formations and grand chambers.
 
@@ -118,18 +165,7 @@ the S3
 - 2017 new discovery after S1 + 1578 m
 - 2019 new discovery after S1 + 840m "Lo Smilzo" The cave has now been explored over 8.6km and further research is planned for 2020.
 
-# Maps
-
-- [Bel Torrente Cave - Plan-of-Bel-Torrente-Cave-The-ellipse-defines-the-area-from-which-monk-seal-bones-were](../../Assets/c256498706164e89f84d991732ceecc4c61ce6db25459f52b654ce18f34521da.png)
-
-# Images
-
-- [Bel Torrente Cave - Aerial-photograph-of-the-Bel-Torrente-Cave-area-Cave-passages-are-shown-in-black-the](../../Assets/20fb8e71438e41403eac8f5c9fade4042b97029b691c99f40358be3a69e1ec09.png)
-- [Bel Torrente Cave - Fig_1_WP](../../Assets/4dfefcacd92dfe49d6252b7be2b30b7c48b9edf7212f8361acc949c39ea09a96.jpg)
-- [Bel Torrente Cave - 023a9db0bb](../../Assets/8b2c3a7c322b12e63a6f52749de60de5d000fd3c52ac49c188654f756cf8cbed.jpg)
-- [Bel Torrente Cave - Plan-of-Bel-Torrente-Cave-The-ellipse-defines-the-area-from-which-monk-seal-bones-were](../../Assets/c256498706164e89f84d991732ceecc4c61ce6db25459f52b654ce18f34521da.png)
-
-# References
+## References
 
 - [InDEPTH](https://gue.com/blog/charting-sardinias-grotta-del-fico/)
 - [Protec Sardinia - Cavern](https://protecsardinia.com/grotta-bel-torente/?lang=en)

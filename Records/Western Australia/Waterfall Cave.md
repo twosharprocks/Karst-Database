@@ -1,20 +1,33 @@
 ---
 title: "Waterfall Cave"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Australia]]"
 sub-region: "[[Western Australia]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Waterfall Cave
+
+## Details
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Western Australia
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 - Waterfall Cave
 
-# References
+## References
 
 - [Western Australia](../Regions/Western%20Australia.md)

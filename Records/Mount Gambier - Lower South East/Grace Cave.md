@@ -1,43 +1,95 @@
 ---
 title: Grace Cave
-created: 2025-11-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
-region: "[[South Australia]]"
-rating: CDAA Advanced Cave, TDI Full Cave
+catalog-type: "cave"
 feature_type: Cave
-latitude: -38.00386057115699
-longitude: 141.0730202077914
-state: Victoria
-suburb: Glenelg Shire
 aliases:
   - G14
-cavedb: "https://app.cavedb.net/share/41ca9934-e35b-4a1f-8b59-1d0e4c8ca9c1.html"
-catalog-type: "cave"
+region: "[[South Australia]]"
 sub-region: "[[Mount Gambier - Lower South East]]"
-altitude: "16 m"
+state: Victoria
+suburb: Glenelg Shire
 address: "River Fire Ln, Glenelg Shire, Victoria, AUS, 3304"
-source: "G-14"
-cave_rating: "Advanced"
+latitude: -38.00386057115699
+longitude: 141.0730202077914
+altitude: "16 m"
+access_and_warnings: "Permit required"
 vertical_access: "No"
+entry_difficulty: "VeryHard"
 exploration_potential: "Medium"
-tourism_potential: "Low"
 goes_to_water: "Yes"
+rating: CDAA Advanced Cave, TDI Full Cave
+cave_rating: "Advanced"
+difficulty: "VeryHard"
 water_type: "Fresh"
 tidal: "No"
-difficulty: "VeryHard"
-entry_difficulty: "VeryHard"
+parking: "Good"
 has_showers: "No"
 has_toilets: "Yes"
 has_phone: "Yes"
 family: "Good"
-parking: "Good"
-access_and_warnings: "Permit required"
+tourism_potential: "Low"
+source: "G-14"
+cavedb: "https://app.cavedb.net/share/41ca9934-e35b-4a1f-8b59-1d0e4c8ca9c1.html"
+tags:
+  - caving
+status: seed
+created: 2025-11-11
+updated: 2026-10-13
 ---
 
-# Images
+# Grace Cave
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** G14
+
+### Location
+
+- **Region:** South Australia
+- **Subregion:** Mount Gambier - Lower South East
+- **State:** Victoria
+- **Suburb:** Glenelg Shire
+- **Address:** River Fire Ln, Glenelg Shire, Victoria, AUS, 3304
+- **Latitude:** -38.003861
+- **Longitude:** 141.07302
+- **Altitude:** 16 m
+
+### Access and warnings
+
+- **Access notes:** Permit required
+- **Vertical access:** No
+- **Entry difficulty:** VeryHard
+
+### Cave and exploration data
+
+- **Exploration potential:** Medium
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** CDAA Advanced Cave, TDI Full Cave
+- **Cave rating:** Advanced
+- **Difficulty:** VeryHard
+- **Water type:** Fresh
+- **Tidal:** No
+
+### Amenities
+
+- **Parking:** Good
+- **Showers:** No
+- **Toilets:** Yes
+- **Phone:** Yes
+- **Family:** Good
+- **Tourism potential:** Low
+
+### Sources and verification
+
+- **Source:** G-14
+
+## Images
 
 - [Grace Cave - Image 01](../../Assets/19489f9bbb6197ddfc9eb6ec232e7b77381d2e734a3fbce8cfcdb150bf9687d7.jpg)
 - [Grace Cave - Image 02](../../Assets/9bd1a8261b9acb06dcf68e9e68d9ec891edbe83dc1ae42e829cdab53b9b2e925.jpg)

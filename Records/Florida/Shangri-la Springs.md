@@ -1,29 +1,59 @@
 ---
 title: "Shangri-la Springs"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Jackson County"
+address: "3084, Co Rd 164, Jackson County, Florida, USA, 32446"
 latitude: 30.790054999999995
 longitude: -85.14282500000002
-suburb: "Jackson County"
-region: "[[United States]]"
-rating: TDI Open Water Scuba Diver
-cavedb: "https://app.cavedb.net/share/5ba31c2c-6005-40d7-8349-c18e15d2adc9.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "24 m"
-address: "3084, Co Rd 164, Jackson County, Florida, USA, 32446"
+goes_to_water: "Yes"
+rating: TDI Open Water Scuba Diver
 cave_rating: "OpenWater"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/5ba31c2c-6005-40d7-8349-c18e15d2adc9.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Shangri-la Springs
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Jackson County
+- **Address:** 3084, Co Rd 164, Jackson County, Florida, USA, 32446
+- **Latitude:** 30.790055
+- **Longitude:** -85.142825
+- **Altitude:** 24 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Open Water Scuba Diver
+- **Cave rating:** OpenWater
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

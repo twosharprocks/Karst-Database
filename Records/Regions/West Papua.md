@@ -1,24 +1,28 @@
 ---
 title: West Papua
-created: 2026-06-19
-updated: 2026-10-22
-status: seed
-tags:
-  - caving
+catalog-type: region
 region: "[[Indonesia]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/asia/indonesia
-catalog-type: region
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-10-22
 ---
 
-# Sub-regions
+# West Papua
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
 
-No records are included in this section of the prepared update.
+- **Region:** Indonesia
 
-# Cave Notes
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/asia/indonesia>
+
+## Notes
 
 - Lomo Longmot e Lomo Iono Besar
 - Aouk-Kladuk river (largest underground river on the planet)

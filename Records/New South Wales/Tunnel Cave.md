@@ -1,36 +1,62 @@
 ---
 title: "Tunnel Cave"
-created: 2023-06-28
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Australia]]"
+sub-region: "[[New South Wales]]"
+suburb: "Lidster"
+address: "Veranda Cave Walking Trak, Lidster, New South Wales, AUS, 2800"
 latitude: -33.244410000000016
 longitude: 148.921292
-suburb: "Lidster"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/dd940d74-aa9c-4723-aac2-3fa504a13564.html"
-catalog-type: "cave"
-sub-region: "[[New South Wales]]"
 altitude: "663 m"
-address: "Veranda Cave Walking Trak, Lidster, New South Wales, AUS, 2800"
-source: "National Parks NSW"
 exploration_potential: "Medium"
+source: "National Parks NSW"
+cavedb: "https://app.cavedb.net/share/dd940d74-aa9c-4723-aac2-3fa504a13564.html"
+tags:
+  - caving
+status: seed
+created: 2023-06-28
+updated: 2026-10-13
 ---
 
-# About
+# Tunnel Cave
+
+## Overview
 
 Tunnel Cave closed May-October for bats
 Borenore Karst Conservation Reserve features over 40 caves (wikipedia)
 
-# Additional Notes
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** New South Wales
+- **Suburb:** Lidster
+- **Address:** Veranda Cave Walking Trak, Lidster, New South Wales, AUS, 2800
+- **Latitude:** -33.24441
+- **Longitude:** 148.921292
+- **Altitude:** 663 m
+
+### Cave and exploration data
+
+- **Exploration potential:** Medium
+
+### Sources and verification
+
+- **Source:** National Parks NSW
+
+## Notes
 
 Tunnel Cave - a long, dark passage, about 110 metres (360 ft) long, which emerges from the base of a large hill. The sink hole is about 30 metres (98 ft) higher than the entrance at the bottom of the hill.[4] The Tunnel Cave is closed from May to October each year so that a colony of Eastern bent-winged bats, which hibernate there, are left undisturbed.[5]
 
-# Source notes
+## Source notes
 
-## ASF slide images
+### ASF slide images
 
 Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves the catalogue description and links to its source record.
 
@@ -42,6 +68,6 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 
 <!-- ASF slide images: end -->
 
-# References
+## References
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Borenore_Caves)

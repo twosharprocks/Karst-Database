@@ -1,29 +1,59 @@
 ---
 title: "Beacon Woods - Stratamax"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Pasco County"
+address: "12901-12801, Teakwood Ln, Pasco County, Florida, USA, 34667"
 latitude: 28.344299999999976
 longitude: -82.687367
-suburb: "Pasco County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/f3a87ecc-3ff0-45b4-a3e6-fbdbe574833e.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "5 m"
-address: "12901-12801, Teakwood Ln, Pasco County, Florida, USA, 34667"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/f3a87ecc-3ff0-45b4-a3e6-fbdbe574833e.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Beacon Woods - Stratamax
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Pasco County
+- **Address:** 12901-12801, Teakwood Ln, Pasco County, Florida, USA, 34667
+- **Latitude:** 28.3443
+- **Longitude:** -82.687367
+- **Altitude:** 5 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 The Beacon Woods cave system was connected to [Wayne's World](Wayne%27s%20World.md)
 

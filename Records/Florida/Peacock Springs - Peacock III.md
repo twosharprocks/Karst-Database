@@ -1,29 +1,59 @@
 ---
 title: "Peacock Springs - Peacock III"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Suwannee County"
+address: "Unnamed Road, Suwannee County, Florida, USA, 32060"
 latitude: 30.122029999999995
 longitude: -83.13213999999999
-suburb: "Suwannee County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/92998ca7-6786-4486-b8cb-46aff51b3073.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "8 m"
-address: "Unnamed Road, Suwannee County, Florida, USA, 32060"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/92998ca7-6786-4486-b8cb-46aff51b3073.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Peacock Springs - Peacock III
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Suwannee County
+- **Address:** Unnamed Road, Suwannee County, Florida, USA, 32060
+- **Latitude:** 30.12203
+- **Longitude:** -83.13214
+- **Altitude:** 8 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

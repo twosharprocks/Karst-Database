@@ -1,14 +1,17 @@
 ---
 title: "South America"
-status: seed
+catalog-type: "region"
 tags:
   - caving
-catalog-type: "region"
+status: seed
 created: 2026-10-19
 updated: 2026-10-22
 ---
 
-# Sub-regions
+# South America
+
+## Sub-regions
+
 - [Argentina](Argentina.md)
 - [Bolivia](Bolivia.md)
 - [Brazil](Brazil.md)
@@ -18,7 +21,3 @@ updated: 2026-10-22
 - [Peru](Peru.md)
 - [Uruguay](Uruguay.md)
 - [Venezuela](Venezuela.md)
-
-# Caves
-
-No records are included in this section of the prepared update.

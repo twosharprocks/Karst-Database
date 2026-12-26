@@ -1,29 +1,59 @@
 ---
 title: "Sante Fe River Rise"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Alachua County"
+address: "Alachua County, Florida, USA, 32643"
 latitude: 29.87387000000001
 longitude: -82.59150999999997
-suburb: "Alachua County"
-region: "[[United States]]"
-rating: TDI Cavern
-cavedb: "https://app.cavedb.net/share/a06c3dec-f0e4-4afb-a2b5-da89e9153b1f.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "10 m"
-address: "Alachua County, Florida, USA, 32643"
+goes_to_water: "Yes"
+rating: TDI Cavern
 cave_rating: "Basic"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/a06c3dec-f0e4-4afb-a2b5-da89e9153b1f.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Sante Fe River Rise
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Alachua County
+- **Address:** Alachua County, Florida, USA, 32643
+- **Latitude:** 29.87387
+- **Longitude:** -82.59151
+- **Altitude:** 10 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Cavern
+- **Cave rating:** Basic
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

@@ -1,30 +1,56 @@
 ---
 title: "Unnamed Forestry - 3a5e302e"
-created: 2023-07-29
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "RockyOutcrop"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Comaum"
+address: "Edenhope Rd, Comaum, South Australia, AUS, 5277"
 latitude: -37.20574099999999
 longitude: 140.884415
-suburb: "Comaum"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/3a5e302e-7510-4351-8ccc-d3f19e297d3f.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
 altitude: "90 m"
-address: "Edenhope Rd, Comaum, South Australia, AUS, 5277"
-source: "Forestry"
 goes_to_water: "No"
+source: "Forestry"
+cavedb: "https://app.cavedb.net/share/3a5e302e-7510-4351-8ccc-d3f19e297d3f.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-29
+updated: 2026-10-13
 ---
 
-# About
+# Unnamed Forestry - 3a5e302e
+
+## Overview
 
 From Forestry: "Old limestone block quarry full of wire and iron - not a cave!"
 
-# Source notes
+## Details
 
-## Forestry
+### Identification
+
+- **Feature type:** Rocky Outcrop
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Comaum
+- **Address:** Edenhope Rd, Comaum, South Australia, AUS, 5277
+- **Latitude:** -37.205741
+- **Longitude:** 140.884415
+- **Altitude:** 90 m
+
+### Cave and exploration data
+
+- **Goes to water:** No
+
+### Sources and verification
+
+- **Source:** Forestry
+
+## Source notes
+
+### Forestry
 
 Thin Roof: ?, Fence: ?. Dimensions: ?. Features: Old limestone block quarry full of wire and iron - not a cave!

@@ -1,29 +1,59 @@
 ---
 title: "Hart Springs - Black Lagoon"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Gilchrist County"
+address: "4309, SW 86th Ave, Gilchrist County, Florida, USA, 32619"
 latitude: 29.67524000000003
 longitude: -82.94894
-suburb: "Gilchrist County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/bf10ba77-2a96-4cc1-b35b-90dc0bd6303c.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "3 m"
-address: "4309, SW 86th Ave, Gilchrist County, Florida, USA, 32619"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/bf10ba77-2a96-4cc1-b35b-90dc0bd6303c.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Hart Springs - Black Lagoon
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Gilchrist County
+- **Address:** 4309, SW 86th Ave, Gilchrist County, Florida, USA, 32619
+- **Latitude:** 29.67524
+- **Longitude:** -82.94894
+- **Altitude:** 3 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

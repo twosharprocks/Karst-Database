@@ -1,25 +1,29 @@
 ---
 title: "Cooleman Cave"
-created: 2023-07-04
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+system_name: "Cooleman Caves"
+region: "[[Australia]]"
+sub-region: "[[New South Wales]]"
+suburb: "Cooleman"
+address: "Nichols Gorge Walk, Cooleman, New South Wales, AUS, 2611"
 latitude: -35.625541
 longitude: 148.679534
-suburb: "Cooleman"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/87830ab9-44db-4245-a31b-7c6f9e350406.html"
-catalog-type: "cave"
-sub-region: "[[New South Wales]]"
 altitude: "1223 m"
-address: "Nichols Gorge Walk, Cooleman, New South Wales, AUS, 2611"
-system_name: "Cooleman Caves"
 source: "OpenStreetMap"
+cavedb: "https://app.cavedb.net/share/87830ab9-44db-4245-a31b-7c6f9e350406.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-04
+updated: 2026-10-13
 ---
 
-## ASF slide images
+# Cooleman Cave
+
+## Overview
+
+### ASF slide images
 
 Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves the catalogue description and links to its source record.
 
@@ -33,3 +37,24 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 *ASF Joe N. Jennings slide catalogue, ASF-S-03271, Box 14. Catalogue description: Incised meander by Cooleman Cave, Cooleman Plain, Nov 1967. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%2014/ASF-S-03271.html).*
 
 <!-- ASF slide images: end -->
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **System name:** Cooleman Caves
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** New South Wales
+- **Suburb:** Cooleman
+- **Address:** Nichols Gorge Walk, Cooleman, New South Wales, AUS, 2611
+- **Latitude:** -35.625541
+- **Longitude:** 148.679534
+- **Altitude:** 1223 m
+
+### Sources and verification
+
+- **Source:** OpenStreetMap

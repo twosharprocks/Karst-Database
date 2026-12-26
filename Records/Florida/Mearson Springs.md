@@ -1,29 +1,59 @@
 ---
 title: "Mearson Springs"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Lafayette County"
+address: "22405, 135th Ct, Lafayette County, Florida, USA, 32066"
 latitude: 30.041135999999995
 longitude: -83.02539999999999
-suburb: "Lafayette County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/3997a009-3544-4dff-a209-19bd36d29cf0.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "9 m"
-address: "22405, 135th Ct, Lafayette County, Florida, USA, 32066"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/3997a009-3544-4dff-a209-19bd36d29cf0.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Mearson Springs
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Lafayette County
+- **Address:** 22405, 135th Ct, Lafayette County, Florida, USA, 32066
+- **Latitude:** 30.041136
+- **Longitude:** -83.0254
+- **Altitude:** 9 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

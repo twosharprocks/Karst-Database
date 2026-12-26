@@ -1,22 +1,46 @@
 ---
 title: "Taliin Cave"
-created: 2024-12-09
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 45.59027779999997
-longitude: 114.50057219999997
+region: "[[Mongolia]]"
 state: "Sükhbaatar"
 suburb: "Dariganga"
-region: "[[Mongolia]]"
-cavedb: "https://app.cavedb.net/share/95aca06c-9f9b-40e4-bae1-dafc862cbf9e.html"
-catalog-type: "cave"
-altitude: "1337 m"
 address: "Nergüi Zam, Dariganga, Sükhbaatar, MNG"
-source: "https://en.wikipedia.org/wiki/List_of_longest_cave_by_country"
+latitude: 45.59027779999997
+longitude: 114.50057219999997
+altitude: "1337 m"
 surveyed_length: "240 m"
+source: "https://en.wikipedia.org/wiki/List_of_longest_cave_by_country"
+cavedb: "https://app.cavedb.net/share/95aca06c-9f9b-40e4-bae1-dafc862cbf9e.html"
+tags:
+  - caving
+status: seed
+created: 2024-12-09
+updated: 2026-10-13
 ---
 
+# Taliin Cave
 
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Mongolia
+- **State:** Sükhbaatar
+- **Suburb:** Dariganga
+- **Address:** Nergüi Zam, Dariganga, Sükhbaatar, MNG
+- **Latitude:** 45.590278
+- **Longitude:** 114.500572
+- **Altitude:** 1337 m
+
+### Cave and exploration data
+
+- **Surveyed length:** 240 m
+
+### Sources and verification
+
+- **Source:** <https://en.wikipedia.org/wiki/List_of_longest_cave_by_country>

@@ -1,26 +1,60 @@
 ---
 title: "John Cleaver 54 Spring"
-created: 2023-07-02
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Eight Mile Creek"
+address: "669, Eight Mile Creek Rd, Eight Mile Creek, South Australia, AUS, 5291"
 latitude: -38.03829000000002
 longitude: 140.78323
-suburb: "Eight Mile Creek"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/9a497b73-643a-41a4-b8ed-f43bbcb580db.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
 altitude: "3 m"
-address: "669, Eight Mile Creek Rd, Eight Mile Creek, South Australia, AUS, 5291"
-source: "plongeesout"
 vertical_access: "No"
 goes_to_water: "Yes"
+source: "plongeesout"
+cavedb: "https://app.cavedb.net/share/9a497b73-643a-41a4-b8ed-f43bbcb580db.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-02
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# John Cleaver 54 Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Eight Mile Creek
+- **Address:** 669, Eight Mile Creek Rd, Eight Mile Creek, South Australia, AUS, 5291
+- **Latitude:** -38.03829
+- **Longitude:** 140.78323
+- **Altitude:** 3 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Sources and verification
+
+- **Source:** plongeesout
+
+## Images
+
+- [John Cleaver 54 Spring - john cleavers_54 topo](../../Assets/5feb4fcfb4e9841204957c8c35d0d100a54bb2c1f9475f0a81be0330c848cb91.jpg)
+
+## Notes
 
 (Translated from French)
 Situation :
@@ -42,10 +76,6 @@ The edges of the clogged slot are bedrock on which pebbles are strewn. In the up
 Water quality
 The water is extraordinarily clear as it is found only in South Australia (this is due to its particular chemical properties). Visibility >30m, temperature +15°C.
 
-# Images
-
-- [John Cleaver 54 Spring - john cleavers_54 topo](../../Assets/5feb4fcfb4e9841204957c8c35d0d100a54bb2c1f9475f0a81be0330c848cb91.jpg)
-
-# References
+## References
 
 - [Plongeesout](https://www.plongeesout.com/sites/monde/australie/john%20cleavers_54.htm)

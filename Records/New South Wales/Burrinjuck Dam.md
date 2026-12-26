@@ -1,47 +1,93 @@
 ---
 title: "Burrinjuck Dam"
-created: 2023-04-16
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Sinkhole"
+region: "[[Australia]]"
+sub-region: "[[New South Wales]]"
+suburb: "Yass Valley Council"
+address: "Unnamed Road, Yass Valley Council, New South Wales, AUS, 2582"
 latitude: -34.99892555707635
 longitude: 148.63429069519043
-suburb: "Yass Valley Council"
-region: "[[Australia]]"
-rating: CDAA Deep Cavern, TDI Cavern
-cavedb: "https://app.cavedb.net/share/6a69b9c0-cbe9-4bc7-ae84-d660ca80e92c.html"
-catalog-type: "cave"
-sub-region: "[[New South Wales]]"
 altitude: "345 m"
-address: "Unnamed Road, Yass Valley Council, New South Wales, AUS, 2582"
+vertical_access: "No"
+entry_type: "Boat"
+entry_difficulty: "Hard"
+exploration_potential: "Low"
+goes_to_water: "Yes"
+rating: CDAA Deep Cavern, TDI Cavern
 cave_rating: "Basic"
 highest_cave_rating: "Advanced"
-vertical_access: "No"
-exploration_potential: "Low"
-tourism_potential: "Medium"
-goes_to_water: "Yes"
-maximum_depth: "22 m"
+difficulty: "Hard"
 water_type: "Fresh"
 tidal: "No"
+maximum_depth: "22 m"
 temperature: "12–20 °C"
-difficulty: "Hard"
-entry_difficulty: "Hard"
-entry_type: "Boat"
 has_showers: "No"
 has_toilets: "No"
+tourism_potential: "Medium"
+cavedb: "https://app.cavedb.net/share/6a69b9c0-cbe9-4bc7-ae84-d660ca80e92c.html"
+tags:
+  - caving
+status: seed
+created: 2023-04-16
+updated: 2026-10-13
 ---
 
-# About
+# Burrinjuck Dam
+
+## Overview
 
 Burrinjuck Dam is a gated, concrete-walled hydro-electric gravity dam at Burrinjuck, in the South West Slopes region of New South Wales, Australia. It has three spillways across the Murrumbidgee River and forms an impounded reservoir called Lake Burrinjuck. In addition to electricity generation, Burrinjuck Dam is used for purposes including flood mitigation, irrigation, water supply and conservation. Also known as Barren Jack Dam and Barrenjack, it was added to the New South Wales State Heritage Register on 2 April 1999.
 
-# Maps
+## Details
+
+### Identification
+
+- **Feature type:** Sinkhole
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** New South Wales
+- **Suburb:** Yass Valley Council
+- **Address:** Unnamed Road, Yass Valley Council, New South Wales, AUS, 2582
+- **Latitude:** -34.998926
+- **Longitude:** 148.634291
+- **Altitude:** 345 m
+
+### Access and warnings
+
+- **Vertical access:** No
+- **Entry type:** Boat
+- **Entry difficulty:** Hard
+
+### Cave and exploration data
+
+- **Exploration potential:** Low
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** CDAA Deep Cavern, TDI Cavern
+- **Cave rating:** Basic
+- **Highest recorded cave rating:** Advanced
+- **Difficulty:** Hard
+- **Water type:** Fresh
+- **Tidal:** No
+- **Maximum depth:** 22 m
+- **Temperature:** 12–20 °C
+
+### Amenities
+
+- **Showers:** No
+- **Toilets:** No
+- **Tourism potential:** Medium
+
+## Maps
 
 - [Burrinjuck Dam - map](../../Assets/07667ee6a3ed4ea4447d7cee99094a4c7a012a893cba1d4425fa67e76c91ddb8.jpg)
 
-# Images
+## Images
 
 - [Burrinjuck Dam - map](../../Assets/07667ee6a3ed4ea4447d7cee99094a4c7a012a893cba1d4425fa67e76c91ddb8.jpg)
 - [Burrinjuck Dam - n2869-u- (1)](../../Assets/4353d98c92c94f740a81b8e4fc8494069483c5c04119d853d827d4e72533c779.jpg)

@@ -1,29 +1,59 @@
 ---
 title: "Royal Spring"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Suwannee County"
+address: "15900, 198th Trail, Suwannee County, Florida, USA, 32071"
 latitude: 30.08350999999999
 longitude: -83.07488000000001
-suburb: "Suwannee County"
-region: "[[United States]]"
-rating: TDI Open Water Scuba Diver
-cavedb: "https://app.cavedb.net/share/0ed26b41-011f-400c-b11a-3514a64d8182.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "7 m"
-address: "15900, 198th Trail, Suwannee County, Florida, USA, 32071"
+goes_to_water: "Yes"
+rating: TDI Open Water Scuba Diver
 cave_rating: "OpenWater"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/0ed26b41-011f-400c-b11a-3514a64d8182.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Royal Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Suwannee County
+- **Address:** 15900, 198th Trail, Suwannee County, Florida, USA, 32071
+- **Latitude:** 30.08351
+- **Longitude:** -83.07488
+- **Altitude:** 7 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Open Water Scuba Diver
+- **Cave rating:** OpenWater
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

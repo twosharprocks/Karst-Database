@@ -1,19 +1,31 @@
 ---
 title: "Muqal Cave"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Oman]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Muqal Cave
+
+## Details
+
+### Location
+
+- **Region:** Oman
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 - Muqal Cave
 
-# References
+## References
 
 - [Oman](../Regions/Oman.md)

@@ -1,27 +1,20 @@
 ---
 title: "Iceland"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Europe]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/iceland
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Iceland
 
-No records are included in this section of the prepared update.
+## Overview
 
-# Caves
-
-- [Grjótagjá](../Iceland/Grj%C3%B3tagj%C3%A1.md)
-- [Laufbalavatn](../Iceland/Laufbalavatn.md)
-
-# About
-
-### Go June to September? (Summer)
+#### Go June to September? (Summer)
 
 - **Calmest Weather & Longest Days**:  
     Iceland experiences **milder weather, longer daylight hours (up to 24 hours near the solstice),** and calmer surface conditions during summer. This makes logistics easier and safer, particularly when accessing remote dive sites.
@@ -43,7 +36,22 @@ No records are included in this section of the prepared update.
 ---
 **Avoid October to May**
 
-# Cave Notes
+## Details
+
+### Location
+
+- **Region:** Europe
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/europe/iceland>
+
+## Caves
+
+- [Grjótagjá](../Iceland/Grj%C3%B3tagj%C3%A1.md)
+- [Laufbalavatn](../Iceland/Laufbalavatn.md)
+
+## Notes
 
 - Silfra, Bjarnagjá (Þorbjörn)
 - [Nesgjá fissure](https://www.instagram.com/p/DLqgvWlNLbk/)

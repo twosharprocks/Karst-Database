@@ -1,20 +1,33 @@
 ---
 title: "Mismark - Dan's Cave"
-created: 2023-07-04
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
+region: "[[Bahamas]]"
+state: "Abaco"
+address: "Abaco, BHS"
 latitude: 26.26022499999999
 longitude: -77.15867800000001
-state: "Abaco"
-region: "[[Bahamas]]"
-cavedb: "https://app.cavedb.net/share/d8b71d7b-29b7-482a-81f1-01f03f6876bd.html"
-catalog-type: "cave"
 altitude: "26 m"
-address: "Abaco, BHS"
+cavedb: "https://app.cavedb.net/share/d8b71d7b-29b7-482a-81f1-01f03f6876bd.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-04
+updated: 2026-10-13
 ---
 
-# About
+# Mismark - Dan's Cave
+
+## Overview
 
 Location for [Dan's Cave](Dan%27s%20Cave.md) given by Google Maps
+
+## Details
+
+### Location
+
+- **Region:** Bahamas
+- **State:** Abaco
+- **Address:** Abaco, BHS
+- **Latitude:** 26.260225
+- **Longitude:** -77.158678
+- **Altitude:** 26 m

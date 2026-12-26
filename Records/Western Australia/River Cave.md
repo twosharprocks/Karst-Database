@@ -1,27 +1,49 @@
 ---
 title: "River Cave"
-created: 2023-07-02
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Australia]]"
+sub-region: "[[Western Australia]]"
+suburb: "Arrowsmith"
+address: "Arrowsmith, Western Australia, AUS, 6525"
 latitude: -29.49645800000002
 longitude: 115.03365200000007
-suburb: "Arrowsmith"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/806ea536-5e5b-4bd2-933e-2bcd9e4cccd5.html"
-catalog-type: "cave"
-sub-region: "[[Western Australia]]"
 altitude: "25 m"
-address: "Arrowsmith, Western Australia, AUS, 6525"
+cavedb: "https://app.cavedb.net/share/806ea536-5e5b-4bd2-933e-2bcd9e4cccd5.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-02
+updated: 2026-10-13
 ---
 
-# About
+# River Cave
+
+## Overview
 
 Location from Arrowsmith Hydrogen Project Assessment paper
 
-# Additional Notes
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Western Australia
+- **Suburb:** Arrowsmith
+- **Address:** Arrowsmith, Western Australia, AUS, 6525
+- **Latitude:** -29.496458
+- **Longitude:** 115.033652
+- **Altitude:** 25 m
+
+## Images
+
+- [River Cave - arrow](../../Assets/5caf18b886b9f3b4fca3afd17c14ae2c9f6a06b53dcc5b0f9466a0556f2db7af.jpg)
+
+## Notes
 
 "[Arramall Cave](Arramall%20Cave.md) is thought to be approximately 2 km in length and extends north of Brand Highway (under the road). It is incompletely
 mapped but contains the larger chambers than River Cave. These chambers were formed by roof collapses (Western Australian Speleological Group 1990). River Cave has a length of about 1.8 km. The floors of both caves are sandy as a result of caves largely filling with sand when Lake Arramall overflows into them."
@@ -30,10 +52,6 @@ mapped but contains the larger chambers than River Cave. These chambers were for
 
 "Arramall and River Caves were first explored by speleologists in 1960. Aramall Cave was mapped in 1973, with further mapping in the 1990s. River Cave has not been mapped but it has stronger surface connections, allowing for more even input of organic matter but also more drying in summer and autumn (Susac 2007). Thus, [Arramall Cave](Arramall%20Cave.md) is likely to be more important troglofaunal habitat than River Cave. Compared with other caves in Tamala limestone in the broad Eneabba area, the numbers of species in [Arramall Cave](Arramall%20Cave.md) (83 species) and River Cave (26 cavernicolous species) are very similar to the number of species in Weelawadji Cave (83 species) and Beekeepers Cave (29 cavernicolous species) in Beekeepers National Park, more than in [Drovers Cave](Drovers%20Cave.md) (14 species) in [Drovers Cave](Drovers%20Cave.md) National Park near Jurien, and substantially fewer than in the large Stockyard Cave (62 cavernicolous species) near Leeman"
 
-# Images
-
-- [River Cave - arrow](../../Assets/5caf18b886b9f3b4fca3afd17c14ae2c9f6a06b53dcc5b0f9466a0556f2db7af.jpg)
-
-# References
+## References
 
 - [Project Paper](https://www.epa.wa.gov.au/sites/default/files/Referral_Documentation/IBE_Arrowsmith_EPA_Survey_Bennelongia%20Subterranean%20Fauna%20Assessment.pdf)

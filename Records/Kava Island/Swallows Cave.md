@@ -1,20 +1,33 @@
 ---
 title: "Swallows Cave"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Tonga]]"
 sub-region: "[[Kava Island]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Swallows Cave
+
+## Details
+
+### Location
+
+- **Region:** Tonga
+- **Subregion:** Kava Island
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 [Swallows Cave (Kava Island)](https://timelesstonga.com/activities/swallows-cave/)
 
-# References
+## References
 
 - [Tonga](../Regions/Tonga.md)

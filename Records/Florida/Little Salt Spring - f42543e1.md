@@ -1,29 +1,59 @@
 ---
 title: "Little Salt Spring - f42543e1"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Hernando County"
+address: "6101, Cortez Blvd, Hernando County, Florida, USA, 34607"
 latitude: 28.54618099999999
 longitude: -82.61936600000001
-suburb: "Hernando County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/f42543e1-0d9b-4ca1-bc16-147aa7896667.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "1 m"
-address: "6101, Cortez Blvd, Hernando County, Florida, USA, 34607"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/f42543e1-0d9b-4ca1-bc16-147aa7896667.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Little Salt Spring - f42543e1
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Hernando County
+- **Address:** 6101, Cortez Blvd, Hernando County, Florida, USA, 34607
+- **Latitude:** 28.546181
+- **Longitude:** -82.619366
+- **Altitude:** 1 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

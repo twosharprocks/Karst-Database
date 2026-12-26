@@ -1,34 +1,24 @@
 ---
 title: Christmas Island
-created: 2026-06-19
-updated: 2026-10-28
-status: seed
-tags:
-  - caving
+catalog-type: region
+feature_type: Cave
 region:
   - "[[Australia]]"
   - "[[Oceania]]"
-feature_type: Cave
+state: Christmas Island
 latitude: -10.49219800000003
 longitude: 105.64298600000006
-state: Christmas Island
 cavedb: https://app.cavedb.net/#/place/0bc8566f-7f20-4874-8b45-baad5f0758fe
-catalog-type: region
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-10-28
 ---
 
-# Sub-regions
+# Christmas Island
 
-No records are included in this section of the prepared update.
-
-# Caves
-
-- [Daniel Roux Cave](../Christmas%20Island/Daniel%20Roux%20Cave.md)
-- [Hosnies Spring Cave](../Christmas%20Island/Hosnies%20Spring%20Cave.md)
-- [Lost Lake Cave](../Christmas%20Island/Lost%20Lake%20Cave.md)
-- [Runaway Cave](../Christmas%20Island/Runaway%20Cave.md)
-- [Whip Cave](../Christmas%20Island/Whip%20Cave.md)
-
-# About
+## Overview
 
 Go in dry season: **May to November**
 - Red crab migration: Oct to December
@@ -36,31 +26,50 @@ Go in dry season: **May to November**
 2 flights per week from Perth
 Christmas Island local radio
 
-# Cave Notes
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Australia; Oceania
+- **State:** Christmas Island
+- **Latitude:** -10.492198
+- **Longitude:** 105.642986
+
+## Caves
+
+- [Daniel Roux Cave](../Christmas%20Island/Daniel%20Roux%20Cave.md)
+- [Hosnies Spring Cave](../Christmas%20Island/Hosnies%20Spring%20Cave.md)
+- [Lost Lake Cave](../Christmas%20Island/Lost%20Lake%20Cave.md)
+- [Runaway Cave](../Christmas%20Island/Runaway%20Cave.md)
+- [Whip Cave](../Christmas%20Island/Whip%20Cave.md)
+
+## Maps
+
+![Christmas Island - xmas](../../Assets/8645955ac4c7dfcec39256cc83a5562841f3238313bb5bb594c92331631ca544.jpg)
+
+## Notes
 
 [Whip Cave](../Christmas%20Island/Whip%20Cave.md)? [Runaway Cave](../Christmas%20Island/Runaway%20Cave.md)?
 
-### The Dales
+#### The Dales
 - **Location**: Western coast, near Hugh’s Dale Waterfall
 - **Type**: Karst spring and stream system
 - **Details**: Features spring-fed water emerging from the base of limestone cliffs. The area around _Hugh’s Dale_ and _Anderson Dale_ may be connected to subterranean water systems—possible **resurgence cave diving target**.
 - **Exploration Status**: Surface features documented; no known underwater exploration.   
-### Waterfall Cave / Runoff Sites (Unnamed)
+#### Waterfall Cave / Runoff Sites (Unnamed)
 - **Location**: North-west coast cliffs between _Martin Point_ and _Ethel Beach_
 - **Type**: Sea caves and freshwater outflows
 - **Details**: Rainfall channels sometimes discharge clear freshwater through cliffs, indicating potential connections to **karst drainage** systems that could be explored from the sea side via cave diving.
 - **Exploration Status**: Not documented or surveyed for cave access, but satellite imagery shows several sea-level notches. 
-### Dolly Beach & Greta Beach Karst System
+#### Dolly Beach & Greta Beach Karst System
 - **Location**: South-east coast
 - **Type**: Cliff-edge karst with marine influence
 - **Details**: Both beaches are bordered by steep limestone with visible dissolution features. No documented caves, but the **geological setting is favourable for sea cave development**, possibly with partially submerged access.
 - **Exploration Status**: No known surveys, but suitable for scouting.
-
-# Maps
-
-![Christmas Island - xmas](../../Assets/8645955ac4c7dfcec39256cc83a5562841f3238313bb5bb594c92331631ca544.jpg)
-
-# Additional Notes
 
 "The WASG Christmas Island Expedition 2018, supported by Curtin University and the Ecological Society of Western Australia, aimed to conduct an extensive stygofauna survey of Christmas Island’s subterranean ecosystems through the power of environmental DNA metabarcoding – a new genetic detection technology. Unlike many traditional surveying techniques, eDNA metabarcoding does not require direct contact with organisms and is therefore an ideal alternative method for locating elusive taxa and monitoring biodiversity in difficult-to-survey locations. As such, there is increasing interest in the use of eDNA metabarcoding as a complementary surveying tool in subterranean environments, such as cave systems. Christmas Island is one of Australia’s external territories located in the Indian Ocean and boasts extensive subterranean and submarine ecosystems that are understudied (Humphreys 2014), making it an ideal location to test the utility of eDNA metabarcoding for surveying stygofauna.
 
@@ -68,7 +77,7 @@ In assistance to Katrina West, a Curtin PhD student whose research focuses on th
 - PhD Thesis: https://curate.curtin.edu.au/articles/thesis/The_development_and_application_of_eDNA_metabarcoding_for_aquatic_biomonitoring_in_Australia_s_Indian_Ocean_region/31709806?file=62764618
 	- Offline copy [Development and application of eDNA metabarcoding for aquatic biomonitoring in Australias Indian Ocean region (K West - 2020)](../../Assets/bade0bd0f5ad6b6be27db28e898decb31650832b3e61e5c11075926a421d2ddb.pdf)
 
-# Source notes
+## Source notes
 
 Satellite Imagery & Karst Mapping
 - **Geoscience Australia**: Offers detailed topographic and geological maps, including the 1:30,000 scale map that highlights karst features and cave locations. [ga.gov.au](https://www.ga.gov.au/static/christmas/metadata/30k_natmap_data.html?utm_source=chatgpt.com) 
@@ -94,7 +103,7 @@ Expeditions
 - Christmas.net.au
 - Divingchristmas.com
 
-# References
+## References
 
 - [Paper - The History of Christmas Island and the Management of it's Karst Features - P. Meek](../../Assets/0b547865cb72a8612b209bdc43a522876704b6533e1f8fdc33bf0a6d019e7917.pdf)
 - [Paper - Geochronology and Paleoposition of Christmas Island](../../Assets/1fe54f07a9e65cf28b7c48dd392dab84c097c252be091becffeea221287daf37.pdf)

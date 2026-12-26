@@ -1,16 +1,28 @@
 ---
 title: "Egma Sinkhole"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Türkiye-Turkey]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Egma Sinkhole
+
+## Details
+
+### Location
+
+- **Region:** Türkiye-Turkey
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 - Egma Sinkhole 
 	- https://en.wikipedia.org/wiki/Egma_Sinkhole
@@ -18,6 +30,6 @@ verification: "unverified"
 
 - [Egma Sinkhole](https://en.wikipedia.org/wiki/Egma_Sinkhole "Egma Sinkhole") – sinkhole and the deepest cave in Turkey
 
-# References
+## References
 
 - [Türkiye-Turkey](../Regions/T%C3%BCrkiye-Turkey.md)

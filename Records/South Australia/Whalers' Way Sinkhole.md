@@ -1,27 +1,62 @@
 ---
 title: "Whalers' Way Sinkhole"
-created: 2023-12-18
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Sinkhole"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Sleaford"
+address: "Pt Lincoln Whalers Way Rd, Sleaford, South Australia, AUS, 5607"
 latitude: -34.930981
 longitude: 135.64609199999995
-suburb: "Sleaford"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/c51d0c25-03a4-4280-a291-228c83b52ed6.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
 altitude: "31 m"
-address: "Pt Lincoln Whalers Way Rd, Sleaford, South Australia, AUS, 5607"
-source: "Trove - Newspaper Clippings"
 vertical_access: "Yes"
 exploration_potential: "High"
 goes_to_water: "Yes"
+source: "Trove - Newspaper Clippings"
+cavedb: "https://app.cavedb.net/share/c51d0c25-03a4-4280-a291-228c83b52ed6.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-18
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Whalers' Way Sinkhole
+
+## Details
+
+### Identification
+
+- **Feature type:** Sinkhole
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Sleaford
+- **Address:** Pt Lincoln Whalers Way Rd, Sleaford, South Australia, AUS, 5607
+- **Latitude:** -34.930981
+- **Longitude:** 135.646092
+- **Altitude:** 31 m
+
+### Access and warnings
+
+- **Vertical access:** Yes
+
+### Cave and exploration data
+
+- **Exploration potential:** High
+- **Goes to water:** Yes
+
+### Sources and verification
+
+- **Source:** Trove - Newspaper Clippings
+
+## Images
+
+- [Whalers' Way Sinkhole - Image 01](../../Assets/1cbd24881e996cc3e54b835ef8833ab6a6622e2a7f670b0ee2bac9d9ce1541ab.jpg)
+
+## Notes
 
 COVERED AT
 ALER'S WAY
@@ -219,10 +254,6 @@ South Australia
 personnel visit
 survey work.
 
-# Images
-
-- [Whalers' Way Sinkhole - Image 01](../../Assets/1cbd24881e996cc3e54b835ef8833ab6a6622e2a7f670b0ee2bac9d9ce1541ab.jpg)
-
-# References
+## References
 
 - [Trove - Newspaper Clipping](https://trove.nla.gov.au/newspaper/article/270069037)

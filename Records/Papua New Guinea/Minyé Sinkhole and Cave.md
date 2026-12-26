@@ -1,26 +1,60 @@
 ---
 title: "Minyé Sinkhole and Cave"
-created: 2023-08-14
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: -5.243200000000002
-longitude: 151.50490000000002
+region: "[[Papua New Guinea]]"
 state: "East New Britain Province"
 suburb: "Pomio District"
-region: "[[Papua New Guinea]]"
-cavedb: "https://app.cavedb.net/share/504cfe23-d8b6-43f5-b5bc-4962a5785f04.html"
-catalog-type: "cave"
-altitude: "866 m"
 address: "Pomio District, East New Britain Province, PNG"
-source: "Wondermondo.com"
+latitude: -5.243200000000002
+longitude: 151.50490000000002
+altitude: "866 m"
 exploration_potential: "Medium"
 tourism_potential: "Low"
+source: "Wondermondo.com"
+cavedb: "https://app.cavedb.net/share/504cfe23-d8b6-43f5-b5bc-4962a5785f04.html"
+tags:
+  - caving
+status: seed
+created: 2023-08-14
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Minyé Sinkhole and Cave
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Papua New Guinea
+- **State:** East New Britain Province
+- **Suburb:** Pomio District
+- **Address:** Pomio District, East New Britain Province, PNG
+- **Latitude:** -5.2432
+- **Longitude:** 151.5049
+- **Altitude:** 866 m
+
+### Cave and exploration data
+
+- **Exploration potential:** Medium
+
+### Amenities
+
+- **Tourism potential:** Low
+
+### Sources and verification
+
+- **Source:** Wondermondo.com
+
+## Images
+
+- [Minyé Sinkhole and Cave - Minye](../../Assets/3ab7b5c140794e73fe9d749897d03de853202b5b584d9dee1c494a4101ed033b.jpg)
+
+## Notes
 
 "Initially it was considered that the cave passages at the bottom of Minyé are not too significant. This was not true.
 
@@ -33,10 +67,6 @@ Cave system contains exciting cave organisms, many of them endemic."
 
 And only then it begins… Pristine, incredibly beautiful and opulent dripstone formations, giant passages, and the constant roar of rivers struggling through the cave and falling over countless waterfalls. Only the most experienced explorers should dare to dive into this powerful stream to pass the numerous siphons."
 
-# Images
-
-- [Minyé Sinkhole and Cave - Minye](../../Assets/3ab7b5c140794e73fe9d749897d03de853202b5b584d9dee1c494a4101ed033b.jpg)
-
-# References
+## References
 
 - [Wondermondo.com](https://www.wondermondo.com/minye-sinkhole-and-cave/)

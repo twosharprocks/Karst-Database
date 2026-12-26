@@ -1,32 +1,60 @@
 ---
 title: "Wigunda Cave"
-created: 2023-08-14
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Nullarbor"
+address: "Nullarbor, South Australia, AUS, 5690"
 latitude: -31.57513399999999
 longitude: 130.454201
-suburb: "Nullarbor"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/515730ea-9011-4394-b2d8-38450c32d1bf.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
 altitude: "58 m"
-address: "Nullarbor, South Australia, AUS, 5690"
 vertical_access: "No"
-tourism_potential: "Medium"
 has_showers: "No"
 has_toilets: "No"
+tourism_potential: "Medium"
+cavedb: "https://app.cavedb.net/share/515730ea-9011-4394-b2d8-38450c32d1bf.html"
+tags:
+  - caving
+status: seed
+created: 2023-08-14
+updated: 2026-10-13
 ---
 
-# About
+# Wigunda Cave
+
+## Overview
 
 Checked 2024-07 by MW 
 Large open doline with potential cave entrance on Western side.
 
-# Images
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Nullarbor
+- **Address:** Nullarbor, South Australia, AUS, 5690
+- **Latitude:** -31.575134
+- **Longitude:** 130.454201
+- **Altitude:** 58 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Amenities
+
+- **Showers:** No
+- **Toilets:** No
+- **Tourism potential:** Medium
+
+## Images
 
 - [Wigunda Cave - Image 02](../../Assets/52d0dc8e139bc4c8ad920c212e382b1b7b47760894562cc91c247ea9081c948a.jpg)
 - [Wigunda Cave - Image 01](../../Assets/dd6985a585d5492c9c00b0e1c2f5df64717561da71ea7b5c4e0cc364d3b2ffa8.jpg)

@@ -1,25 +1,18 @@
 ---
 title: "China"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Asia]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/asia/china
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# China
 
-No records are included in this section of the prepared update.
-
-# Caves
-
-- [Shuanghedong Cave Network (双河洞)](../China/Shuanghedong%20Cave%20Network%20%28%E5%8F%8C%E6%B2%B3%E6%B4%9E%29.md)
-- [Xiaozhai Tiankeng](../China/Xiaozhai%20Tiankeng.md)
-
-# About
+## Overview
 
 Contact Vincent Lou
 - Best time to go is Sept-Dec
@@ -29,6 +22,21 @@ Contact Vincent Lou
 
 [Xiaozhai Tiankeng](https://www.discoverwildlife.com/environment/deepest-sinkhole-xiaozhai-tiankeng)
 
-# References
+## Details
+
+### Location
+
+- **Region:** Asia
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/asia/china>
+
+## Caves
+
+- [Shuanghedong Cave Network (双河洞)](../China/Shuanghedong%20Cave%20Network%20%28%E5%8F%8C%E6%B2%B3%E6%B4%9E%29.md)
+- [Xiaozhai Tiankeng](../China/Xiaozhai%20Tiankeng.md)
+
+## References
 
 - [Cave Diving China - Facebook](https://www.facebook.com/profile.php?id=100067195503031#)

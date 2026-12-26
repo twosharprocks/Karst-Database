@@ -1,29 +1,59 @@
 ---
 title: "Little River"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Suwannee County"
+address: "24891, 105th Ln, Suwannee County, Florida, USA, 32071"
 latitude: 29.99649999999997
 longitude: -82.96659
-suburb: "Suwannee County"
-region: "[[United States]]"
-rating: TDI Open Water Scuba Diver
-cavedb: "https://app.cavedb.net/share/14091a98-4468-4c87-ba88-fd197ea60129.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "5 m"
-address: "24891, 105th Ln, Suwannee County, Florida, USA, 32071"
+goes_to_water: "Yes"
+rating: TDI Open Water Scuba Diver
 cave_rating: "OpenWater"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/14091a98-4468-4c87-ba88-fd197ea60129.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Little River
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Suwannee County
+- **Address:** 24891, 105th Ln, Suwannee County, Florida, USA, 32071
+- **Latitude:** 29.9965
+- **Longitude:** -82.96659
+- **Altitude:** 5 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Open Water Scuba Diver
+- **Cave rating:** OpenWater
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

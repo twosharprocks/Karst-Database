@@ -1,19 +1,34 @@
 ---
 title: "Flinders Ranges"
-created: 2026-05-22
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "[[South Australia]]"
 tags:
   - caving
-region: "[[South Australia]]"
-catalog-type: "region"
+status: seed
+created: 2026-05-22
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Flinders Ranges
 
-No records are included in this section of the prepared update.
+## Overview
 
-# Caves
+Brachina Area
+![5F - Flinders Ranges - Caves](../../Assets/f0a22230ac9ce6b7d8336ce6f5242d28a75bc92c2590d0e75f87a87814e48130.jpg)
+
+Burr Well Area
+![5F - Flinders Ranges - Caves (Upper)](../../Assets/f2ac85bb5426f0c46e6c93a116d62b4ac65ca67d69b29e282cbcdd72e866a50d.jpg)
+
+Buckalowie Area
+![5F - Flinders Ranges - Buckalowie (overhead)](../../Assets/7c8ec55e98643988e34dfd86990c0c85e628b1cd3c5e3b4a07bab836feba9872.jpg)
+
+## Details
+
+### Location
+
+- **Region:** South Australia
+
+## Caves
 
 - [5F15 - Eyrie Cave](../Flinders%20Ranges/5F15%20-%20Eyrie%20Cave.md)
 - [5F26 - Burr Well Cave](../Flinders%20Ranges/5F26%20-%20Burr%20Well%20Cave.md)
@@ -29,18 +44,7 @@ No records are included in this section of the prepared update.
 - [Lizard Cave](../Flinders%20Ranges/Lizard%20Cave.md)
 - [Valley Cave](../Flinders%20Ranges/Valley%20Cave.md)
 
-# About
-
-Brachina Area
-![5F - Flinders Ranges - Caves](../../Assets/f0a22230ac9ce6b7d8336ce6f5242d28a75bc92c2590d0e75f87a87814e48130.jpg)
-
-Burr Well Area
-![5F - Flinders Ranges - Caves (Upper)](../../Assets/f2ac85bb5426f0c46e6c93a116d62b4ac65ca67d69b29e282cbcdd72e866a50d.jpg)
-
-Buckalowie Area
-![5F - Flinders Ranges - Buckalowie (overhead)](../../Assets/7c8ec55e98643988e34dfd86990c0c85e628b1cd3c5e3b4a07bab836feba9872.jpg)
-
-# Cave Notes
+## Notes
 
 - 5F6 - Good Friday
 - 5F3 - [Mairs Cave](../South%20Australia/Mairs%20Cave.md) (Buckalowie)

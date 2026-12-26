@@ -1,20 +1,33 @@
 ---
 title: "Exit Cave"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Tasmania]]"
 sub-region: "[[Ida Bay - Tasmania]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Exit Cave
+
+## Details
+
+### Location
+
+- **Region:** Tasmania
+- **Subregion:** Ida Bay - Tasmania
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 * Exit Cave (Ida Bay) [Access issues?]
 
-# References
+## References
 
 - [Tasmania](../Regions/Tasmania.md)

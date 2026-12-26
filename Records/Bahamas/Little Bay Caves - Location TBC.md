@@ -1,26 +1,43 @@
 ---
 title: "Little Bay Caves - Location TBC"
-created: 2023-07-04
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
+system_name: "Little Bay Caves"
+region: "[[Bahamas]]"
+state: "Abaco"
+address: "Abaco, BHS"
 latitude: 25.880581000000006
 longitude: -77.18630999999999
-state: "Abaco"
-region: "[[Bahamas]]"
-cavedb: "https://app.cavedb.net/share/cc90954a-09a7-41a8-b87b-323006e64a20.html"
-catalog-type: "cave"
 altitude: "12 m"
-address: "Abaco, BHS"
-system_name: "Little Bay Caves"
+cavedb: "https://app.cavedb.net/share/cc90954a-09a7-41a8-b87b-323006e64a20.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-04
+updated: 2026-10-13
 ---
 
-# About
+# Little Bay Caves - Location TBC
+
+## Overview
 
 Location estimated from research paper
 Little Bay Caves includes Little Bay Cave I-III
 
-# Images
+## Details
+
+### Identification
+
+- **System name:** Little Bay Caves
+
+### Location
+
+- **Region:** Bahamas
+- **State:** Abaco
+- **Address:** Abaco, BHS
+- **Latitude:** 25.880581
+- **Longitude:** -77.18631
+- **Altitude:** 12 m
+
+## Images
 
 - [The_caves_of_Abaco_Island_Bahamas_Keys_to_geologic - 52c368b5-cc90954a](../../Assets/0fc0e87e855fb7fa5a1f450eace4bdaddddaf8d2a4e697fd8247bfcc1cf9ecb3.pdf)

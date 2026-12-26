@@ -1,23 +1,25 @@
 ---
 title: "Timor Caves"
-created: 2025-01-03
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Australia]]"
+sub-region: "[[New South Wales]]"
+suburb: "Upper Hunter Shire Council"
+address: "Sargeants Gap Rd, Upper Hunter Shire Council, New South Wales, AUS, 2338"
 latitude: -31.693073999999996
 longitude: 151.12496899999996
-suburb: "Upper Hunter Shire Council"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/862ef963-89b0-41a8-9eaf-ddc1328a0eff.html"
-catalog-type: "cave"
-sub-region: "[[New South Wales]]"
 altitude: "541 m"
-address: "Sargeants Gap Rd, Upper Hunter Shire Council, New South Wales, AUS, 2338"
+cavedb: "https://app.cavedb.net/share/862ef963-89b0-41a8-9eaf-ddc1328a0eff.html"
+tags:
+  - caving
+status: seed
+created: 2025-01-03
+updated: 2026-10-13
 ---
 
-# About
+# Timor Caves
+
+## Overview
 
 From [https://www.showcaves.com/english/au/caves/Timor.html](https://www.showcaves.com/english/au/caves/Timor.html)
 
@@ -29,6 +31,22 @@ The Murrurundi Shire Council considered using Timor Caves for tourism in the 197
 
 The limestone at Timor is 30 Ma old, formed in a shallow marine environment, and is full of fossils. A period of intensive volcanic activity buried the limestone with volcanic rocks, which pressed and also heated the sediments, the limestone formation was faster and more intense than normally. Later tectonic movements faulted the rocks, creating steeply dipping beds. The cracks and bedding planes allowed water to enter and karstification started. The area has numerous caves like Glen Dhu, Shaft Cave, Main Cave, Belfrey Cave, Rip off Cave, Waterfall Cave and [Lake Cave](../Western%20Australia/Lake%20Cave.md). The majority of the larger caves are within the Timor Caves Reserve, which is part of the Upper Hunter Local Government Area. The four major caves Main Cave, Belfry Cave, Helictite Cave and Hill Cave can be accessed on Isaacs Creek–Sargents Gap Road. The road is unsealed in sections, and the caves are undeveloped, so an appropriate 4WD vehicle and caving gear are mandatory. Main Cave is an important roosting site for eastern bent-wing bats (Miniopterus schreibersii oceanensis) during winter. The area also has karren fields and limestone pavements, which are rather good to see due to sparse vegetation, mostly grass trees (Xanthorrhoea glauca subsp. angustifolia). There are several karst springs with tufa deposits.
 
-# Images
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** New South Wales
+- **Suburb:** Upper Hunter Shire Council
+- **Address:** Sargeants Gap Rd, Upper Hunter Shire Council, New South Wales, AUS, 2338
+- **Latitude:** -31.693074
+- **Longitude:** 151.124969
+- **Altitude:** 541 m
+
+## Images
 
 - [OSBORNETIMORCAVES1986 - 5a5a249d-862ef963](../../Assets/ce5dd4f7aba9916e828ee2ef11a130c354883d9412351b0222cec9c2636252e5.pdf)

@@ -1,41 +1,81 @@
 ---
 title: "Dos Palmas - cde7b827"
-created: 2023-06-15
-updated: 2026-09-11
-status: seed
-tags:
-  - caving
+catalog-type: cave
 feature_type: Cave
-latitude: 20.32434999999998
-longitude: -87.38303000000002
+system_name: "Sac Actun"
+region: "[[Mexico]]"
+sub-region: "[[Yucatan]]"
 state: Quintana Roo
 suburb: Tulum Municipality
-region: "[[Mexico]]"
-rating: TDI Intro to Cave
-cavedb: https://app.cavedb.net/share/cde7b827-4301-4272-bbf0-3109b65d2220.html
-catalog-type: cave
-sub-region: "[[Yucatan]]"
-altitude: "7 m"
 address: "Vía Sin Nombre, Tulum Municipality, Quintana Roo, MEX, 77774"
-system_name: "Sac Actun"
-cave_rating: "Cave"
+latitude: 20.32434999999998
+longitude: -87.38303000000002
+altitude: "7 m"
+access_and_warnings: "Open to the public. Entrance fee is required and is paid at the booth in the parking lot."
 vertical_access: "No"
 exploration_potential: "Low"
+goes_to_water: "Yes"
+rating: TDI Intro to Cave
+cave_rating: "Cave"
 tourism_potential: "Medium"
 disabled_access_potential: "Low"
-goes_to_water: "Yes"
-access_and_warnings: "Open to the public. Entrance fee is required and is paid at the booth in the parking lot."
+cavedb: https://app.cavedb.net/share/cde7b827-4301-4272-bbf0-3109b65d2220.html
+tags:
+  - caving
+status: seed
+created: 2023-06-15
+updated: 2026-09-11
 ---
 
-# About
+# Dos Palmas - cde7b827
+
+## Overview
 
 Complete survey to [Nicte Ha](Nicte%20Ha.md) (downstream/east) and approximately 3/4 of the way towards [Dos Ojos](Dos%20Ojos.md) (upstream/west).
 
-# Maps
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **System name:** Sac Actun
+
+### Location
+
+- **Region:** Mexico
+- **Subregion:** Yucatan
+- **State:** Quintana Roo
+- **Suburb:** Tulum Municipality
+- **Address:** Vía Sin Nombre, Tulum Municipality, Quintana Roo, MEX, 77774
+- **Latitude:** 20.32435
+- **Longitude:** -87.38303
+- **Altitude:** 7 m
+
+### Access and warnings
+
+- **Access notes:** Open to the public. Entrance fee is required and is paid at the booth in the parking lot.
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** Low
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Intro to Cave
+- **Cave rating:** Cave
+
+### Amenities
+
+- **Tourism potential:** Medium
+- **Disabled access potential:** Low
+
+## Maps
 
 - [Dos Palmas - 8d01d665-cde7b827](../../Assets/58cbf60e046ac743502f08f3d39fc8ff53de8657d9858d539279896d978573df.kml)
 
-# Images
+## Images
 
 - [Dos Palmas - Dos-Palmas,-Web-Version](../../Assets/786c01fdfd27c2f514298d0015185e676285ec792b6cdb9a6618c2f3664da4b4.jpg)
 - [Dos Palmas - rory-dos palmas 1](../../Assets/a61757edc1df73ca1041948bb41b717d3242a5d3695b7cb61235fc230d46d65f.jpg)

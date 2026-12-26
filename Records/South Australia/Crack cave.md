@@ -1,36 +1,77 @@
 ---
 title: "Crack cave"
-created: 2023-05-06
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Tantanoola"
+address: "Coola Rd, Tantanoola, South Australia, AUS, 5280"
 latitude: -37.773954
 longitude: 140.551465
-suburb: "Tantanoola"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/874fd416-2f91-4a95-a6ac-b7053dfc4add.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
 altitude: "46 m"
-address: "Coola Rd, Tantanoola, South Australia, AUS, 5280"
-source: "GTFP"
 vertical_access: "No"
 exploration_potential: "VeryHigh"
-tourism_potential: "Low"
-disabled_access_potential: "Low"
 goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+tourism_potential: "Low"
+disabled_access_potential: "Low"
+source: "GTFP"
+cavedb: "https://app.cavedb.net/share/874fd416-2f91-4a95-a6ac-b7053dfc4add.html"
+tags:
+  - caving
+status: seed
+created: 2023-05-06
+updated: 2026-10-13
 ---
 
-# About
+# Crack cave
+
+## Overview
 
 From Col's List
 2023-Aug: BC checked and photographed - small cave goes to water, well worth return with cave snorkel or 7s.
 
-# Images
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Tantanoola
+- **Address:** Coola Rd, Tantanoola, South Australia, AUS, 5280
+- **Latitude:** -37.773954
+- **Longitude:** 140.551465
+- **Altitude:** 46 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** VeryHigh
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Water type:** Fresh
+- **Tidal:** No
+
+### Amenities
+
+- **Tourism potential:** Low
+- **Disabled access potential:** Low
+
+### Sources and verification
+
+- **Source:** GTFP
+
+## Images
 
 - [Crack cave - Image 02](../../Assets/df8425ac926db770957430f7181b1ecf67ca2cc3b566e96ad02467c411058df6.jpg)
 - [Crack cave - Image 01](../../Assets/a5bf7726c9d6bc961a3e43b0892f364b3a0ebf60398a83bd1dc3745c63460f3d.jpg)

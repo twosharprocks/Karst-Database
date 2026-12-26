@@ -1,25 +1,47 @@
 ---
 title: "Unnamed Forestry - 18ae97b0"
-created: 2023-07-31
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Sinkhole"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Glenburnie"
+address: "5017, Glenelg Hwy, Glenburnie, South Australia, AUS, 5291"
 latitude: -37.79067499999999
 longitude: 140.941961
-suburb: "Glenburnie"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/18ae97b0-859a-4fc8-929b-e79c1074d763.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
 altitude: "69 m"
-address: "5017, Glenelg Hwy, Glenburnie, South Australia, AUS, 5291"
 source: "Forestry"
+cavedb: "https://app.cavedb.net/share/18ae97b0-859a-4fc8-929b-e79c1074d763.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-31
+updated: 2026-10-13
 ---
 
-# Source notes
+# Unnamed Forestry - 18ae97b0
 
-## Forestry
+## Details
+
+### Identification
+
+- **Feature type:** Sinkhole
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Glenburnie
+- **Address:** 5017, Glenelg Hwy, Glenburnie, South Australia, AUS, 5291
+- **Latitude:** -37.790675
+- **Longitude:** 140.941961
+- **Altitude:** 69 m
+
+### Sources and verification
+
+- **Source:** Forestry
+
+## Source notes
+
+### Forestry
 
 1x1 sinkhole, deep

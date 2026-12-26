@@ -1,17 +1,15 @@
 ---
 title: "Middle East"
-created: 2026-01-26
-updated: 2026-08-06
-status: seed
+catalog-type: "region"
 tags:
   - caving
-catalog-type: "region"
+status: seed
+created: 2026-01-26
+updated: 2026-08-06
 ---
 
-# Sub-regions
+# Middle East
 
-No records are included in this section of the prepared update.
-
-# Caves
+## Caves
 
 - [Khraitoun Cave](../Unassigned/Khraitoun%20Cave.md)

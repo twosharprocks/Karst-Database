@@ -1,14 +1,16 @@
 ---
 title: "Asia"
-created: 2026-10-27
-updated: 2026-12-01
-status: seed
+catalog-type: "region"
 tags:
   - caving
-catalog-type: "region"
+status: seed
+created: 2026-10-27
+updated: 2026-12-01
 ---
 
-# Sub-regions
+# Asia
+
+## Sub-regions
 
 - [Afghanistan](Afghanistan.md)
 - [Bhutan](Bhutan.md)
@@ -30,7 +32,3 @@ catalog-type: "region"
 - [Taiwan](Taiwan.md)
 - [Thailand](Thailand.md)
 - [Vietnam](Vietnam.md)
-
-# Caves
-
-No records are included in this section of the prepared update.

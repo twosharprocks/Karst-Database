@@ -1,37 +1,70 @@
 ---
 title: "Burnabbie Cave - 6N"
-created: 2026-01-22
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
-region: "[[Western Australia]]"
-rating: CDAA Advanced Cave, TDI Full Cave
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Western Australia]]"
+sub-region: "[[Roe Plains]]"
+suburb: "Shire of Dundas"
+address: "Shire of Dundas, Western Australia, AUS, 6443"
 latitude: -32.10156463274697
 longitude: 126.51527936908269
-suburb: "Shire of Dundas"
-cavedb: "https://app.cavedb.net/share/d7500adf-8598-4334-b851-a8e2dc1f94cf.html"
-catalog-type: "cave"
-sub-region: "[[Roe Plains]]"
 altitude: "10 m"
-address: "Shire of Dundas, Western Australia, AUS, 6443"
-cave_rating: "Advanced"
 vertical_access: "No"
 exploration_potential: "High"
 goes_to_water: "Yes"
-maximum_depth: "14 m"
+rating: CDAA Advanced Cave, TDI Full Cave
+cave_rating: "Advanced"
 water_type: "Salt"
 tidal: "No"
+maximum_depth: "14 m"
+cavedb: "https://app.cavedb.net/share/d7500adf-8598-4334-b851-a8e2dc1f94cf.html"
+tags:
+  - caving
+status: seed
+created: 2026-01-22
+updated: 2026-10-13
 ---
 
-# About
+# Burnabbie Cave - 6N
 
-# Maps
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Western Australia
+- **Subregion:** Roe Plains
+- **Suburb:** Shire of Dundas
+- **Address:** Shire of Dundas, Western Australia, AUS, 6443
+- **Latitude:** -32.101565
+- **Longitude:** 126.515279
+- **Altitude:** 10 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** High
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** CDAA Advanced Cave, TDI Full Cave
+- **Cave rating:** Advanced
+- **Water type:** Salt
+- **Tidal:** No
+- **Maximum depth:** 14 m
+
+## Maps
 
 - [site - b70bf411-d7500adf](../../Regions/Oceania/Australia/6N%20-%20Nullabor%20and%20Roe%20Plains/KML_Data/Burnabbie.kml)
 
-# Images
+## Images
 
 - [Burnabbie Cave - Image 01](../../Assets/ed1912efec4d6b9b01874a7b81cbeed769044c105bc9e5826266013ee16025f7.jpg)
 - [Burnabbie Cave - burn3](../../Assets/0c63cc137f49ab7039e547723611edc0c5700889867ff08e833f57de301663ab.jpg)
@@ -42,6 +75,6 @@ tidal: "No"
 - [Burnabbie Cave - burnabbie2](../../Assets/9bd6e22848f19b6a3cab90bcad21a055cd5ed7e85837c1f288bd46d7f1678e5a.jpg)
 - [Burnabbie Map - 996b11bc-d7500adf](../../Assets/a9aadc76fd6fe38ce07c6574413a3c2fa7b2c30f7010af45e5fe0b55a5138441.pdf)
 
-# References
+## References
 
 - [bf4d38ab-5488-4c39-866d-d20369375d85](https://www.youtube.com/watch?v=VmfhXZqm2Nc)

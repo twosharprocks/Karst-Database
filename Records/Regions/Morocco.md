@@ -1,22 +1,31 @@
 ---
 title: "Morocco"
-created: 2026-06-18
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "[[Africa]]"
+map: https://www.google.com/maps/place/
+smarttraveller: https://www.smartraveller.gov.au/destinations/africa/morocco
 tags:
   - expeditions
   - caving
-smarttraveller: https://www.smartraveller.gov.au/destinations/africa/morocco
-map: https://www.google.com/maps/place/
-region: "[[Africa]]"
-catalog-type: "region"
+status: seed
+created: 2026-06-18
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Morocco
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
+
+- **Region:** Africa
+
+### Sources and verification
+
+- **Map:** <https://www.google.com/maps/place/>
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/africa/morocco>
+
+## Caves
 
 - [Friouato Caves](../Morocco/Friouato%20Caves.md)
 - [Win Timdouine \[fr\]](../Morocco/Win%20Timdouine%20%5Bfr%5D.md)

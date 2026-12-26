@@ -1,29 +1,59 @@
 ---
 title: "Wall Spring"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Pinellas County"
+address: "3725, Desoto Blvd, Pinellas County, Florida, USA, 34683"
 latitude: 28.10624899999999
 longitude: -82.773281
-suburb: "Pinellas County"
-region: "[[United States]]"
-rating: TDI Cavern
-cavedb: "https://app.cavedb.net/share/11d18280-d36f-4e7d-8bf2-95438e925109.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "2 m"
-address: "3725, Desoto Blvd, Pinellas County, Florida, USA, 34683"
+goes_to_water: "Yes"
+rating: TDI Cavern
 cave_rating: "Basic"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/11d18280-d36f-4e7d-8bf2-95438e925109.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Wall Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Pinellas County
+- **Address:** 3725, Desoto Blvd, Pinellas County, Florida, USA, 34683
+- **Latitude:** 28.106249
+- **Longitude:** -82.773281
+- **Altitude:** 2 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Cavern
+- **Cave rating:** Basic
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

@@ -1,29 +1,59 @@
 ---
 title: "Ebro Blue"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Washington County"
+address: "Unnamed Road, Washington County, Florida, USA, 32437"
 latitude: 30.51339999999999
 longitude: -85.84652
-suburb: "Washington County"
-region: "[[United States]]"
-rating: TDI Cavern
-cavedb: "https://app.cavedb.net/share/29eda2fa-8b64-4a06-8a83-4c14896202f9.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "4 m"
-address: "Unnamed Road, Washington County, Florida, USA, 32437"
+goes_to_water: "Yes"
+rating: TDI Cavern
 cave_rating: "Basic"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/29eda2fa-8b64-4a06-8a83-4c14896202f9.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Ebro Blue
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Washington County
+- **Address:** Unnamed Road, Washington County, Florida, USA, 32437
+- **Latitude:** 30.5134
+- **Longitude:** -85.84652
+- **Altitude:** 4 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Cavern
+- **Cave rating:** Basic
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

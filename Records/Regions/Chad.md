@@ -1,26 +1,30 @@
 ---
 title: "Chad"
-created: 2026-09-11
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "[[Africa]]"
 tags:
   - caving
-region: "[[Africa]]"
-catalog-type: "region"
+status: seed
+created: 2026-09-11
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Chad
 
-No records are included in this section of the prepared update.
-
-# Caves
-
-- [Bourdout Oumou](../Chad/Bourdout%20Oumou.md)
-
-# About
+## Overview
 
 Chad is a parent region used to organise cave notes. More specific administrative locations remain in each cave note's metadata.
 
-# References
+## Details
+
+### Location
+
+- **Region:** Africa
+
+## Caves
+
+- [Bourdout Oumou](../Chad/Bourdout%20Oumou.md)
+
+## References
 
 - [Cave Regions](Cave%20Regions.md)

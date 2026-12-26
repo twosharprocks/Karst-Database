@@ -1,20 +1,37 @@
 ---
 title: "Portugal"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Europe]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/portugal
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Portugal
 
-No records are included in this section of the prepared update.
+## Overview
 
-# Caves
+- **Algarve coastal sea caves:**  
+    Best between **June and September**, when visibility is highest and seas are calm. This is when marine traffic is highest too, so early or late in this period is best for quieter exploration.
+- **Inland karst systems (e.g., Mira de Aire, Serras de Aire e Candeeiros):**  
+    Access is best in **spring and autumn (April–June, September–October)** when groundwater levels are manageable and temperatures mild. Winter rains can flood systems, and summer can see restrictions due to fire risk or access limits.
+- **Water Temperatures:** Range from 14–26°C depending on depth and region, so a **5–7mm wetsuit or drysuit** is advised for inland cave systems, even in summer.
+- **Local Festivals & Holidays:** Avoid major holiday periods (especially August) to reduce crowds and booking difficulties.
+
+## Details
+
+### Location
+
+- **Region:** Europe
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/europe/portugal>
+
+## Caves
 
 - [Algar Seco](../Portugal/Algar%20Seco.md)
 - [Almonda](../Portugal/Almonda.md)
@@ -35,16 +52,7 @@ No records are included in this section of the prepared update.
 ---
 Go in September, then stay for [Diving Talks Conference](https://www.facebook.com/divingtalks)
 
-# About
-
-- **Algarve coastal sea caves:**  
-    Best between **June and September**, when visibility is highest and seas are calm. This is when marine traffic is highest too, so early or late in this period is best for quieter exploration.
-- **Inland karst systems (e.g., Mira de Aire, Serras de Aire e Candeeiros):**  
-    Access is best in **spring and autumn (April–June, September–October)** when groundwater levels are manageable and temperatures mild. Winter rains can flood systems, and summer can see restrictions due to fire risk or access limits.
-- **Water Temperatures:** Range from 14–26°C depending on depth and region, so a **5–7mm wetsuit or drysuit** is advised for inland cave systems, even in summer.
-- **Local Festivals & Holidays:** Avoid major holiday periods (especially August) to reduce crowds and booking difficulties.
-
-# Cave Notes
+## Notes
 
 [List of Portugal Caves - portugaldive.com](https://www.portugaldive.com/best-dives/spots/all/cave/all/all.html)
 [Cavedivingportugal.com](https://cavedivingportugal.com/caves) - Anton Zhuchov's shop ([YouTube Channel](https://www.youtube.com/@CaveDivingPortugal))

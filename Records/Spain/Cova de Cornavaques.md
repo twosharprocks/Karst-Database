@@ -1,25 +1,51 @@
 ---
 title: "Cova de Cornavaques"
-created: 2023-08-10
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 39.91300000000001
-longitude: 3.022179999999935
+region: "[[Spain]]"
 state: "Illes Balears"
 suburb: "Pollença"
-region: "[[Spain]]"
-cavedb: "https://app.cavedb.net/share/ae37be91-11f0-4d9d-9766-6a3154dc1824.html"
-catalog-type: "cave"
-altitude: "317 m"
 address: "Pollença, Illes Balears, ESP, 07460"
-source: "Mapcarta.com"
+latitude: 39.91300000000001
+longitude: 3.022179999999935
+altitude: "317 m"
 tourism_potential: "Medium"
+source: "Mapcarta.com"
+cavedb: "https://app.cavedb.net/share/ae37be91-11f0-4d9d-9766-6a3154dc1824.html"
+tags:
+  - caving
+status: seed
+created: 2023-08-10
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Cova de Cornavaques
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Spain
+- **State:** Illes Balears
+- **Suburb:** Pollença
+- **Address:** Pollença, Illes Balears, ESP, 07460
+- **Latitude:** 39.913
+- **Longitude:** 3.02218
+- **Altitude:** 317 m
+
+### Amenities
+
+- **Tourism potential:** Medium
+
+### Sources and verification
+
+- **Source:** Mapcarta.com
+
+## Notes
 
 - **mondaventura.com:** https://mondaventura.com/activities-adventure-mallorca-pollensa/trips-guided-tours/caving-speleology/land-cave-cornavaques/
 
@@ -29,6 +55,6 @@ It’s one of the most spectacular caves of Mallorca, an unimaginable paradise, 
 
 The splendor and beauty of the cave contrasts with its small entrance and its location, hidden among weeds. We’ll reach its mysterious entrance after a hard hiking tour and we even have to climb to do the full visit. The tour in this cavity will transport us to a totally amazing world, a magical and surprising place that we’ll never forget."
 
-# References
+## References
 
 - [Mapcarta.com](https://mapcarta.com/N6368677426)

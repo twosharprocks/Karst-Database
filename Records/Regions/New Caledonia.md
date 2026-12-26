@@ -1,23 +1,27 @@
 ---
 title: "New Caledonia"
-created: 2026-06-19
-updated: 2026-06-19
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Oceania]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/pacific/new-caledonia
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-06-19
 ---
 
-# Sub-regions
+# New Caledonia
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
 
-No records are included in this section of the prepared update.
+- **Region:** Oceania
 
-# References
+### Sources and verification
 
-- [Script - Cave Finder - New Caledonia](https://github.com/twosharprocks/digitalgarden/blob/b9982354c51e1a88e467a9d2a3396956f3b9ab37/content/posts/Script%20-%20Cave%20Finder%20-%20New%20Caledonia.md)
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/pacific/new-caledonia>
+
+## References
+
+- [Script - Cave Finder - New Caledonia](https://github.com/twosharprocks/Digital-Garden/blob/6b0b39cb1da247f1ad93cfa31d51cff660427b39/content/posts/Script%20-%20Cave%20Finder%20-%20New%20Caledonia.md)

@@ -1,19 +1,31 @@
 ---
 title: "Resava Spring"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Serbia]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Resava Spring
+
+## Details
+
+### Location
+
+- **Region:** Serbia
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 Resava Spring, 44.0708, 21.6215,
 
-# References
+## References
 
 - [Serbia](../Regions/Serbia.md)

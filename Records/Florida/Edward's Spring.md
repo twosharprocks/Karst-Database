@@ -1,29 +1,59 @@
 ---
 title: "Edward's Spring"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Suwannee County"
+address: "3642-3630, River Rd, Suwannee County, Florida, USA, 32060"
 latitude: 30.38407000000001
 longitude: -83.17264
-suburb: "Suwannee County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/609adebf-063c-43a7-b660-b11d2378da00.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "19 m"
-address: "3642-3630, River Rd, Suwannee County, Florida, USA, 32060"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/609adebf-063c-43a7-b660-b11d2378da00.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Edward's Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Suwannee County
+- **Address:** 3642-3630, River Rd, Suwannee County, Florida, USA, 32060
+- **Latitude:** 30.38407
+- **Longitude:** -83.17264
+- **Altitude:** 19 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

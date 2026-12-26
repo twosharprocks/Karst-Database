@@ -1,25 +1,39 @@
 ---
 title: "Kooleriga Rockhole"
-created: 2023-07-23
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
+region: "[[Australia]]"
+sub-region: "[[Western Australia]]"
+suburb: "Madura"
+address: "Eyre Hwy, Madura, Western Australia, AUS, 6443"
 latitude: -31.916679999999985
 longitude: 127.08332999999993
-suburb: "Madura"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/3834a3ed-ddcc-4dfc-92a4-01abd590cc78.html"
-catalog-type: "cave"
-sub-region: "[[Western Australia]]"
 altitude: "30 m"
-address: "Eyre Hwy, Madura, Western Australia, AUS, 6443"
+cavedb: "https://app.cavedb.net/share/3834a3ed-ddcc-4dfc-92a4-01abd590cc78.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-23
+updated: 2026-10-13
 ---
 
-# About
+# Kooleriga Rockhole
+
+## Overview
 
 From Google Maps - no obvious feature on imagery
 
-# References
+## Details
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Western Australia
+- **Suburb:** Madura
+- **Address:** Eyre Hwy, Madura, Western Australia, AUS, 6443
+- **Latitude:** -31.91668
+- **Longitude:** 127.08333
+- **Altitude:** 30 m
+
+## References
 
 - [Google](https://goo.gl/maps/ZV94AskbDge576Xz5)

@@ -1,26 +1,30 @@
 ---
 title: "Iraq"
-created: 2026-09-11
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "Middle East"
 tags:
   - caving
-region: "Middle East"
-catalog-type: "region"
+status: seed
+created: 2026-09-11
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Iraq
 
-No records are included in this section of the prepared update.
-
-# Caves
-
-- [Kuna Kamtiar](../Iraq/Kuna%20Kamtiar.md)
-
-# About
+## Overview
 
 Iraq is a parent region used to organise cave notes. More specific administrative locations remain in each cave note's metadata.
 
-# References
+## Details
+
+### Location
+
+- **Region:** Middle East
+
+## Caves
+
+- [Kuna Kamtiar](../Iraq/Kuna%20Kamtiar.md)
+
+## References
 
 - [Cave Regions](Cave%20Regions.md)

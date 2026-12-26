@@ -1,26 +1,30 @@
 ---
 title: "Myanmar"
-created: 2026-09-11
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "[[Asia]]"
 tags:
   - caving
-region: "[[Asia]]"
-catalog-type: "region"
+status: seed
+created: 2026-09-11
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Myanmar
 
-No records are included in this section of the prepared update.
-
-# Caves
-
-- [Som Hein cave](../Myanmar/Som%20Hein%20cave.md)
-
-# About
+## Overview
 
 Myanmar is a parent region used to organise cave notes. More specific administrative locations remain in each cave note's metadata.
 
-# References
+## Details
+
+### Location
+
+- **Region:** Asia
+
+## Caves
+
+- [Som Hein cave](../Myanmar/Som%20Hein%20cave.md)
+
+## References
 
 - [Cave Regions](Cave%20Regions.md)

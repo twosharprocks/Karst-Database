@@ -1,23 +1,31 @@
 ---
 title: "Greenland"
-created: "2025-12-19"
-updated: "2026-10-22"
-status: seed
+catalog-type: "region"
 region: "[[Europe]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/denmark
 tags:
   - "caving"
-catalog-type: "region"
+status: seed
+created: "2025-12-19"
+updated: "2026-10-22"
 ---
 
-# Sub-regions
+# Greenland
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
+
+- **Region:** Europe
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/europe/denmark>
+
+## Caves
 
 - [Cove cave](../Greenland/Cove%20cave.md)
 
-# References
+## References
 
 - [Greenland Caves](https://www.instagram.com/greenland_caves/)

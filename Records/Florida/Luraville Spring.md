@@ -1,29 +1,59 @@
 ---
 title: "Luraville Spring"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Suwannee County"
+address: "18066-18058, 203rd Rd, Suwannee County, Florida, USA, 32060"
 latitude: 30.11840000000001
 longitude: -83.16694166669998
-suburb: "Suwannee County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/b59dcb0a-ffb5-45c5-89ee-bec5a459b930.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "9 m"
-address: "18066-18058, 203rd Rd, Suwannee County, Florida, USA, 32060"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/b59dcb0a-ffb5-45c5-89ee-bec5a459b930.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Luraville Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Suwannee County
+- **Address:** 18066-18058, 203rd Rd, Suwannee County, Florida, USA, 32060
+- **Latitude:** 30.1184
+- **Longitude:** -83.166942
+- **Altitude:** 9 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

@@ -1,20 +1,39 @@
 ---
 title: "Tasmania"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "[[Australia]]"
 tags:
   - caving
-region: "[[Australia]]"
-catalog-type: "region"
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Tasmania
+
+## Overview
+
+* King Island? Other small islands?
+* Mole Creek
+* Florentine Valley (Junee-Florentine)
+* Tassie caves require SRT/Vert Access, [Dry Cave](../South%20Australia/Dry%20Cave.md) experience and local cave association support
+    * [Exit Cave](../Ida%20Bay%20-%20Tasmania/Exit%20Cave.md) (Ida Bay) [Access issues?]
+    * Junee (Mt Field) [Tim Payne has explored]
+    * Tiger’s Eye (Mt Field) [Who supported Agnes?](http://www.agnesmilowka.com/articles/cave-diving/61-tigers-eye)
+* [TSDC Dive Site Database](http://www.tsdc.org.au/sites.php) [TSDC]
+
+## Details
+
+### Location
+
+- **Region:** Australia
+
+## Sub-regions
 
 - [Flinders Island - Tasmania](Flinders%20Island%20-%20Tasmania.md)
 - [Ida Bay - Tasmania](Ida%20Bay%20-%20Tasmania.md)
 
-# Caves
+## Caves
 
 - [Gormenghast](../Tasmania/Gormenghast.md)
 - [Gormie Junior Swallet](../Tasmania/Gormie%20Junior%20Swallet.md)
@@ -28,14 +47,3 @@ catalog-type: "region"
 - [Snow Person Pot](../Tasmania/Snow%20Person%20Pot.md)
 - [Three Falls Cave](../Tasmania/Three%20Falls%20Cave.md)
 - [Udensala](../Tasmania/Udensala.md)
-
-# About
-
-* King Island? Other small islands?
-* Mole Creek
-* Florentine Valley (Junee-Florentine)
-* Tassie caves require SRT/Vert Access, [Dry Cave](../South%20Australia/Dry%20Cave.md) experience and local cave association support
-    * [Exit Cave](../Ida%20Bay%20-%20Tasmania/Exit%20Cave.md) (Ida Bay) [Access issues?]
-    * Junee (Mt Field) [Tim Payne has explored]
-    * Tiger’s Eye (Mt Field) [\[Who supported Agnes?](http://www.agnesmilowka.com/articles/cave-diving/61-tigers-eye)]
-* [TSDC Dive Site Database](http://www.tsdc.org.au/sites.php) [TSDC]

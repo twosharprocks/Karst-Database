@@ -1,21 +1,51 @@
 ---
 title: "South Australia"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "[[Australia]]"
 tags:
   - caving
-region: "[[Australia]]"
-catalog-type: "region"
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# South Australia
+
+## Overview
+
+Eyre Peninsula
+* Whaler’s Way Sinkhole
+* Delamere
+
+Yorke Peninsula
+* Coastal limestone cliffs - sea caves?
+
+[Sellicks Beach](https://goo.gl/maps/sBKG1e63cmWK4SAU7)
+- Bubbling sand
+- Connected to Sellick's Hill?
+	- [Sellicks Hill Cave History](https://cavesaustralia.caves.org.au/archive/v107161/ac_136.pdf)
+
+Delamere
+
+Coromandel Valley 
+
+Flinders Ranges
+
+[Nullarbor High Plains](Nullarbor%20High%20Plains.md)
+
+## Details
+
+### Location
+
+- **Region:** Australia
+
+## Sub-regions
 
 - [Flinders Ranges](Flinders%20Ranges.md)
 - [Mount Gambier - Lower South East](../Mount%20Gambier/README.md)
 - [Naracoorte Caves](Naracoorte%20Caves.md)
 
-# Caves
+## Caves
 
 - [5L0153 - Fowlyard Cave](../South%20Australia/5L0153%20-%20Fowlyard%20Cave.md)
 - [5L026-27 - Five Corners Cave](../South%20Australia/5L026-27%20-%20Five%20Corners%20Cave.md)
@@ -812,25 +842,3 @@ catalog-type: "region"
 - [Woolshed Cave](../South%20Australia/Woolshed%20Cave.md)
 - [Woolwash Cave](../South%20Australia/Woolwash%20Cave.md)
 - [Youngs Cave - Location TBC](../South%20Australia/Youngs%20Cave%20-%20Location%20TBC.md)
-
-# About
-
-Eyre Peninsula
-* Whaler’s Way Sinkhole
-* Delamere
-
-Yorke Peninsula
-* Coastal limestone cliffs - sea caves?
-
-[Sellicks Beach](https://goo.gl/maps/sBKG1e63cmWK4SAU7)
-- Bubbling sand
-- Connected to Sellick's Hill?
-	- [Sellicks Hill Cave History](https://cavesaustralia.caves.org.au/archive/v107161/ac_136.pdf)
-
-Delamere
-
-Coromandel Valley 
-
-Flinders Ranges
-
-[Nullarbor High Plains](Nullarbor%20High%20Plains.md)

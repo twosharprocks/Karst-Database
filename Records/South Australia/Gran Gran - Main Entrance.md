@@ -1,39 +1,83 @@
 ---
 title: "Gran Gran - Main Entrance"
-created: 2023-02-04
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: -37.53972671
-longitude: 140.47624276
-suburb: "Mount Burr"
 aliases:
   - "L60"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/237103d3-00e1-4a21-9aae-47b2846a36ef.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
-altitude: "63 m"
-address: "Mount Burr Rd, Mount Burr, South Australia, AUS, 5279"
 reference: "L0060b"
 system_name: "Gran Gran"
-source: "Forestry SA"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Mount Burr"
+address: "Mount Burr Rd, Mount Burr, South Australia, AUS, 5279"
+latitude: -37.53972671
+longitude: 140.47624276
+altitude: "63 m"
+access_and_warnings: "Forestry"
 vertical_access: "No"
 exploration_potential: "High"
 tourism_potential: "High"
 disabled_access_potential: "Low"
-access_and_warnings: "Forestry"
+source: "Forestry SA"
+cavedb: "https://app.cavedb.net/share/237103d3-00e1-4a21-9aae-47b2846a36ef.html"
+tags:
+  - caving
+status: seed
+created: 2023-02-04
+updated: 2026-10-13
 ---
 
-# About
+# Gran Gran - Main Entrance
+
+## Overview
 
 Checked 23-06-2023 by MW: Locked gate (Forestry key?) on fenced enclosure area surrounding each cave entrance. Signage warning of bat roosting between May and August.
 
 Alternate access through nearby [Quarry Cave](Quarry%20Cave.md) (L15) which has no locks or gates
 
-# Additional Notes
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** L60
+- **Reference:** L0060b
+- **System name:** Gran Gran
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Mount Burr
+- **Address:** Mount Burr Rd, Mount Burr, South Australia, AUS, 5279
+- **Latitude:** -37.539727
+- **Longitude:** 140.476243
+- **Altitude:** 63 m
+
+### Access and warnings
+
+- **Access notes:** Forestry
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** High
+
+### Amenities
+
+- **Tourism potential:** High
+- **Disabled access potential:** Low
+
+### Sources and verification
+
+- **Source:** Forestry SA
+
+## Images
+
+- [L0060b - Gran Gran - Main Entrance - Image 02](../../Assets/ddafea67700422ab41a37f03c2cdc45c36c842efcb584ca4134b9e04b9733cf7.jpg)
+- [L0060b - Gran Gran - Main Entrance - Image 01](../../Assets/92900505eb1d483d74256a808d4cdf2d76d30b715cd568d7269d799c64074943.jpg)
+
+## Notes
 
 CAVE/KARST FEATURE NUMBER: 5L60
 GRAN GRAN CAVE.
@@ -44,15 +88,10 @@ In a January 1964 CEGSA Trip Report, Bob Sexton stated that: "the cave has a mai
 The intersection of several highways nearby one of which was diverted by the Highways Dep- artment at CEGSA's request to avoid damaging the cave is known as Gran Gran Corner, and Bob Sexton mentioned that the house opposite the cave bore the name "Gran Gran" as well.
 - **Forestry SA:** L0060, Thin Roof: N, Fence: N. Dimensions: very deep!. Features: already gated; Dept of TSA - Entrance 4
 
-# Source notes
+## Source notes
 
-## Lower South East Cave Reference — Page 124
+### Lower South East Cave Reference — Page 124
 
-# Images
-
-- [L0060b - Gran Gran - Main Entrance - Image 02](../../Assets/ddafea67700422ab41a37f03c2cdc45c36c842efcb584ca4134b9e04b9733cf7.jpg)
-- [L0060b - Gran Gran - Main Entrance - Image 01](../../Assets/92900505eb1d483d74256a808d4cdf2d76d30b715cd568d7269d799c64074943.jpg)
-
-# References
+## References
 
 - [Lower South East Cave Reference (Horne, 1993)](../../Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/Lower%20South%20East%20Cave%20Reference%20%28Horne%2C%201993%29.pdf)

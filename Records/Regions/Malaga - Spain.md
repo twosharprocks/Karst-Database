@@ -1,21 +1,24 @@
 ---
-catalog-type: region
 title: "Malaga - Spain"
-created: 2026-01-26
-updated: 2026-08-06
-status: seed
-tags:
-  - caving
+catalog-type: region
 region:
 sub-region:
 smarttraveller: www.smartraveller.gov.au/destinations/
+tags:
+  - caving
+status: seed
+created: 2026-01-26
+updated: 2026-08-06
 ---
 
-# About
+# Malaga - Spain
 
+## Details
 
-# Caves
-- 
-# Trips
-- 
+### Sources and verification
+
+- **Travel advice:** www.smartraveller.gov.au/destinations/
+
+## Trips
+
 ---

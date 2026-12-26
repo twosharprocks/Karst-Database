@@ -1,20 +1,28 @@
 ---
 title: "Bosnia & Herzegovina"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Europe]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/bosnia-and-herzegovina
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Bosnia & Herzegovina
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
+
+- **Region:** Europe
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/europe/bosnia-and-herzegovina>
+
+## Caves
 
 - [Amont De Sanica](../Bosnia%20%26%20Herzegovina/Amont%20De%20Sanica.md)
 - [Bastasi](../Bosnia%20%26%20Herzegovina/Bastasi.md)
@@ -35,7 +43,7 @@ No records are included in this section of the prepared update.
 - [Vrelo Bunica](../Bosnia%20%26%20Herzegovina/Vrelo%20Bunica.md)
 - [Vrelo Sanice](../Bosnia%20%26%20Herzegovina/Vrelo%20Sanice.md)
 
-# Cave Notes
+## Notes
 
 Vrelo Bune, 43.2573, 17.8952, 
 - Major resurgence near Blagaj; explored beyond 200m depth.   

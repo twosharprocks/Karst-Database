@@ -1,27 +1,45 @@
 ---
 title: "Talia Caves"
-created: 2023-06-28
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Talia"
+address: "Talia Caves Rd, Talia, South Australia, AUS, 5670"
 latitude: -33.322879
 longitude: 134.789082
-suburb: "Talia"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/defbb1d7-f954-4382-a7a7-8c12884362eb.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
 altitude: "17 m"
-address: "Talia Caves Rd, Talia, South Australia, AUS, 5670"
 source: "Google"
+cavedb: "https://app.cavedb.net/share/defbb1d7-f954-4382-a7a7-8c12884362eb.html"
+tags:
+  - caving
+status: seed
+created: 2023-06-28
+updated: 2026-10-13
 ---
 
-# About
+# Talia Caves
+
+## Overview
 
 - [Source](https://elliston.com.au/attractions/talia-caves-talia-beach/)
 
-# Additional Notes
+## Details
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Talia
+- **Address:** Talia Caves Rd, Talia, South Australia, AUS, 5670
+- **Latitude:** -33.322879
+- **Longitude:** 134.789082
+- **Altitude:** 17 m
+
+### Sources and verification
+
+- **Source:** Google
+
+## Notes
 
 Talia Beach offers good beach and rock fishing.
 
@@ -31,8 +49,8 @@ Not far away is ‘The Tub’, a large crater with a tunnel connection to the se
 
 The monument to Sister DB Millard who drowned 24th June 1928 is also located here.
 
-# Source notes
+## Source notes
 
-## Untitled
+### Untitled
 
 Elliston (Tourism) - https://elliston.com.au/attractions/talia-caves-talia-beach/

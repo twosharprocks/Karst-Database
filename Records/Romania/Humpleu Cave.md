@@ -1,19 +1,31 @@
 ---
 title: "Humpleu Cave"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Romania]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Humpleu Cave
+
+## Details
+
+### Location
+
+- **Region:** Romania
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 - Deep resurgence linked to Humpleu Cave; explored beyond 85m.
 
-# References
+## References
 
 - [Romania](../Regions/Romania.md)

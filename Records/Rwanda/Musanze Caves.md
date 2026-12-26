@@ -1,16 +1,28 @@
 ---
 title: "Musanze Caves"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Rwanda]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Musanze Caves
+
+## Details
+
+### Location
+
+- **Region:** Rwanda
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 Rwanda is **not currently a mainstream cave diving destination**, but it does have significant volcanic and karst features — especially around the **Northwest (Musanze)** and **Western regions (near Lake Kivu and Nyungwe Forest)**. Several lava tube caves like **Musanze Caves** exist, and while most are explored on foot, they may include submerged sections not yet fully mapped.
 
@@ -20,6 +32,6 @@ Rwanda is **not currently a mainstream cave diving destination**, but it does ha
 
 - Musanze Caves (10km from Congo Border)
 
-# References
+## References
 
 - [Rwanda](../Regions/Rwanda.md)

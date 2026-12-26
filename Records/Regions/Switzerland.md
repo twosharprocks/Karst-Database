@@ -1,19 +1,27 @@
 ---
 title: "Switzerland"
-created: 2026-09-11
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "[[Europe]]"
 tags:
   - caving
-region: "[[Europe]]"
-catalog-type: "region"
+status: seed
+created: 2026-09-11
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Switzerland
 
-No records are included in this section of the prepared update.
+## Overview
 
-# Caves
+Switzerland is a parent region used to organise cave notes. More specific administrative locations remain in each cave note's metadata.
+
+## Details
+
+### Location
+
+- **Region:** Europe
+
+## Caves
 
 - [Buco della Sovaglia](../Switzerland/Buco%20della%20Sovaglia.md)
 - [Buco della Sovaglia - 2nd Mark](../Switzerland/Buco%20della%20Sovaglia%20-%202nd%20Mark.md)
@@ -26,10 +34,6 @@ No records are included in this section of the prepared update.
 - [Sorgente del Brenno](../Switzerland/Sorgente%20del%20Brenno.md)
 - [Source De L'orbe](../Switzerland/Source%20De%20L%27orbe.md)
 
-# About
-
-Switzerland is a parent region used to organise cave notes. More specific administrative locations remain in each cave note's metadata.
-
-# References
+## References
 
 - [Cave Regions](Cave%20Regions.md)

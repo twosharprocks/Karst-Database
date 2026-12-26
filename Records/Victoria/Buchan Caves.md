@@ -1,44 +1,87 @@
 ---
 title: "Buchan Caves"
-created: 2023-08-13
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: -37.495801
-longitude: 148.16316600000005
-suburb: "East Gippsland Shire"
 aliases:
   - "Murrindal Potholes Eastern Master Cave"
-region: "[[Australia]]"
-rating: CDAA Advanced Cave, TDI Full Cave
-cavedb: "https://app.cavedb.net/share/2439e007-4202-4b70-b355-ae194dbce882.html"
-catalog-type: "cave"
-sub-region: "[[Victoria]]"
-altitude: "102 m"
-address: "98, Caves Rd, East Gippsland Shire, Victoria, AUS, 3885"
 system_name: "Buchan Caves"
-source: "GoogleMaps"
-cave_rating: "Advanced"
+region: "[[Australia]]"
+sub-region: "[[Victoria]]"
+suburb: "East Gippsland Shire"
+address: "98, Caves Rd, East Gippsland Shire, Victoria, AUS, 3885"
+latitude: -37.495801
+longitude: 148.16316600000005
+altitude: "102 m"
 vertical_access: "Yes"
 exploration_potential: "Medium"
+goes_to_water: "Yes"
+rating: CDAA Advanced Cave, TDI Full Cave
+cave_rating: "Advanced"
 tourism_potential: "Medium"
 disabled_access_potential: "Low"
-goes_to_water: "Yes"
+source: "GoogleMaps"
+cavedb: "https://app.cavedb.net/share/2439e007-4202-4b70-b355-ae194dbce882.html"
+tags:
+  - caving
+status: seed
+created: 2023-08-13
+updated: 2026-10-13
 ---
 
-# About
+# Buchan Caves
+
+## Overview
 
 Includes Elk River
 
-# Additional Notes
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** Murrindal Potholes Eastern Master Cave
+- **System name:** Buchan Caves
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Victoria
+- **Suburb:** East Gippsland Shire
+- **Address:** 98, Caves Rd, East Gippsland Shire, Victoria, AUS, 3885
+- **Latitude:** -37.495801
+- **Longitude:** 148.163166
+- **Altitude:** 102 m
+
+### Access and warnings
+
+- **Vertical access:** Yes
+
+### Cave and exploration data
+
+- **Exploration potential:** Medium
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** CDAA Advanced Cave, TDI Full Cave
+- **Cave rating:** Advanced
+
+### Amenities
+
+- **Tourism potential:** Medium
+- **Disabled access potential:** Low
+
+### Sources and verification
+
+- **Source:** GoogleMaps
+
+## Notes
 
 - **AgnesMilowka - 2:** http://www.agnesmilowka.com/articles/cave-diving/74-cave-diving-victoria
 
-# Source notes
+## Source notes
 
-## ASF slide images
+### ASF slide images
 
 Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves the catalogue description and links to its source record.
 
@@ -95,7 +138,7 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 
 <!-- ASF slide images: end -->
 
-# References
+## References
 
 - [LizRogers](https://lizrogersphotography.com/2014/05/diving-the-end-of-elk-river/)
 - [GoogleMaps](https://goo.gl/maps/H9nbxRaffiACF5dz8)

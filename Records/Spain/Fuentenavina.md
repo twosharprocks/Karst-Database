@@ -1,35 +1,72 @@
 ---
 title: "Fuentenavina"
-created: 2023-06-29
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 40.62708299999997
-longitude: -2.0300210000000334
+system_name: "Bocanegra"
+region: "[[Spain]]"
 state: "Castile-La Mancha"
 suburb: "Guadalajara"
-region: "[[Spain]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/dd2aa746-803e-48ea-ae32-8fc5e0cbb601.html"
-catalog-type: "cave"
-altitude: "1209 m"
 address: "CM-210, Guadalajara, Castile-La Mancha, ESP, 19463"
-system_name: "Bocanegra"
-source: "GAEM"
-cave_rating: "Advanced"
+latitude: 40.62708299999997
+longitude: -2.0300210000000334
+altitude: "1209 m"
 vertical_access: "No"
 exploration_potential: "High"
 goes_to_water: "Yes"
+rating: TDI Full Cave
+cave_rating: "Advanced"
+source: "GAEM"
+cavedb: "https://app.cavedb.net/share/dd2aa746-803e-48ea-ae32-8fc5e0cbb601.html"
+tags:
+  - caving
+status: seed
+created: 2023-06-29
+updated: 2026-10-13
 ---
 
-# About
+# Fuentenavina
+
+## Overview
 
 +1500m of underwater passage & reports of 6 connected springs in the area.
 Benches near entrance points
 
-# Additional Notes
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **System name:** Bocanegra
+
+### Location
+
+- **Region:** Spain
+- **State:** Castile-La Mancha
+- **Suburb:** Guadalajara
+- **Address:** CM-210, Guadalajara, Castile-La Mancha, ESP, 19463
+- **Latitude:** 40.627083
+- **Longitude:** -2.030021
+- **Altitude:** 1209 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** High
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+
+### Sources and verification
+
+- **Source:** GAEM
+
+## Notes
 
 From the road intersection where you leave your car, its a 150m level walk following the dirt path along the spring to the entrance (past a bath-tub !).
 
@@ -124,6 +161,6 @@ Work resumed on the upwelling, continuing with explorations both in the main gal
 
 In the main gallery it is possible to reach its "end" after carrying out a new point of just over 3 hours, where the line is finally left at 870m/-43, point at which the gallery becomes impenetrable. This new area is characterized by the lack of anchor points and by having abrupt ascents and descents (roller coaster), the duct developing here in several sections in favor of vertical strata, in which poor visibility is guaranteed on the return. The fact that these strata outcrop on the surface of the ground stands out.
 
-# References
+## References
 
 - [Cave Atlas](http://www.caveatlas.com/systems/system.asp?ID=657&co=ES)

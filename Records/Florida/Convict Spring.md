@@ -1,29 +1,59 @@
 ---
 title: "Convict Spring"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Lafayette County"
+address: "320-828, NE Primrose Rd, Lafayette County, Florida, USA, 32066"
 latitude: 30.08847800000001
 longitude: -83.09626500000002
-suburb: "Lafayette County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/b52d025c-019d-47f6-91ab-ee073bdc9efe.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "10 m"
-address: "320-828, NE Primrose Rd, Lafayette County, Florida, USA, 32066"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/b52d025c-019d-47f6-91ab-ee073bdc9efe.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Convict Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Lafayette County
+- **Address:** 320-828, NE Primrose Rd, Lafayette County, Florida, USA, 32066
+- **Latitude:** 30.088478
+- **Longitude:** -83.096265
+- **Altitude:** 10 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

@@ -1,29 +1,59 @@
 ---
 title: "Tarpon Springs Sink"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Pinellas County"
+address: "64, Bath St, Pinellas County, Florida, USA, 34689"
 latitude: 28.14621599999998
 longitude: -82.75922300000002
-suburb: "Pinellas County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/0773a6d6-b025-44a8-83db-a28a5e1aa993.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "5 m"
-address: "64, Bath St, Pinellas County, Florida, USA, 34689"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/0773a6d6-b025-44a8-83db-a28a5e1aa993.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Tarpon Springs Sink
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Pinellas County
+- **Address:** 64, Bath St, Pinellas County, Florida, USA, 34689
+- **Latitude:** 28.146216
+- **Longitude:** -82.759223
+- **Altitude:** 5 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 31.
 

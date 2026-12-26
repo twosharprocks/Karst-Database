@@ -1,20 +1,28 @@
 ---
 title: "Croatia"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Europe]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/croatia
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Croatia
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
+
+- **Region:** Europe
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/europe/croatia>
+
+## Caves
 
 - [Crveno Jezero](../Croatia/Crveno%20Jezero.md)
 - [Izvor Cetine](../Croatia/Izvor%20Cetine.md)
@@ -32,7 +40,7 @@ No records are included in this section of the prepared update.
 - [Vukovica Vrela](../Croatia/Vukovica%20Vrela.md)
 - [Zeleni Vir](../Croatia/Zeleni%20Vir.md)
 
-# Cave Notes
+## Notes
 
 Izvor Une, 44.7542, 15.7746, 
 - Deepest underwater cave in Croatia; dived to 248m  
@@ -45,10 +53,10 @@ Izvor Rumin, 43.8852, 16.6798,
 Izvor Slunjčica, 45.1150, 15.5953, 
 - Spring forming Slunjčica River; extensive karst drainage, largely unmapped underwater.
 
-# Source notes
+## Source notes
 
 [Grabovača](https://pp-grabovaca.hr/) - https://www.croatiaweek.com/grabovaca-a-cave-park-in-croatia-like-no-other-in-europe/]
 
-# References
+## References
 
 - [Liviu Valenas - Cikola River Canyon](https://www.facebook.com/groups/caversgroup/posts/10161886685023639/)

@@ -1,18 +1,22 @@
 ---
 title: "Tongatapu"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "region"
+region: "[[Tonga]]"
 tags:
   - caving
-region: "[[Tonga]]"
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Sub-regions
+# Tongatapu
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
+
+- **Region:** Tonga
+
+## Caves
 
 - [Rats Cave](../Tongatapu/Rats%20Cave.md)

@@ -1,33 +1,40 @@
 ---
-catalog-type: region
 title: Camooweal
-created: 2025-11-02
-updated: 2025-11-02
-status: seed
-tags:
-  - caving
+catalog-type: region
 region:
 sub-region:
 smarttraveller: www.smartraveller.gov.au/destinations/
+tags:
+  - caving
+status: seed
+created: 2025-11-02
+updated: 2025-11-02
 ---
 
-# About
+# Camooweal
 
+## Details
 
-# Caves
+### Sources and verification
+
+- **Travel advice:** www.smartraveller.gov.au/destinations/
+
+## Caves
+
 - [Great Nowranie Cave](https://www.cavediving.net.au/index.php/siteinfo/?site=102) - 4C-6
 - [Hassels Cave](https://www.cavediving.net.au/index.php/siteinfo/?site=101) - 4C-3
 - [Niggle Cave](https://www.cavediving.net.au/index.php/siteinfo/?site=103) - 4C-15
 - [Spinifex Cave](https://www.cavediving.net.au/index.php/siteinfo/?site=104) - 4C-33
-# Trips
-- 
+
+## Trips
+
 ---
 
-# Source notes
+## Source notes
 
-## Media
+### Media
 
-# References
+## References
 
 - [Cave Diving Down Under - Camooweal](https://www.cavediving.net.au/index.php/caves/?region=Camooweal)
 - [Camooweal - Image 01](../../Assets/95869a1d46d2a708006a0cd3ed94f87996c22fddb304269278f6be7d1fb25f1d.jpg)

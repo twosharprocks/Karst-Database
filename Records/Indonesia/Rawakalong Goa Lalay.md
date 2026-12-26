@@ -1,19 +1,31 @@
 ---
 title: "Rawakalong Goa Lalay"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Indonesia]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Rawakalong Goa Lalay
+
+## Details
+
+### Location
+
+- **Region:** Indonesia
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 - [Rawakalong Goa Lalay](https://maps.app.goo.gl/zzkVJNDWWgcmP2kF9)
 
-# References
+## References
 
 - [Indonesia](../Regions/Indonesia.md)

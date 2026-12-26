@@ -1,25 +1,43 @@
 ---
 title: "Webbs Cave"
-created: 2023-08-14
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Australia]]"
+sub-region: "[[Western Australia]]"
+suburb: "Mundrabilla"
+address: "Mundrabilla, Western Australia, AUS, 6443"
 latitude: -31.770342999999997
 longitude: 127.81863199999998
-suburb: "Mundrabilla"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/fc0b8b07-de05-43c7-b041-4bd697ce24b4.html"
-catalog-type: "cave"
-sub-region: "[[Western Australia]]"
 altitude: "87 m"
-address: "Mundrabilla, Western Australia, AUS, 6443"
+cavedb: "https://app.cavedb.net/share/fc0b8b07-de05-43c7-b041-4bd697ce24b4.html"
+tags:
+  - caving
+status: seed
+created: 2023-08-14
+updated: 2026-10-13
 ---
 
-# Source notes
+# Webbs Cave
 
-## ASF slide images
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Western Australia
+- **Suburb:** Mundrabilla
+- **Address:** Mundrabilla, Western Australia, AUS, 6443
+- **Latitude:** -31.770343
+- **Longitude:** 127.818632
+- **Altitude:** 87 m
+
+## Source notes
+
+### ASF slide images
 
 Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves the catalogue description and links to its source record.
 

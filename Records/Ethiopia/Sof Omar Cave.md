@@ -1,29 +1,50 @@
 ---
 title: "Sof Omar Cave"
-created: 2024-12-08
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 6.906305555555548
-longitude: 40.84488888888893
+region: "[[Ethiopia]]"
 state: "Oromia"
 suburb: "Bale"
-region: "[[Ethiopia]]"
-cavedb: "https://app.cavedb.net/share/1ddb52fd-565b-4a69-8ebb-0abd0cdc203b.html"
-catalog-type: "cave"
-altitude: "1237 m"
 address: "C90, Bale, Oromia, ETH"
+latitude: 6.906305555555548
+longitude: 40.84488888888893
+altitude: "1237 m"
 surveyed_length: "15100 m"
+cavedb: "https://app.cavedb.net/share/1ddb52fd-565b-4a69-8ebb-0abd0cdc203b.html"
+tags:
+  - caving
+status: seed
+created: 2024-12-08
+updated: 2026-10-13
 ---
 
-# About
+# Sof Omar Cave
 
+## Overview
 
 Source: Wikipedia article [List of longest cave by country](https://en.wikipedia.org/wiki/List_of_longest_cave_by_country#cite_ref-bob_1-2)
 
-# Notes
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Ethiopia
+- **State:** Oromia
+- **Suburb:** Bale
+- **Address:** C90, Bale, Oromia, ETH
+- **Latitude:** 6.906306
+- **Longitude:** 40.844889
+- **Altitude:** 1237 m
+
+### Cave and exploration data
+
+- **Surveyed length:** 15100 m
+
+## Notes
 
 - Sof Omar Caves 
 	- https://en.wikipedia.org/wiki/Sof_Omar_Caves
@@ -31,6 +52,6 @@ Source: Wikipedia article [List of longest cave by country](https://en.wikipedia
 	- https://www.shadowsofafrica.com/sof-omar-caves
 	- https://keckcaves.org/sof-omar-caves-ethiopia/
 
-# References
+## References
 
 - [Ethiopia](../Regions/Ethiopia.md)

@@ -1,25 +1,43 @@
 ---
 title: "Petrogale Cave"
-created: 2023-04-16
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Australia]]"
+sub-region: "[[Western Australia]]"
+suburb: "Madura"
+address: "Madura, Western Australia, AUS, 6443"
 latitude: -31.869184531375254
 longitude: 127.38792300224304
-suburb: "Madura"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/1723f085-46f4-4554-8ed2-11e66f802e3b.html"
-catalog-type: "cave"
-sub-region: "[[Western Australia]]"
 altitude: "87 m"
-address: "Madura, Western Australia, AUS, 6443"
+cavedb: "https://app.cavedb.net/share/1723f085-46f4-4554-8ed2-11e66f802e3b.html"
+tags:
+  - caving
+status: seed
+created: 2023-04-16
+updated: 2026-10-13
 ---
 
-# Source notes
+# Petrogale Cave
 
-## ASF slide images
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Western Australia
+- **Suburb:** Madura
+- **Address:** Madura, Western Australia, AUS, 6443
+- **Latitude:** -31.869185
+- **Longitude:** 127.387923
+- **Altitude:** 87 m
+
+## Source notes
+
+### ASF slide images
 
 Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves the catalogue description and links to its source record.
 

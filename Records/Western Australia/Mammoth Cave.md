@@ -1,31 +1,62 @@
 ---
 title: "Mammoth Cave"
-created: 2023-07-27
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Australia]]"
+sub-region: "[[Western Australia]]"
+suburb: "Boranup"
+address: "Mammoth Cave Rd, Boranup, Western Australia, AUS, 6286"
 latitude: -34.06001499999999
 longitude: 115.02966600000002
-suburb: "Boranup"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/2e2e11d2-a480-4066-a6b0-b6b2dd2486bd.html"
-catalog-type: "cave"
-sub-region: "[[Western Australia]]"
 altitude: "82 m"
-address: "Mammoth Cave Rd, Boranup, Western Australia, AUS, 6286"
-source: "Google"
 vertical_access: "No"
 tourism_potential: "Medium"
 disabled_access_potential: "Medium"
+source: "Google"
+cavedb: "https://app.cavedb.net/share/2e2e11d2-a480-4066-a6b0-b6b2dd2486bd.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-27
+updated: 2026-10-13
 ---
 
-# About
+# Mammoth Cave
+
+## Overview
 
 Self-guided tourist cave
 
-# Additional Notes
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Western Australia
+- **Suburb:** Boranup
+- **Address:** Mammoth Cave Rd, Boranup, Western Australia, AUS, 6286
+- **Latitude:** -34.060015
+- **Longitude:** 115.029666
+- **Altitude:** 82 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Amenities
+
+- **Tourism potential:** Medium
+- **Disabled access potential:** Medium
+
+### Sources and verification
+
+- **Source:** Google
+
+## Notes
 
 - **MargaretRiverAttractions:** https://www.margaretriverattractions.com/caves/mammoth-cave/
 
@@ -56,6 +87,6 @@ Wheelchair access to first chamber (sorry no prams or strollers)
 Gift shop
 Snacks and drinks
 
-# References
+## References
 
 - [Google](https://goo.gl/maps/godkmde7nqWrAMyGA)

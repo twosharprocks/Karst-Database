@@ -1,19 +1,31 @@
 ---
 title: "Kamu Cave"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Timor-Leste]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Kamu Cave
+
+## Details
+
+### Location
+
+- **Region:** Timor-Leste
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 - Kamu Cave
 
-# References
+## References
 
 - [Timor-Leste](../Regions/Timor-Leste.md)

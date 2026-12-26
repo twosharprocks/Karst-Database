@@ -1,26 +1,53 @@
 ---
 title: "Giant's Cave - 6a88c997"
-created: 2023-07-27
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Australia]]"
+sub-region: "[[Western Australia]]"
+suburb: "Boranup"
+address: "Caves Rd, Boranup, Western Australia, AUS, 6286"
 latitude: -34.09040999999999
 longitude: 115.04303700000003
-suburb: "Boranup"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/6a88c997-932a-45c9-9438-84270768c049.html"
-catalog-type: "cave"
-sub-region: "[[Western Australia]]"
 altitude: "121 m"
-address: "Caves Rd, Boranup, Western Australia, AUS, 6286"
-source: "ExploreParks"
 tourism_potential: "Medium"
 disabled_access_potential: "Low"
+source: "ExploreParks"
+cavedb: "https://app.cavedb.net/share/6a88c997-932a-45c9-9438-84270768c049.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-27
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Giant's Cave - 6a88c997
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Western Australia
+- **Suburb:** Boranup
+- **Address:** Caves Rd, Boranup, Western Australia, AUS, 6286
+- **Latitude:** -34.09041
+- **Longitude:** 115.043037
+- **Altitude:** 121 m
+
+### Amenities
+
+- **Tourism potential:** Medium
+- **Disabled access potential:** Low
+
+### Sources and verification
+
+- **Source:** ExploreParks
+
+## Notes
 
 "Negotiate vertical ladder climbs and rock scrambles, tight spots and gigantic chambers, natural cave floor and constructed walkways for more than half a kilometre in the 86m deep Giants Cave.
 
@@ -42,6 +69,6 @@ Adult	$19.00	$12.50
 Child	$9.50	No concession
 Family	$47.50	No concession
 
-# References
+## References
 
 - [ExploreParks](https://exploreparks.dbca.wa.gov.au/site/giants-cave#close)

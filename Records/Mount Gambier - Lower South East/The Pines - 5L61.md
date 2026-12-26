@@ -1,47 +1,97 @@
 ---
 title: "The Pines - 5L61"
-created: 2026-04-09
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
-region: "[[South Australia]]"
-rating: CDAA Cave, TDI Intro to Cave
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: -37.75534802661426
-longitude: 140.54640321885745
-suburb: "The District Council of Grant"
 aliases:
   - "Springs Cave"
-cavedb: "https://app.cavedb.net/share/5529d2bd-cea1-4b16-853b-6acd272774db.html"
-catalog-type: "cave"
-sub-region: "[[Mount Gambier - Lower South East]]"
-altitude: "55 m"
-address: "336, Benara Hd Line Rd, The District Council of Grant, South Australia, AUS, 5291"
-bibliography: "The Pines Research Report, November 2005."
 reference: "L0061"
-source: "Forestry SA"
-cave_rating: "Cave"
-highest_cave_rating: "Advanced"
+region: "[[South Australia]]"
+sub-region: "[[Mount Gambier - Lower South East]]"
+suburb: "The District Council of Grant"
+address: "336, Benara Hd Line Rd, The District Council of Grant, South Australia, AUS, 5291"
+latitude: -37.75534802661426
+longitude: 140.54640321885745
+altitude: "55 m"
+access_and_warnings: "Forestry"
 vertical_access: "No"
 exploration_potential: "Low"
-tourism_potential: "High"
-disabled_access_potential: "Medium"
 goes_to_water: "Yes"
-maximum_depth: "40 m"
+rating: CDAA Cave, TDI Intro to Cave
+cave_rating: "Cave"
+highest_cave_rating: "Advanced"
 water_type: "Fresh"
 tidal: "No"
+maximum_depth: "40 m"
 temperature: "13–15 °C"
-access_and_warnings: "Forestry"
+tourism_potential: "High"
+disabled_access_potential: "Medium"
+source: "Forestry SA"
+bibliography: "The Pines Research Report, November 2005."
+cavedb: "https://app.cavedb.net/share/5529d2bd-cea1-4b16-853b-6acd272774db.html"
+tags:
+  - caving
+status: seed
+created: 2026-04-09
+updated: 2026-10-13
 ---
 
-# About
+# The Pines - 5L61
+
+## Overview
 
 - [Source](https://www.forestrysa.com.au/visit-our-forests/green-triangle-forest/caving/)
 
 Booking is through Forestry SA [here](https://forestrysa2.rezdy.com/387300/pines-and-mud-hole-caves)
 
-# Maps
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** Springs Cave
+- **Reference:** L0061
+
+### Location
+
+- **Region:** South Australia
+- **Subregion:** Mount Gambier - Lower South East
+- **Suburb:** The District Council of Grant
+- **Address:** 336, Benara Hd Line Rd, The District Council of Grant, South Australia, AUS, 5291
+- **Latitude:** -37.755348
+- **Longitude:** 140.546403
+- **Altitude:** 55 m
+
+### Access and warnings
+
+- **Access notes:** Forestry
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** Low
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** CDAA Cave, TDI Intro to Cave
+- **Cave rating:** Cave
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+- **Maximum depth:** 40 m
+- **Temperature:** 13–15 °C
+
+### Amenities
+
+- **Tourism potential:** High
+- **Disabled access potential:** Medium
+
+### Sources and verification
+
+- **Source:** Forestry SA
+- **Bibliography:** The Pines Research Report, November 2005.
+
+## Maps
 
 [5L061 - The Pines (Passos, 2024) (Hi-Res) - MAP](../../Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/5L061%20-%20The%20Pines%20%28Passos%2C%202024%29%20%28Hi-Res%29.pdf)
 - [5L061 - The Pines - Photogram & Satellite (Passos, 2025) - MAP](../../Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/5L061%20-%20The%20Pines%20-%20Photogram%20%26%20Satellite%20%28Passos%2C%202025%29.jpg)
@@ -55,7 +105,7 @@ Full Line Survey (Richards)
 Initial photogrammetry without Crazy Wombat Tunnel (Passos)
 ![5L061 - The Pines - Photogram & Satellite (Passos, 2025) - MAP](../../Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/5L061%20-%20The%20Pines%20-%20Photogram%20%26%20Satellite%20%28Passos%2C%202025%29.jpg)
 
-## Survey
+### Survey
 TML Data: [Pines](../../Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/MNemo_Data/Pines.tml) [Pines](../../Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/MNemo_Data/Pines.tml)
 KML Survey: [Pines April 2022 - KML](../../Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/KML_Data/Pines%20April%202022.kml)
 
@@ -65,33 +115,7 @@ KML Survey: [Pines April 2022 - KML](../../Regions/Oceania/Australia/5L%20-%20Mt
 - [5L61 - The Pines - 5L061 - Pines - full line survey](../../Assets/fa526af3cac7ea07d4b5360fd3fe81ea59bfbb1f1dbb4c330749e8680762c40d.jpg)
 - [Pines-cwt - 715a4f61-5529d2bd](../../Assets/7b973b71dece676bae00e3dc3bcf8a393137d638cf0e275f575916517e2e5335.kml)
 
-# Source notes
-
-Media - Crazy Wombat Tunnel 
-
-
-## Lower South East Cave Reference — Page 126
-
-The Pines is one of the most popular cave diving sites in the Lower South East as it is picturesque and readily accessible via a small artificially-cut ramp. Lying serenely in a forest of Californian pines (Pinus radiata) which were planted in 1953 (and which are overdue for felling at this writing!), the small "cenote"-style sinkhole entrance is a portal to a large boulder-strewn cavern which is filled with "air-clear" water.
-The talus mound slopes away quickly to the south, dropping to a readily-attained depth of around 27 metres some 40 metres penetration distance from the entrance lake, and to more than 30m in a small, very silty alcove behind some of the huge boulders which lie against the wall. Daylight - and most of the lake surface can easily be seen from most areas in the main chamber, and in ideal conditions divers can clearly see their companions on the far side of the chamber without the aid of artificial lighting. However, there are several more technically-demanding areas where no natural light ever penetrates, and some of these can only be safely reached by divers who are trained and experienced in the skills and techniques needed to negotiate underwater restrictions in zero-visibility conditions.
-There is strong evidence to support rumours of a major ceiling collapse occurring in the mid-
-1970s at around the 25-metre level; a prominently-vandalized wall apparently broke away and fell, cutting off all access to a much deeper lower chamber (perhaps in the order of 45 metres depth or more) from which fossil bones were previously collected The water-surface of the cave is almost always completely covered by dense duckweed, and rare. cave crustacea (including syncarids Koonunga crenorum) have also been collected from this site
-
-## Forestry SA
-
-L0061, Thin Roof: Y, Fence: R. Dimensions: ?. Features: Named after plantation very popular diving site.
-
-
-## Trimix Divers — The Pines - 5L61
-
-“The Pines” (CEGSA cave feature number 5L61), also known by locals as “Springs Cave”, is located west of Mount Gambier. It used to be in a pine forest, but as can be seen from Richard Harris’ photo, the trees have been chopped down now. “The Pines” is one of the most popular cave diving sites around Mt. Gambier; it has a very easy “jump in” access via a cut ramp and steps, so cars can be parked right next to the entrance. A casual stroll down to the water and away you go!
-From the small entrance lake, the cave bellows out into a classic sinkhole-type cavern called the Main Chamber. On a sunny day, there is enough light from the entrance lake to get around most of the Main Chamber without any torches. The cavern is much larger than in other cave-level diving sites in the Mt. Gambier area. Around the entrance lake the cave is also a harbour for various life-forms, including rare syncarids (Koonunga crenarum).
-
-The Main Chamber reaches a depth of about 20m, from where there are various passages leading to areas such as The White Room, Wedge Room and The Dark Room with a max depth of around 33-34m. The Back Passages of Pines have been well dived as can be seen from the many “polished” silt-free passages, yet they are great fun to explore and could still be full of surprises for those who keep looking for them. In July 2003 Petra Fundova and David Funda discovered over 100 metres of virgin passages with an average depth of about 36-37m, commencing from the Dark Room, about 70 metres line distance from the entrance. These passages lead off in a NW direction to another big uncollapsed chamber which is only about 65m from Nettle Cave (5L186) on the other side of the dirt access road. In total, this new extension has about doubled the volume of this very interesting dive site!
-
-The Land Managers of this site are SA Forestry who must be contacted through their office in Mount Gambier for all site access information.CDAA Rated as “penetration”.
-
-# Images
+## Images
 
 - [5L61 - The Pines - Image 01](../../Assets/5bf17d1c29c6205fe8741192de313f142be234ddf38615f3cef5636d7d44d52e.jpg)
 - [5L61 - The Pines - Image 02](../../Assets/7ad7680e0cb08b53f4526d74de9dcc35d4dd8e1a2aba6c7d9baf24958f704074.jpg)
@@ -131,7 +155,33 @@ The Land Managers of this site are SA Forestry who must be contacted through the
 - [5L61 - The Pines - 3Y2A5200](../../Assets/40d005eb9f089133feecbb796184d0c867e843f8802f1d81d2f5064cf9694c73.jpeg)
 - [Map_v1 - ae3260e2-5529d2bd](../../Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/5L061%20-%20The%20Pines%20%28Passos%2C%202024%29%20%28Hi-Res%29.pdf)
 
-# References
+## Source notes
+
+Media - Crazy Wombat Tunnel 
+
+
+### Lower South East Cave Reference — Page 126
+
+The Pines is one of the most popular cave diving sites in the Lower South East as it is picturesque and readily accessible via a small artificially-cut ramp. Lying serenely in a forest of Californian pines (Pinus radiata) which were planted in 1953 (and which are overdue for felling at this writing!), the small "cenote"-style sinkhole entrance is a portal to a large boulder-strewn cavern which is filled with "air-clear" water.
+The talus mound slopes away quickly to the south, dropping to a readily-attained depth of around 27 metres some 40 metres penetration distance from the entrance lake, and to more than 30m in a small, very silty alcove behind some of the huge boulders which lie against the wall. Daylight - and most of the lake surface can easily be seen from most areas in the main chamber, and in ideal conditions divers can clearly see their companions on the far side of the chamber without the aid of artificial lighting. However, there are several more technically-demanding areas where no natural light ever penetrates, and some of these can only be safely reached by divers who are trained and experienced in the skills and techniques needed to negotiate underwater restrictions in zero-visibility conditions.
+There is strong evidence to support rumours of a major ceiling collapse occurring in the mid-
+1970s at around the 25-metre level; a prominently-vandalized wall apparently broke away and fell, cutting off all access to a much deeper lower chamber (perhaps in the order of 45 metres depth or more) from which fossil bones were previously collected The water-surface of the cave is almost always completely covered by dense duckweed, and rare. cave crustacea (including syncarids Koonunga crenorum) have also been collected from this site
+
+### Forestry SA
+
+L0061, Thin Roof: Y, Fence: R. Dimensions: ?. Features: Named after plantation very popular diving site.
+
+
+### Trimix Divers — The Pines - 5L61
+
+“The Pines” (CEGSA cave feature number 5L61), also known by locals as “Springs Cave”, is located west of Mount Gambier. It used to be in a pine forest, but as can be seen from Richard Harris’ photo, the trees have been chopped down now. “The Pines” is one of the most popular cave diving sites around Mt. Gambier; it has a very easy “jump in” access via a cut ramp and steps, so cars can be parked right next to the entrance. A casual stroll down to the water and away you go!
+From the small entrance lake, the cave bellows out into a classic sinkhole-type cavern called the Main Chamber. On a sunny day, there is enough light from the entrance lake to get around most of the Main Chamber without any torches. The cavern is much larger than in other cave-level diving sites in the Mt. Gambier area. Around the entrance lake the cave is also a harbour for various life-forms, including rare syncarids (Koonunga crenarum).
+
+The Main Chamber reaches a depth of about 20m, from where there are various passages leading to areas such as The White Room, Wedge Room and The Dark Room with a max depth of around 33-34m. The Back Passages of Pines have been well dived as can be seen from the many “polished” silt-free passages, yet they are great fun to explore and could still be full of surprises for those who keep looking for them. In July 2003 Petra Fundova and David Funda discovered over 100 metres of virgin passages with an average depth of about 36-37m, commencing from the Dark Room, about 70 metres line distance from the entrance. These passages lead off in a NW direction to another big uncollapsed chamber which is only about 65m from Nettle Cave (5L186) on the other side of the dirt access road. In total, this new extension has about doubled the volume of this very interesting dive site!
+
+The Land Managers of this site are SA Forestry who must be contacted through their office in Mount Gambier for all site access information.CDAA Rated as “penetration”.
+
+## References
 
 - [YouTube - 1st Person narrated](https://youtu.be/ncqghvGpgR0)
 - [YouTube - 360 video](https://www.youtube.com/watch?v=HN3KTAinHnw)

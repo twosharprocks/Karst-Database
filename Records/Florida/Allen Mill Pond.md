@@ -1,26 +1,56 @@
 ---
 title: "Allen Mill Pond"
-created: 2023-07-23
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Mayo"
+address: "232, NW Ezell Landing Rd, Mayo, Florida, USA, 32066"
 latitude: 30.162500000000023
 longitude: -83.24221999999997
-suburb: "Mayo"
-region: "[[United States]]"
-cavedb: "https://app.cavedb.net/share/fec96554-612a-48e3-8fe4-9de91d75d849.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "8 m"
-address: "232, NW Ezell Landing Rd, Mayo, Florida, USA, 32066"
-source: "CaveAtlas"
 vertical_access: "No"
 goes_to_water: "Yes"
+source: "CaveAtlas"
+cavedb: "https://app.cavedb.net/share/fec96554-612a-48e3-8fe4-9de91d75d849.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-23
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Allen Mill Pond
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Mayo
+- **Address:** 232, NW Ezell Landing Rd, Mayo, Florida, USA, 32066
+- **Latitude:** 30.1625
+- **Longitude:** -83.24222
+- **Altitude:** 8 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Sources and verification
+
+- **Source:** CaveAtlas
+
+## Notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 
@@ -32,6 +62,6 @@ Several additional springs feed the upper part of Allen Mill Pond Springs Run. A
 
 Utilization - The spring and spring run are within heavily forested SRWMD land. A public access area is located along the west side of the lower part of the spring run.
 
-# References
+## References
 
 - [CaveAtlas](http://www.caveatlas.com/systems/system.asp?ID=214&co=US)

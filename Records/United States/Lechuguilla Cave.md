@@ -1,35 +1,82 @@
 ---
 title: "Lechuguilla Cave"
-created: 2024-07-28
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
+region: "[[United States]]"
+state: "New Mexico"
+address: "New Mexico, USA"
 latitude: 32.190560000000005
 longitude: -104.50306
-state: "New Mexico"
-region: "[[United States]]"
-cavedb: "https://app.cavedb.net/share/e0d7e35b-a934-40d4-a2be-e34487206bcd.html"
-catalog-type: "cave"
 altitude: "1422 m"
-address: "New Mexico, USA"
-source: "https://en.wikipedia.org/wiki/Lechuguilla_Cave"
 vertical_access: "Yes"
 exploration_potential: "VeryHigh"
-tourism_potential: "Low"
 goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
 has_showers: "No"
 has_toilets: "No"
+tourism_potential: "Low"
+source: "https://en.wikipedia.org/wiki/Lechuguilla_Cave"
+cavedb: "https://app.cavedb.net/share/e0d7e35b-a934-40d4-a2be-e34487206bcd.html"
+tags:
+  - caving
+status: seed
+created: 2024-07-28
+updated: 2026-10-13
 ---
 
-# About
+# Lechuguilla Cave
+
+## Overview
 
 At 150.4 miles (242.0 km), Lechuguilla Cave is the eighth-longest explored cave in the world[1] and the second deepest (1,604 feet or 489 meters) in the continental United States.[2] It is most famous for its unusual geology, rare formations, and pristine condition.
 - [Source](https://en.wikipedia.org/wiki/Lechuguilla_Cave)
 
-# Additional Notes
+## Details
+
+### Location
+
+- **Region:** United States
+- **State:** New Mexico
+- **Address:** New Mexico, USA
+- **Latitude:** 32.19056
+- **Longitude:** -104.50306
+- **Altitude:** 1422 m
+
+### Access and warnings
+
+- **Vertical access:** Yes
+
+### Cave and exploration data
+
+- **Exploration potential:** VeryHigh
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Water type:** Fresh
+- **Tidal:** No
+
+### Amenities
+
+- **Showers:** No
+- **Toilets:** No
+- **Tourism potential:** Low
+
+### Sources and verification
+
+- **Source:** <https://en.wikipedia.org/wiki/Lechuguilla_Cave>
+
+## Images
+
+- [Lechuguilla Cave - lech](../../Assets/65379421313d96d9337eb79519a3a74a9b52c1d00343541ef7c40b3844c17448.jpg)
+
+### Links reviewed from Cave Data Ideas
+
+The cave is within Carlsbad Caverns National Park, but is separate from [Carlsbad Cavern](Carlsbad%20Cavern.md). The National Park Service limits entry to approved scientific, survey, exploration and management work.
+
+- [Saved Carlsbad Caverns NPS Facebook post](https://www.facebook.com/CarlsbadCavernsNPS/posts/pfbid0YpvFMScYEjwLrjZMYKgUxQxUNvvgUsAAxbWmyS9LxWpJQw5MqwUx5zy5npAFu85Tl) (post content not independently checked)
+
+## Notes
 
 A newly discovered wondrous pool, which lies 700 ft. below Carlsbad Caverns National Park in New Mexico, has never before been seen by human eyes. This cave pool, which appears to be completely “virgin,” was found in Lechuguilla Cave, one of the world’s largest and most famous caves.
 The cave had not before been touched by humans at all, as scientists found this natural wonder at a depth of 213 meters below the entrance to the cave. This depth also makes it one of the tallest (or deepest) caves in the world.
@@ -40,17 +87,7 @@ This cave is located in New Mexico and is 203 km long. Geoscientist and expediti
 The uncontaminated pool is so important because almost everything is contaminated with human pollution these days. Even in the depths of Antarctica, litter and other man-made products contaminate the environment. It’s a rare treat for science to be offered a completely clean sample of nature.
 No one knows when the cave system actually formed. Adding to it's mysterious allure.
 
-# Images
-
-- [Lechuguilla Cave - lech](../../Assets/65379421313d96d9337eb79519a3a74a9b52c1d00343541ef7c40b3844c17448.jpg)
-
-## Links reviewed from Cave Data Ideas
-
-The cave is within Carlsbad Caverns National Park, but is separate from [Carlsbad Cavern](Carlsbad%20Cavern.md). The National Park Service limits entry to approved scientific, survey, exploration and management work.
-
-- [Saved Carlsbad Caverns NPS Facebook post](https://www.facebook.com/CarlsbadCavernsNPS/posts/pfbid0YpvFMScYEjwLrjZMYKgUxQxUNvvgUsAAxbWmyS9LxWpJQw5MqwUx5zy5npAFu85Tl) (post content not independently checked)
-
-# References
+## References
 
 - [Facebook](https://www.facebook.com/learnfactsscience/posts/pfbid0R3MdCCCCoKmpH7qTiZ3VHWDcJs5T96fWu4x3vVrf7yQjcfos4tHf337P8D66cqDrl)
 - [Saved Wikipedia overview](https://en.wikipedia.org/wiki/Lechuguilla_Cave)

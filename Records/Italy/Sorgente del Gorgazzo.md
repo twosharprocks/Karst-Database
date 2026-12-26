@@ -1,35 +1,76 @@
 ---
 title: "Sorgente del Gorgazzo"
-created: 2023-06-30
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 46.03996000000001
-longitude: 12.49676999999997
-state: "Friuli-Venezia Giulia"
-suburb: "Polcenigo"
 aliases:
   - "Source of the Gorgazzo"
-region: "[[Italy]]"
-cavedb: "https://app.cavedb.net/share/f3db20e0-a28e-4462-9f15-d9207bfefc58.html"
-catalog-type: "cave"
-altitude: "72 m"
-address: "5, Via Sorgente, Polcenigo, Friuli-Venezia Giulia, ITA, 33070"
 system_name: "Gorgazzo"
-source: "Google"
+region: "[[Italy]]"
+state: "Friuli-Venezia Giulia"
+suburb: "Polcenigo"
+address: "5, Via Sorgente, Polcenigo, Friuli-Venezia Giulia, ITA, 33070"
+latitude: 46.03996000000001
+longitude: 12.49676999999997
+altitude: "72 m"
 vertical_access: "No"
 exploration_potential: "Medium"
-tourism_potential: "Medium"
 goes_to_water: "Yes"
+tourism_potential: "Medium"
+source: "Google"
+cavedb: "https://app.cavedb.net/share/f3db20e0-a28e-4462-9f15-d9207bfefc58.html"
+tags:
+  - caving
+status: seed
+created: 2023-06-30
+updated: 2026-10-13
 ---
 
-# About
+# Sorgente del Gorgazzo
+
+## Overview
 
 Current max depth 222m (cave continues)
 
-# Additional Notes
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** Source of the Gorgazzo
+- **System name:** Gorgazzo
+
+### Location
+
+- **Region:** Italy
+- **State:** Friuli-Venezia Giulia
+- **Suburb:** Polcenigo
+- **Address:** 5, Via Sorgente, Polcenigo, Friuli-Venezia Giulia, ITA, 33070
+- **Latitude:** 46.03996
+- **Longitude:** 12.49677
+- **Altitude:** 72 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** Medium
+- **Goes to water:** Yes
+
+### Amenities
+
+- **Tourism potential:** Medium
+
+### Sources and verification
+
+- **Source:** Google
+
+## Images
+
+- [Sorgente del Gorgazzo - Cave profile](../../Assets/e1db6bfd66f7e2ae5070a8ea893cf8f5aa48e0bd0387fd00f04fb1f4d3c4ab09.jpg)
+
+## Notes
 
 PROJECT NAME: Sorgente del Gorgazzo
 PROJECT TYPE: Cave
@@ -57,10 +98,6 @@ Conditions this days were very favourable-  with crystal clear water, and low fl
 
 As cave continues with wide open tunnel- this is not a last Krzysztof’s word.
 
-# Images
-
-- [Sorgente del Gorgazzo - Cave profile](../../Assets/e1db6bfd66f7e2ae5070a8ea893cf8f5aa48e0bd0387fd00f04fb1f4d3c4ab09.jpg)
-
-# References
+## References
 
 - [Seacraft](https://seacraft.eu/go-deeper/exploration/sorgente-del-gorgazzo/)

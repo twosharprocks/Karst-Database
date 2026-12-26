@@ -1,20 +1,51 @@
 ---
 title: "Italy"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Europe]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/italy
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Italy
 
-No records are included in this section of the prepared update.
+## Overview
 
-# Caves
+* Central
+	* [Frasassi Caves](https://en.wikipedia.org/wiki/Frasassi_Caves)
+		* [Lago dello Svizzero](https://www.facebook.com/XdeepGear/posts/pfbid02m8uruBL6JXc91evAV8zpuHU8NhnTFpTMbLYCTNTJHcJ2Cz7TpLsdRmUr6TDTJ67fl) - [Youtube](https://www.youtube.com/watch?v=JqxOuoHgteo)
+* [Sardinia - Italy](Sardinia%20-%20Italy.md)
+	* [Sardinia - Multiple Cave Systems](https://protecsardinia.com/caves-of-sardinia/), [Protec Project Utopia](https://protecsardinia.com/skep/?lang=en)
+* Rome - [Pozzo del Merro](../Italy/Pozzo%20del%20Merro.md) (Super Deep)
+* [Portofino - U455](https://portofinodivers.com/en/diving/wreck/u-455.html) [Deep Trimix][Other wrecks in area too]
+* [Naples - Dive Pompeii](https://worldadventuredivers.com/underwater-pompeii-pozzuoli-italy/) (and see Vesuvius volcano)
+		* https://traveltriangle.com/blog/scuba-diving-in-naples/
+- Trieste (Near Slovenia)
+	- [Abisso di Trebiciano](https://maps.app.goo.gl/htT2JpDYaULNc67p8)
+		- [Survey Details and maps](https://sastrieste.it/index.php/2019/11/14/rilievo-dellabisso-di-trebiciano/)
+		- [Facebook - uPIX uNDER PIXel](https://www.facebook.com/uPIXunderpixel/posts/pfbid02SYynTSXFe3dnCivHXRHv9zbkmkxV99ZnmH7SgZGvFJ7uwpJiWhaGK8XGFVX6oJfZl)
+		- [History](https://www.intrieste.com/2024/02/12/journey-to-the-center-of-the-earth-the-trebiciano-abyss/)
+	- "[Bear Cave of Ponte di Nava](../Italy/Bear%20Cave%20of%20Ponte%20di%20Nava.md)" or "CAVE OF THE POGGIO"
+- Castella Grotte (Bari) - Tourist Cave
+	- [Fascebook Post](https://www.facebook.com/groups/caversgroup/posts/10161570804958639/)
+- [Sicily - Italy](Sicily%20-%20Italy.md)
+	- [Pantelleria](https://en.wikipedia.org/wiki/Pantelleria)
+	- Pelagie Islands - [Lampedusa](https://en.wikipedia.org/wiki/Lampedusa), [Linosa](https://en.wikipedia.org/wiki/Linosa)
+
+## Details
+
+### Location
+
+- **Region:** Europe
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/europe/italy>
+
+## Caves
 
 - [Antro del Corchia](../Italy/Antro%20del%20Corchia.md)
 - [Bear Cave of Ponte di Nava](../Italy/Bear%20Cave%20of%20Ponte%20di%20Nava.md)
@@ -51,35 +82,12 @@ No records are included in this section of the prepared update.
 - [Sorgente del Gorgazzo](../Italy/Sorgente%20del%20Gorgazzo.md)
 - [Utopia](../Italy/Utopia.md)
 
-# About
-
-* Central
-	* [Frasassi Caves](https://en.wikipedia.org/wiki/Frasassi_Caves)
-		* [Lago dello Svizzero](https://www.facebook.com/XdeepGear/posts/pfbid02m8uruBL6JXc91evAV8zpuHU8NhnTFpTMbLYCTNTJHcJ2Cz7TpLsdRmUr6TDTJ67fl) - [Youtube](https://www.youtube.com/watch?v=JqxOuoHgteo)
-* [Sardinia - Italy](Sardinia%20-%20Italy.md)
-	* [Sardinia - Multiple Cave Systems](https://protecsardinia.com/caves-of-sardinia/), [Protec Project Utopia](https://protecsardinia.com/skep/?lang=en)
-* Rome - [Pozzo del Merro](../Italy/Pozzo%20del%20Merro.md) (Super Deep)
-* [Portofino - U455](https://portofinodivers.com/en/diving/wreck/u-455.html) [Deep Trimix][Other wrecks in area too]
-* [Naples - Dive Pompeii](https://worldadventuredivers.com/underwater-pompeii-pozzuoli-italy/) (and see Vesuvius volcano)
-		* https://traveltriangle.com/blog/scuba-diving-in-naples/
-- Trieste (Near Slovenia)
-	- [Abisso di Trebiciano](https://maps.app.goo.gl/htT2JpDYaULNc67p8)
-		- [Survey Details and maps](https://sastrieste.it/index.php/2019/11/14/rilievo-dellabisso-di-trebiciano/)
-		- [Facebook - uPIX uNDER PIXel](https://www.facebook.com/uPIXunderpixel/posts/pfbid02SYynTSXFe3dnCivHXRHv9zbkmkxV99ZnmH7SgZGvFJ7uwpJiWhaGK8XGFVX6oJfZl)
-		- [History](https://www.intrieste.com/2024/02/12/journey-to-the-center-of-the-earth-the-trebiciano-abyss/)
-	- "[Bear Cave of Ponte di Nava](../Italy/Bear%20Cave%20of%20Ponte%20di%20Nava.md)" or "CAVE OF THE POGGIO"
-- Castella Grotte (Bari) - Tourist Cave
-	- [Fascebook Post](https://www.facebook.com/groups/caversgroup/posts/10161570804958639/)
-- [Sicily - Italy](Sicily%20-%20Italy.md)
-	- [Pantelleria](https://en.wikipedia.org/wiki/Pantelleria)
-	- Pelagie Islands - [Lampedusa](https://en.wikipedia.org/wiki/Lampedusa), [Linosa](https://en.wikipedia.org/wiki/Linosa)
-
-# Source notes
+## Source notes
 
 [Deep Diving Academy](https://www.deepdivingacademy.it/wordpress/associazione/) - Diving in Grotta dell'Orso & [Sardinia - Italy](Sardinia%20-%20Italy.md)
 - https://www.deepdivingacademy.it/wordpress/sardegna/
 [La Venta](https://www.laventa.it/it/) Cave Explorers
 
-# References
+## References
 
 - [List of Islands of Italy - Wikipedia](https://en.wikipedia.org/wiki/List_of_islands_of_Italy)

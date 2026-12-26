@@ -1,21 +1,33 @@
 ---
 title: "Agia Sophia Cave"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Crete]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Agia Sophia Cave
+
+## Details
+
+### Location
+
+- **Region:** Crete
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 - **Agia Sophia Cave and Spring (Kissamos region)**: Reports suggest a partially flooded chamber system, though no extensive diving has been reported publicly.
 
 - **Agia Sophia Cave**, 35.4122, 23.6811, Partial flooding inside cave chamber; minimal documentation.
 
-# References
+## References
 
 - [Crete](../Regions/Crete.md)

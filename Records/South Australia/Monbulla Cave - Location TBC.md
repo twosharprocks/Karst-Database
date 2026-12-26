@@ -1,22 +1,40 @@
 ---
 title: "Monbulla Cave - Location TBC"
-created: 2023-07-28
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
+reference: "L005"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Monbulla"
+address: "Monbulla, South Australia, AUS, 5277"
 latitude: -37.39348100000001
 longitude: 140.698035
-suburb: "Monbulla"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/c7ecee12-643e-4202-9627-8fd409c97b57.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
 altitude: "64 m"
-address: "Monbulla, South Australia, AUS, 5277"
-reference: "L005"
+cavedb: "https://app.cavedb.net/share/c7ecee12-643e-4202-9627-8fd409c97b57.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-28
+updated: 2026-10-13
 ---
 
-# About
+# Monbulla Cave - Location TBC
+
+## Overview
 
 Estimate based on various Google Maps - possible mismark, worth further literature review before trying to visit in person/drone
+
+## Details
+
+### Identification
+
+- **Reference:** L005
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Monbulla
+- **Address:** Monbulla, South Australia, AUS, 5277
+- **Latitude:** -37.393481
+- **Longitude:** 140.698035
+- **Altitude:** 64 m

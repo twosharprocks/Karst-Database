@@ -1,19 +1,31 @@
 ---
 title: "Lipa Cave"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Montenegro]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Lipa Cave
+
+## Details
+
+### Location
+
+- **Region:** Montenegro
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 - Karst spring near Rijeka Crnojevića; potential link to Lipa Cave system.
 
-# References
+## References
 
 - [Montenegro](../Regions/Montenegro.md)

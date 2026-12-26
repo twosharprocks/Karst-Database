@@ -1,18 +1,22 @@
 ---
 title: "Colorado"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "region"
+region: "[[United States]]"
 tags:
   - caving
-region: "[[United States]]"
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Sub-regions
+# Colorado
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
+
+- **Region:** United States
+
+## Caves
 
 - [Spring Cave](../Colorado/Spring%20Cave.md)

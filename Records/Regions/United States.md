@@ -1,18 +1,31 @@
 ---
 title: "United States"
-created: 2026-06-18
-updated: 2026-12-23
-status: seed
+catalog-type: "region"
+region: "[[North America]]"
+map: https://www.google.com/maps/place/
+smarttraveller: https://www.smartraveller.gov.au/destinations/americas/united-states-america
 tags:
   - expeditions
   - caving
-smarttraveller: https://www.smartraveller.gov.au/destinations/americas/united-states-america
-map: https://www.google.com/maps/place/
-region: "[[North America]]"
-catalog-type: "region"
+status: seed
+created: 2026-06-18
+updated: 2026-12-23
 ---
 
-# Sub-regions
+# United States
+
+## Details
+
+### Location
+
+- **Region:** North America
+
+### Sources and verification
+
+- **Map:** <https://www.google.com/maps/place/>
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/americas/united-states-america>
+
+## Sub-regions
 
 - [Arizona](Arizona.md)
 - [Arkansas](Arkansas.md)
@@ -23,7 +36,7 @@ catalog-type: "region"
 - [Tennessee](Tennessee.md)
 - [Texas](Texas.md)
 
-# Caves
+## Caves
 
 - [Alley Spring](../United%20States/Alley%20Spring.md)
 - [Bennett Spring](../United%20States/Bennett%20Spring.md)
@@ -42,6 +55,8 @@ catalog-type: "region"
 - [Sand Spring](../United%20States/Sand%20Spring.md)
 - [Tears of the Turtle Cave](../United%20States/Tears%20of%20the%20Turtle%20Cave.md)
 - [Welch Spring](../United%20States/Welch%20Spring.md)
-# Misc
+
+## Misc
+
 - [Morton Salt (Ohio) - Google Maps](https://maps.app.goo.gl/Jvs3qEgacuthAK4BA) - Underground Salt mine now flooding with water?
 - [Groundwater Academy - Free eBooks](https://groundwateracademy.org/books/)

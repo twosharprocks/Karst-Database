@@ -1,30 +1,69 @@
 ---
 title: "Tham Nong Tao"
-created: 2025-10-02
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 8.30321558898953
-longitude: 98.79328161478043
-state: "Krabi"
-suburb: "Ao Luek District"
 aliases:
   - "Turtle Swamp Cave"
   - "Turtle Cave"
 region: "[[Thailand]]"
-cavedb: "https://app.cavedb.net/share/cbca1bab-cbef-4ecb-a52f-d018b3eafc19.html"
-catalog-type: "cave"
-altitude: "75 m"
+state: "Krabi"
+suburb: "Ao Luek District"
 address: "Tanon Tee Maimi Shue, Ao Luek District, Krabi, THA, 81110"
+latitude: 8.30321558898953
+longitude: 98.79328161478043
+altitude: "75 m"
 exploration_potential: "VeryHigh"
 goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/cbca1bab-cbef-4ecb-a52f-d018b3eafc19.html"
+tags:
+  - caving
+status: seed
+created: 2025-10-02
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Tham Nong Tao
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** Turtle Swamp Cave; Turtle Cave
+
+### Location
+
+- **Region:** Thailand
+- **State:** Krabi
+- **Suburb:** Ao Luek District
+- **Address:** Tanon Tee Maimi Shue, Ao Luek District, Krabi, THA, 81110
+- **Latitude:** 8.303216
+- **Longitude:** 98.793282
+- **Altitude:** 75 m
+
+### Cave and exploration data
+
+- **Exploration potential:** VeryHigh
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Maps
+
+- [Tham Nong Tao - tham nong tao - map](../../Assets/2a9659a4357986bc02cb7a2152be1355a9749fb35750114c40e1ff4d91084a8c.jpg)
+
+## Images
+
+- [Tham Nong Tao - mnemo](../../Assets/6e908a49f89db7417b340f29f47919a998f186c93ba07b32b4ee86616eb0ee75.jpg)
+- [Tham Nong Tao - tham nong tao - map](../../Assets/2a9659a4357986bc02cb7a2152be1355a9749fb35750114c40e1ff4d91084a8c.jpg)
+- [Tham Nong Tao - Tham Nong Tao](../../Assets/07ed0a9356b928f3a4582de04149172261a33fae4e8b78bf3a3ed1e20d8598e5.jpg)
+
+## Notes
 
 Thai Cave Exploration, Day 1
 Our initial plan was to go dry caving and extend the existing survey done by Didier Rateau and his team. 
@@ -50,16 +89,6 @@ Filthy Few Dry Team: Lovisa Sunnercrantz Aaron Ramirez
 The gear we trust: XDEEP KISS Rebreathers Bigblue Dive Lights Insta360 
 Diving of from: Koh Tao Divers
 
-# Maps
-
-- [Tham Nong Tao - tham nong tao - map](../../Assets/2a9659a4357986bc02cb7a2152be1355a9749fb35750114c40e1ff4d91084a8c.jpg)
-
-# Images
-
-- [Tham Nong Tao - mnemo](../../Assets/6e908a49f89db7417b340f29f47919a998f186c93ba07b32b4ee86616eb0ee75.jpg)
-- [Tham Nong Tao - tham nong tao - map](../../Assets/2a9659a4357986bc02cb7a2152be1355a9749fb35750114c40e1ff4d91084a8c.jpg)
-- [Tham Nong Tao - Tham Nong Tao](../../Assets/07ed0a9356b928f3a4582de04149172261a33fae4e8b78bf3a3ed1e20d8598e5.jpg)
-
-# References
+## References
 
 - [Facebook](https://www.facebook.com/mikko.paasi.3/posts/pfbid0229VaaZ1Wk7FA6AHjGDx7u8piyptHMLnNgTgdtKkk5Nyuoew4wjor7RwxnFyaRZMKl)

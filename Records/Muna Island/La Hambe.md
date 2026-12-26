@@ -1,19 +1,20 @@
 ---
 title: La Hambe
-created: 2026-10-29
-updated: 2026-10-29
-status: seed
+catalog-type: cave
+region: "[[Sulawesi]]"
+sub-region: "[[Muna Island]]"
 tags:
   - caving
-region: "[[Sulawesi]]"
-catalog-type: cave
-sub-region: "[[Muna Island]]"
+status: seed
+created: 2026-10-29
+updated: 2026-10-29
 ---
 
-# About
+# La Hambe
 
-Description:
+## Details
 
-## Survey
-TML Data: 
-KML Survey:
+### Location
+
+- **Region:** Sulawesi
+- **Subregion:** Muna Island

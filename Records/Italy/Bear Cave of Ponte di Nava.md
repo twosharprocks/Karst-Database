@@ -1,19 +1,31 @@
 ---
 title: "Bear Cave of Ponte di Nava"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Italy]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Bear Cave of Ponte di Nava
+
+## Details
+
+### Location
+
+- **Region:** Italy
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 - "Bear Cave of Ponte di Nava" or "CAVE OF THE POGGIO"
 
-# References
+## References
 
 - [Italy](../Regions/Italy.md)

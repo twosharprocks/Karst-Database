@@ -1,26 +1,35 @@
 ---
 title: Oban-no-ike
-created: 2026-04-03
-updated: 2026-08-30
-status: seed
+catalog-type: "cave"
+region: "[[Japan]]"
+sub-region: "[[Akiyoshidai]]"
 tags:
   - caving
-region: "[[Japan]]"
-catalog-type: "cave"
-sub-region: "[[Akiyoshidai]]"
+status: seed
+created: 2026-04-03
+updated: 2026-08-30
 ---
 
-# About
+# Oban-no-ike
 
-## About
+## Overview
+
+### About
 "Oban Pond"
 
 Water 12degrees, flow cave
 
-# Maps
+## Details
+
+### Location
+
+- **Region:** Japan
+- **Subregion:** Akiyoshidai
+
+## Maps
 
 [Survey map in the DIVE Explorers Akiyoshidai project report](https://tech-diving.jp/akiyoshidai)
 
-# References
+## References
 
 - [Google Maps - Beppu Benten Pond](https://maps.app.goo.gl/TTeXnxXFijuiT46T6)

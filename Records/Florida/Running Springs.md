@@ -1,26 +1,53 @@
 ---
 title: "Running Springs"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Live Oak"
+address: "17734, Running Springs Dr, Live Oak, Florida, USA, 32060-9085"
 latitude: 30.104394000000013
 longitude: -83.11579999999998
-suburb: "Live Oak"
-region: "[[United States]]"
-cavedb: "https://app.cavedb.net/share/c0bde77d-738b-4d41-8ab2-936c8ec184a5.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "6 m"
-address: "17734, Running Springs Dr, Live Oak, Florida, USA, 32060-9085"
 goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/c0bde77d-738b-4d41-8ab2-936c8ec184a5.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Running Springs
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Live Oak
+- **Address:** 17734, Running Springs Dr, Live Oak, Florida, USA, 32060-9085
+- **Latitude:** 30.104394
+- **Longitude:** -83.1158
+- **Altitude:** 6 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

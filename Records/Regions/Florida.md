@@ -1,20 +1,35 @@
 ---
 title: "Florida"
-created: 2026-06-19
-updated: 2026-10-19
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[United States]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/americas/united-states-america
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-10-19
 ---
 
-# Sub-regions
+# Florida
 
-No records are included in this section of the prepared update.
+## Overview
 
-# Caves
+Water Temp: 
+* [KUR Exploration Portal](https://karstunderwater.org/explore/) - Site locations & Survey (KML)
+* Marianna - [Cave Adventurers](https://www.caveadventurers.com/store/index.php) (Edd Sorenson)
+- Fort White - [Just Wet Rocks](https://justwetrocks.com/guided-diving), [Hidden Worlds](https://www.dive-caves.com/) (Marissa Eckert)
+
+## Details
+
+### Location
+
+- **Region:** United States
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/americas/united-states-america>
+
+## Caves
 
 - [Adams Spring](../Florida/Adams%20Spring.md)
 - [Alachua Sink](../Florida/Alachua%20Sink.md)
@@ -337,14 +352,7 @@ No records are included in this section of the prepared update.
 - [Wilson Spring](../Florida/Wilson%20Spring.md)
 - [Wolf Sink](../Florida/Wolf%20Sink.md)
 
-# About
-
-Water Temp: 
-* [KUR Exploration Portal](https://karstunderwater.org/explore/) - Site locations & Survey (KML)
-* Marianna - [Cave Adventurers](https://www.caveadventurers.com/store/index.php) (Edd Sorenson)
-- Fort White - [Just Wet Rocks](https://justwetrocks.com/guided-diving), [Hidden Worlds](https://www.dive-caves.com/) (Marissa Eckert)
-
-# Cave Notes
+## Notes
 
 * Pan-Handle
 	* Tallahassee - [Wakulla Springs](https://maps.app.goo.gl/1VjqcZR5iBGRLMJE8), [Indian Springs](https://magazine.diviac.com/cave-diving-the-10-best-dive-sites-in-the-world/#indian-springs)
@@ -355,7 +363,7 @@ Water Temp:
 * South
 	* Tampa - [Crystal Springs](https://maps.app.goo.gl/1fcGf3KFfYCw2Mf27), [Weeki Wachee](https://maps.app.goo.gl/NLiWSefkHZPh24qeA) [video](https://vimeo.com/326552810?fbclid=IwAR0dSO3mTRazxRdRRE_SuxlRhQMuuQ2vD3qsKnDpLwEh6rgIZAFpbVCCPSQ)
 
-# Trips
+## Trips
 
 * Combine with rocket launches [Cape Canaveral in Jan/Feb/]
 * Combine with TekDive Conference [Orlando in April]

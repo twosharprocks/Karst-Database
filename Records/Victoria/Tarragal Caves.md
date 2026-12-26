@@ -1,27 +1,29 @@
 ---
 title: "Tarragal Caves"
-created: 2023-04-16
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: -38.31813272843607
-longitude: 141.40766859054565
-suburb: "Cape Bridgewater"
 aliases:
   - "Bridgewater Caves"
   - "VRO 2-7"
 region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/3d527236-d479-4932-85dd-e6d9120c25b4.html"
-catalog-type: "cave"
 sub-region: "[[Victoria]]"
-altitude: "25 m"
+suburb: "Cape Bridgewater"
 address: "Tarragal Caves Trak, Cape Bridgewater, Victoria, AUS, 3305"
+latitude: -38.31813272843607
+longitude: 141.40766859054565
+altitude: "25 m"
 source: "https://vro.agriculture.vic.gov.au/dpi/vro/glenregn.nsf/pages/landform_sites_sig_2-7"
+cavedb: "https://app.cavedb.net/share/3d527236-d479-4932-85dd-e6d9120c25b4.html"
+tags:
+  - caving
+status: seed
+created: 2023-04-16
+updated: 2026-10-13
 ---
 
-# About
+# Tarragal Caves
+
+## Overview
 
 The Tarragal Caves are a network of large limestone caves and rockshelters which overlook the Bridgewater Lakes near the towns of Tarragal and Cape Bridgewater, Victoria in the Charles La Trobe and are near Discovery Bay Coastal Park. The caves were identified as important Aboriginal camping places early in the historic period, and were excavated in the late 1970s by Harry Lourandos, revealing stratified deposits in the floor of 11,300 years old, along with shell midden deposits and earth ovens over 11,000 years old.
 
@@ -34,3 +36,24 @@ Colonial administrator Charles La Trobe visited the site in 1845 and 1846, and h
 An early etching depicting an Aboriginal family in the cave entrance was probably inspired by La Trobe's record.
 
 Pollen analysis of sediments in the cave has assisted in reconstructing the Pleistocene climate and environment of the region and understanding what resources were available to Aborigines.
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** Bridgewater Caves; VRO 2-7
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Victoria
+- **Suburb:** Cape Bridgewater
+- **Address:** Tarragal Caves Trak, Cape Bridgewater, Victoria, AUS, 3305
+- **Latitude:** -38.318133
+- **Longitude:** 141.407669
+- **Altitude:** 25 m
+
+### Sources and verification
+
+- **Source:** <https://vro.agriculture.vic.gov.au/dpi/vro/glenregn.nsf/pages/landform_sites_sig_2-7>

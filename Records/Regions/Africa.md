@@ -1,14 +1,22 @@
 ---
 title: "Africa"
-created: 2025-11-02
-updated: 2025-11-02
-status: seed
+catalog-type: "region"
 tags:
   - caving
-catalog-type: "region"
+status: seed
+created: 2025-11-02
+updated: 2025-11-02
 ---
 
-# Sub-regions
+# Africa
+
+## Overview
+
+[Cameroon](Cameroon.md) (HIGH RISK)
+[Democratic Republic of Congo](Democratic%20Republic%20of%20Congo.md) (HIGH RISK)
+[Rwanda](Rwanda.md) (HIGH RISK)
+
+## Sub-regions
 
 - [Algeria](Algeria.md)
 - [Angola](Angola.md)
@@ -39,13 +47,3 @@ catalog-type: "region"
 - [Tunisia](Tunisia.md)
 - [Uganda](Uganda.md)
 - [Zimbabwe](Zimbabwe.md)
-
-# Caves
-
-No records are included in this section of the prepared update.
-
-# About
-
-[Cameroon](Cameroon.md) (HIGH RISK)
-[Democratic Republic of Congo](Democratic%20Republic%20of%20Congo.md) (HIGH RISK)
-[Rwanda](Rwanda.md) (HIGH RISK)

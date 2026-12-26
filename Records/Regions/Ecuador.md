@@ -1,26 +1,30 @@
 ---
 title: "Ecuador"
-created: 2026-09-11
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "[[South America]]"
 tags:
   - caving
-region: "[[South America]]"
-catalog-type: "region"
+status: seed
+created: 2026-09-11
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Ecuador
 
-No records are included in this section of the prepared update.
-
-# Caves
-
-- [Systema Sylvana](../Ecuador/Systema%20Sylvana.md)
-
-# About
+## Overview
 
 Ecuador is a parent region used to organise cave notes. More specific administrative locations remain in each cave note's metadata.
 
-# References
+## Details
+
+### Location
+
+- **Region:** South America
+
+## Caves
+
+- [Systema Sylvana](../Ecuador/Systema%20Sylvana.md)
+
+## References
 
 - [Cave Regions](Cave%20Regions.md)

@@ -1,24 +1,26 @@
 ---
 title: "Victoria Cave"
-created: 2023-06-28
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+system_name: "Naracoorte Caves"
+region: "[[South Australia]]"
+sub-region: "[[Naracoorte Caves]]"
+suburb: "Joanna"
+address: "World Heritage Hike, Joanna, South Australia, AUS, 5271"
 latitude: -37.046751
 longitude: 140.80314199999998
-suburb: "Joanna"
-region: "[[South Australia]]"
-cavedb: "https://app.cavedb.net/share/902c84c0-6e0b-4dfd-b287-30f46a95b401.html"
-catalog-type: "cave"
-sub-region: "[[Naracoorte Caves]]"
 altitude: "81 m"
-address: "World Heritage Hike, Joanna, South Australia, AUS, 5271"
-system_name: "Naracoorte Caves"
+cavedb: "https://app.cavedb.net/share/902c84c0-6e0b-4dfd-b287-30f46a95b401.html"
+tags:
+  - caving
+status: seed
+created: 2023-06-28
+updated: 2026-10-13
 ---
 
-# About
+# Victoria Cave
+
+## Overview
 
 In this tour you’ll walk through magnificent speleothem chambers (e.g. stalactites, stalagmites and helectites) on the way to the Fossil Chamber. Your guide will tell you all about the accumulation of bones in the caves, excavation techniques, current research and World Heritage. You'll also get the chance to analyse complete skeletons of megafauna species.
 
@@ -37,6 +39,23 @@ The Victoria Fossil Cave showcases the World Heritage features of the park. It i
 
 From [https://www.naracoortecaves.sa.gov.au/discover/under-the-ground/victoria-fossil-cave](https://www.naracoortecaves.sa.gov.au/discover/under-the-ground/victoria-fossil-cave)
 
-# Images
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **System name:** Naracoorte Caves
+
+### Location
+
+- **Region:** South Australia
+- **Subregion:** Naracoorte Caves
+- **Suburb:** Joanna
+- **Address:** World Heritage Hike, Joanna, South Australia, AUS, 5271
+- **Latitude:** -37.046751
+- **Longitude:** 140.803142
+- **Altitude:** 81 m
+
+## Images
 
 - [Victoria - F098-006](../../Assets/0c92ab19112062aaf8a9bf57158339a431395df4b3bf128e7f88b0e2234124ad.jpg)

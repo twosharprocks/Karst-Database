@@ -1,19 +1,31 @@
 ---
 title: "Cristalita de Papaya Cave"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Cuba]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Cristalita de Papaya Cave
+
+## Details
+
+### Location
+
+- **Region:** Cuba
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 - [Cristalita de Papaya Cave](https://www.instagram.com/p/DH2yIxjNn7h/) (Laguna Blanca)
 
-# References
+## References
 
 - [Cuba](../Regions/Cuba.md)

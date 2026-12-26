@@ -1,37 +1,89 @@
 ---
 title: "Dan's Cave"
-created: 2023-07-03
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 26.243607708522404
-longitude: -77.18879342079163
-state: "South Abaco"
 aliases:
   - "Pan's Labyrinth"
-region: "[[Bahamas]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/fd852e75-c802-48f5-99ab-6131a3dca405.html"
-catalog-type: "cave"
-altitude: "12 m"
-address: "Unnamed Road, South Abaco, BHS"
 system_name: "South Abaco"
-source: "Google"
-cave_rating: "Advanced"
+region: "[[Bahamas]]"
+state: "South Abaco"
+address: "Unnamed Road, South Abaco, BHS"
+latitude: 26.243607708522404
+longitude: -77.18879342079163
+altitude: "12 m"
 vertical_access: "No"
 exploration_potential: "VeryHigh"
+goes_to_water: "Yes"
+rating: TDI Full Cave
+cave_rating: "Advanced"
 tourism_potential: "Low"
 disabled_access_potential: "Low"
-goes_to_water: "Yes"
+source: "Google"
+cavedb: "https://app.cavedb.net/share/fd852e75-c802-48f5-99ab-6131a3dca405.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-03
+updated: 2026-10-13
 ---
 
-# About
+# Dan's Cave
+
+## Overview
 
 Pan's Labyrinth is part of Dan's Cave network
 
-# Additional Notes
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** Pan's Labyrinth
+- **System name:** South Abaco
+
+### Location
+
+- **Region:** Bahamas
+- **State:** South Abaco
+- **Address:** Unnamed Road, South Abaco, BHS
+- **Latitude:** 26.243608
+- **Longitude:** -77.188793
+- **Altitude:** 12 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** VeryHigh
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+
+### Amenities
+
+- **Tourism potential:** Low
+- **Disabled access potential:** Low
+
+### Sources and verification
+
+- **Source:** Google
+
+## Maps
+
+- [Dan's Cave - abaco-caves-map-jpg](../../Assets/c9ab7b8d1035dc813ecdf498d68062ccb6673d10ff3de71ce8a4ea59bd2a5cd1.jpg)
+
+## Images
+
+- [Dan's Cave - Image 01](../../Assets/64cd520beb575104a98c45a449a74fcf7217ca9d63e758089a114f3397c2b5e0.jpg)
+- [Dan's Cave - abaco-caves-map-jpg](../../Assets/c9ab7b8d1035dc813ecdf498d68062ccb6673d10ff3de71ce8a4ea59bd2a5cd1.jpg)
+- [Dan's Cave - abaco-caves-ralph-dan-jpg](../../Assets/8b5171e6de0a016ddeb87ef1fe43005e99b581d9947b215045c9de463bedf245.jpg)
+
+## Notes
 
 - **Youtube:** https://www.youtube.com/watch?v=5VwCj72vDLg
 
@@ -76,16 +128,6 @@ Access to the caves is with an experienced guide only. Contact The Bahamas Under
 Last updated 7 July 2014
 - **CaveAtlas.com:** http://caveatlas.com/systems/system.asp?ID=490&co=BS
 
-# Maps
-
-- [Dan's Cave - abaco-caves-map-jpg](../../Assets/c9ab7b8d1035dc813ecdf498d68062ccb6673d10ff3de71ce8a4ea59bd2a5cd1.jpg)
-
-# Images
-
-- [Dan's Cave - Image 01](../../Assets/64cd520beb575104a98c45a449a74fcf7217ca9d63e758089a114f3397c2b5e0.jpg)
-- [Dan's Cave - abaco-caves-map-jpg](../../Assets/c9ab7b8d1035dc813ecdf498d68062ccb6673d10ff3de71ce8a4ea59bd2a5cd1.jpg)
-- [Dan's Cave - abaco-caves-ralph-dan-jpg](../../Assets/8b5171e6de0a016ddeb87ef1fe43005e99b581d9947b215045c9de463bedf245.jpg)
-
-# References
+## References
 
 - [Rebreather World](http://www.rebreatherworld.com/trip-reports/25336-cave-diving-with-bahamas-underground.html)

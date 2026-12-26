@@ -1,35 +1,81 @@
 ---
 title: "Covalagua"
-created: 2023-06-29
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 42.77023082006133
-longitude: -4.128515124320984
+system_name: "Covalagua"
+region: "[[Spain]]"
 state: "Castile and León"
 suburb: "Palencia"
-region: "[[Spain]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/6e6c92a4-bf32-494c-b5c6-808ea1f4aa54.html"
-catalog-type: "cave"
-altitude: "1105 m"
 address: "11, PP-6222, Palencia, Castile and León, ESP, 34813"
-system_name: "Covalagua"
-source: "GAEM"
-cave_rating: "Advanced"
+latitude: 42.77023082006133
+longitude: -4.128515124320984
+altitude: "1105 m"
 vertical_access: "No"
 exploration_potential: "Medium"
-tourism_potential: "Medium"
 goes_to_water: "Yes"
+rating: TDI Full Cave
+cave_rating: "Advanced"
+tourism_potential: "Medium"
+source: "GAEM"
+cavedb: "https://app.cavedb.net/share/6e6c92a4-bf32-494c-b5c6-808ea1f4aa54.html"
+tags:
+  - caving
+status: seed
+created: 2023-06-29
+updated: 2026-10-13
 ---
 
-# About
+# Covalagua
+
+## Overview
 
 One of several caves in the area. 200m development into cliff face
 
-# Additional Notes
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **System name:** Covalagua
+
+### Location
+
+- **Region:** Spain
+- **State:** Castile and León
+- **Suburb:** Palencia
+- **Address:** 11, PP-6222, Palencia, Castile and León, ESP, 34813
+- **Latitude:** 42.770231
+- **Longitude:** -4.128515
+- **Altitude:** 1105 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** Medium
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+
+### Amenities
+
+- **Tourism potential:** Medium
+
+### Sources and verification
+
+- **Source:** GAEM
+
+## Images
+
+- [Covalagua - espacio-natural-covalagua-6](../../Assets/466e46d5d763f29a47b1c8724085e4609c8477871d48f35866080a7da0c9d061.jpg)
+- [Covalagua - topotext](../../Assets/5686141c19bcdaf3518898669aeb961ae4976f7280cca5538719b535c3354580.jpg)
+
+## Notes
 
 (Translated from Spanish)
 
@@ -112,11 +158,6 @@ Participants: Alfonso Gutiérrez (GE MINAS) José L. Izquierdo (FLASH) Jesús S�
 EXPLORATION IN PROGRESS:
 Currently the explored and topographed development of Covalagua is 854 m . Exploration is ongoing, both upstream in the final mill of the siphon (384m) and downstream in the small siphon II. In the first, it is expected to continue forcing this laminator, perhaps resorting to underwater clearance; In the second, and despite its delicate exploration, it is intended to gain meters little by little (familiarization) because it is an enigma where these waters are going to stop, which are already moving away from the outer upwelling zone.
 
-# Images
-
-- [Covalagua - espacio-natural-covalagua-6](../../Assets/466e46d5d763f29a47b1c8724085e4609c8477871d48f35866080a7da0c9d061.jpg)
-- [Covalagua - topotext](../../Assets/5686141c19bcdaf3518898669aeb961ae4976f7280cca5538719b535c3354580.jpg)
-
-# References
+## References
 
 - [GAEM](http://www.espeleogaem.org/covalagua/s_covalagua.html)

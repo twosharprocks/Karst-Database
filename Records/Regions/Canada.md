@@ -1,19 +1,27 @@
 ---
 title: "Canada"
-created: 2026-09-11
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "[[North America]]"
 tags:
   - caving
-region: "[[North America]]"
-catalog-type: "region"
+status: seed
+created: 2026-09-11
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Canada
 
-No records are included in this section of the prepared update.
+## Overview
 
-# Caves
+Canada is a parent region used to organise cave notes. More specific administrative locations remain in each cave note's metadata.
+
+## Details
+
+### Location
+
+- **Region:** North America
+
+## Caves
 
 - [Cadomin Cave](../Canada/Cadomin%20Cave.md)
 - [Castleguard cave](../Canada/Castleguard%20cave.md)
@@ -24,10 +32,6 @@ No records are included in this section of the prepared update.
 - [Underground Lake Cave](../Canada/Underground%20Lake%20Cave.md)
 - [Wet Dream Cave](../Canada/Wet%20Dream%20Cave.md)
 
-# About
-
-Canada is a parent region used to organise cave notes. More specific administrative locations remain in each cave note's metadata.
-
-# References
+## References
 
 - [Cave Regions](Cave%20Regions.md)

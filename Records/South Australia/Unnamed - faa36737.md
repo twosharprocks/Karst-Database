@@ -1,19 +1,31 @@
 ---
 title: "Unnamed - faa36737"
-created: 2024-03-01
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Burrungule"
+address: "83, Considine Rd, Burrungule, South Australia, AUS, 5291"
 latitude: -37.755427999999995
 longitude: 140.61136299999998
-suburb: "Burrungule"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/faa36737-80d1-4b25-9231-21de59fdf320.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
 altitude: "47 m"
-address: "83, Considine Rd, Burrungule, South Australia, AUS, 5291"
+cavedb: "https://app.cavedb.net/share/faa36737-80d1-4b25-9231-21de59fdf320.html"
+tags:
+  - caving
+status: seed
+created: 2024-03-01
+updated: 2026-10-13
 ---
 
+# Unnamed - faa36737
 
+## Details
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Burrungule
+- **Address:** 83, Considine Rd, Burrungule, South Australia, AUS, 5291
+- **Latitude:** -37.755428
+- **Longitude:** 140.611363
+- **Altitude:** 47 m

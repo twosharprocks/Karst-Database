@@ -1,33 +1,66 @@
 ---
 title: "Fuente de la Cueva"
-created: 2023-06-29
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 42.754323
-longitude: -4.081713000000036
-state: "Castilla y León"
-suburb: "Valle de Valdelucio"
 aliases:
   - "Cave of the Fountain"
   - "Fountain Cave"
 region: "[[Spain]]"
-cavedb: "https://app.cavedb.net/share/d5d359f9-30cc-46de-8f55-a824f5efaa20.html"
-catalog-type: "cave"
-altitude: "1098 m"
+state: "Castilla y León"
+suburb: "Valle de Valdelucio"
 address: "Valle de Valdelucio, Castilla y León, ESP, 09127"
-source: "GAEM"
+latitude: 42.754323
+longitude: -4.081713000000036
+altitude: "1098 m"
 exploration_potential: "High"
 goes_to_water: "Yes"
+source: "GAEM"
+cavedb: "https://app.cavedb.net/share/d5d359f9-30cc-46de-8f55-a824f5efaa20.html"
+tags:
+  - caving
+status: seed
+created: 2023-06-29
+updated: 2026-10-13
 ---
 
-# About
+# Fuente de la Cueva
+
+## Overview
 
 Spring for Mundilla River, emerging out of small ridge in limestone cliff
 
-# Additional Notes
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** Cave of the Fountain; Fountain Cave
+
+### Location
+
+- **Region:** Spain
+- **State:** Castilla y León
+- **Suburb:** Valle de Valdelucio
+- **Address:** Valle de Valdelucio, Castilla y León, ESP, 09127
+- **Latitude:** 42.754323
+- **Longitude:** -4.081713
+- **Altitude:** 1098 m
+
+### Cave and exploration data
+
+- **Exploration potential:** High
+- **Goes to water:** Yes
+
+### Sources and verification
+
+- **Source:** GAEM
+
+## Images
+
+- [Fuente de la Cueva - lora-amp](../../Assets/bba47918cfcf721b105ceb18e0d735b121eb7005e367f6128db2a880d79b2286.jpg)
+- [Fuente de la Cueva - topo grande](../../Assets/715f22383e79628738f40495025cfa469a058fbe6afa9fae225081ec8bfe707e.jpg)
+
+## Notes
 
 (Translated from Spanish)
 
@@ -81,11 +114,6 @@ In the G. de la Cantera it is possible to force its end, confirmed after a quick
 
 On a new visit to the Clay Branch they advance about 100m up to a narrow pass with water current. The last visits to the cavity are devoted to completing and checking the topography as well as taking sections.
 
-# Images
-
-- [Fuente de la Cueva - lora-amp](../../Assets/bba47918cfcf721b105ceb18e0d735b121eb7005e367f6128db2a880d79b2286.jpg)
-- [Fuente de la Cueva - topo grande](../../Assets/715f22383e79628738f40495025cfa469a058fbe6afa9fae225081ec8bfe707e.jpg)
-
-# References
+## References
 
 - [GAEM](http://www.espeleogaem.org/fuente_cueva/fuente_cueva.html)

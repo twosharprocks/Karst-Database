@@ -1,29 +1,59 @@
 ---
 title: "Beacon Woods - Round Sink"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Pasco County"
+address: "8131, Unnamed Road, Pasco County, Florida, USA, 34667"
 latitude: 28.332148000000018
 longitude: -82.67912999999999
-suburb: "Pasco County"
-region: "[[United States]]"
-rating: TDI Cavern
-cavedb: "https://app.cavedb.net/share/ab9e6c5f-fbe4-4dc7-a246-1002986fb491.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "3 m"
-address: "8131, Unnamed Road, Pasco County, Florida, USA, 34667"
+goes_to_water: "Yes"
+rating: TDI Cavern
 cave_rating: "Basic"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/ab9e6c5f-fbe4-4dc7-a246-1002986fb491.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Beacon Woods - Round Sink
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Pasco County
+- **Address:** 8131, Unnamed Road, Pasco County, Florida, USA, 34667
+- **Latitude:** 28.332148
+- **Longitude:** -82.67913
+- **Altitude:** 3 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Cavern
+- **Cave rating:** Basic
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 The Beacon Woods cave system was connected to [Wayne's World](Wayne%27s%20World.md)
 

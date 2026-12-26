@@ -1,26 +1,30 @@
 ---
 title: "Cambodia"
-created: 2026-09-11
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "[[Asia]]"
 tags:
   - caving
-region: "[[Asia]]"
-catalog-type: "region"
+status: seed
+created: 2026-09-11
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Cambodia
 
-No records are included in this section of the prepared update.
-
-# Caves
-
-- [Roung Dei Ho–Thom Ken](../Cambodia/Roung%20Dei%20Ho%E2%80%93Thom%20Ken.md)
-
-# About
+## Overview
 
 Cambodia is a parent region used to organise cave notes. More specific administrative locations remain in each cave note's metadata.
 
-# References
+## Details
+
+### Location
+
+- **Region:** Asia
+
+## Caves
+
+- [Roung Dei Ho–Thom Ken](../Cambodia/Roung%20Dei%20Ho%E2%80%93Thom%20Ken.md)
+
+## References
 
 - [Cave Regions](Cave%20Regions.md)

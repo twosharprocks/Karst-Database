@@ -1,31 +1,33 @@
 ---
 title: "Optimistic Cave"
-created: 2024-05-02
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 48.73750000000001
-longitude: 25.973330000000033
-state: "Ternopil Oblast"
-suburb: "Borshchivs'kyi district"
 aliases:
   - "Оптимистическая"
 region: "[[Ukraine]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/c9fafec4-4a97-47c5-ba77-7ca4bcbc6c45.html"
-catalog-type: "cave"
-altitude: "290 m"
+state: "Ternopil Oblast"
+suburb: "Borshchivs'kyi district"
 address: "T2018, Borshchivs'kyi district, Ternopil Oblast, UKR"
+latitude: 48.73750000000001
+longitude: 25.973330000000033
+altitude: "290 m"
+surveyed_length: "264000 m"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
-surveyed_length: "264000 m"
 water_type: "Fresh"
+cavedb: "https://app.cavedb.net/share/c9fafec4-4a97-47c5-ba77-7ca4bcbc6c45.html"
+tags:
+  - caving
+status: seed
+created: 2024-05-02
+updated: 2026-10-13
 ---
 
-# About
+# Optimistic Cave
+
+## Overview
 
 From [Wikipedia](https://en.wikipedia.org/wiki/Optymistychna_Cave)
 
@@ -44,7 +46,36 @@ The entire cave lies under a 2 km square area in a layer of Neogene period gypsu
 
 Optymistychna's gypsum bed is topped with a limestone layer, which has seeped through into the cave via erosion and formed into calcite speleothems.[7] At other places, the gypsum has formed crystals, often tinted a multitude of colors by mineral salts. In some areas, large gypsum rosettes have formed, colored black by manganese oxide.[7]
 
-# Images
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** Оптимистическая
+
+### Location
+
+- **Region:** Ukraine
+- **State:** Ternopil Oblast
+- **Suburb:** Borshchivs'kyi district
+- **Address:** T2018, Borshchivs'kyi district, Ternopil Oblast, UKR
+- **Latitude:** 48.7375
+- **Longitude:** 25.97333
+- **Altitude:** 290 m
+
+### Cave and exploration data
+
+- **Surveyed length:** 264000 m
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+
+## Images
 
 - [Optimistic Cave - girl-background-cristals](../../Assets/739e544a6cb153174436ff41760ff3aed9d3336956eb6a435ecdcbeeb8a228d1.png)
 - [Optimistic Cave - Optymistychna_Cave](../../Assets/330b31400ae57c46e8c3850ae046c3c764a1a0165659b63da23c259a5113b4d1.jpeg)

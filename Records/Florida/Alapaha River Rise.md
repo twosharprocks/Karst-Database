@@ -1,25 +1,51 @@
 ---
 title: "Alapaha River Rise"
-created: 2023-07-23
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Jasper"
+address: "6645, SW 68th Dr, Jasper, Florida, USA, 32052"
 latitude: 30.439369999999997
 longitude: -83.08922999999999
-suburb: "Jasper"
-region: "[[United States]]"
-cavedb: "https://app.cavedb.net/share/963e4434-6fe8-4c87-b85d-39262b62b576.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "18 m"
-address: "6645, SW 68th Dr, Jasper, Florida, USA, 32052"
-source: "CaveAtlas"
 goes_to_water: "Yes"
+source: "CaveAtlas"
+cavedb: "https://app.cavedb.net/share/963e4434-6fe8-4c87-b85d-39262b62b576.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-23
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Alapaha River Rise
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Jasper
+- **Address:** 6645, SW 68th Dr, Jasper, Florida, USA, 32052
+- **Latitude:** 30.43937
+- **Longitude:** -83.08923
+- **Altitude:** 18 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Sources and verification
+
+- **Source:** CaveAtlas
+
+## Notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 
@@ -29,6 +55,6 @@ Description - The Alapaha River Rise is the re-emergence of a portion of the Ala
 
 Utilization - Land around the river rise is privately owned and in pristine condition.
 
-# References
+## References
 
 - [CaveAtlas](http://www.caveatlas.com/systems/system.asp?ID=157&co=US)

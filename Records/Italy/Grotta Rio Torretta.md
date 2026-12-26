@@ -1,30 +1,72 @@
 ---
 title: "Grotta Rio Torretta"
-created: 2023-06-30
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 45.89681999999999
-longitude: 11.353839999999991
-state: "Veneto"
-suburb: "Valdastico"
 aliases:
   - "Rio Torretta Cave"
 region: "[[Italy]]"
-cavedb: "https://app.cavedb.net/share/3e26cb10-335e-41ae-ba9b-6ad7ae774d8f.html"
-catalog-type: "cave"
-altitude: "484 m"
+state: "Veneto"
+suburb: "Valdastico"
 address: "Via Friuli 1976, Valdastico, Veneto, ITA, 36040"
-source: "Google"
+latitude: 45.89681999999999
+longitude: 11.353839999999991
+altitude: "484 m"
 vertical_access: "No"
 exploration_potential: "Medium"
-tourism_potential: "Medium"
 goes_to_water: "Yes"
+tourism_potential: "Medium"
+source: "Google"
+cavedb: "https://app.cavedb.net/share/3e26cb10-335e-41ae-ba9b-6ad7ae774d8f.html"
+tags:
+  - caving
+status: seed
+created: 2023-06-30
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Grotta Rio Torretta
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** Rio Torretta Cave
+
+### Location
+
+- **Region:** Italy
+- **State:** Veneto
+- **Suburb:** Valdastico
+- **Address:** Via Friuli 1976, Valdastico, Veneto, ITA, 36040
+- **Latitude:** 45.89682
+- **Longitude:** 11.35384
+- **Altitude:** 484 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** Medium
+- **Goes to water:** Yes
+
+### Amenities
+
+- **Tourism potential:** Medium
+
+### Sources and verification
+
+- **Source:** Google
+
+## Images
+
+- [Grotta Rio Torretta - rio](../../Assets/af1821813850855471c4f201402dfca420b58fe6f765edb0e616413e015514bb.jpg)
+- [Grotta Rio Torretta - rio2](../../Assets/adb86f4207d4887ae14e4d5ad86e630ad237412a4a83881d05a71457551510f4.jpg)
+- [La risorgenza di Rio Torretta - c480b8b1-3e26cb10](../../Assets/b0543650415a8ff9795cfd8bd97a87b835db28228db900a7e769a2388d5bb269.pdf)
+
+## Notes
 
 fix872 (2009)
 - **prometeoricerche.eu:** http://www.prometeoricerche.eu/GIGI/Report/rio_torretta_2010.htm
@@ -79,12 +121,6 @@ Francesco Boaria
 Maurizio Da Meda
 Romano Trevisiol
 
-# Images
-
-- [Grotta Rio Torretta - rio](../../Assets/af1821813850855471c4f201402dfca420b58fe6f765edb0e616413e015514bb.jpg)
-- [Grotta Rio Torretta - rio2](../../Assets/adb86f4207d4887ae14e4d5ad86e630ad237412a4a83881d05a71457551510f4.jpg)
-- [La risorgenza di Rio Torretta - c480b8b1-3e26cb10](../../Assets/b0543650415a8ff9795cfd8bd97a87b835db28228db900a7e769a2388d5bb269.pdf)
-
-# References
+## References
 
 - [Youtube](https://www.youtube.com/watch?v=26hGjVI_1rg)

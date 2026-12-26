@@ -1,23 +1,27 @@
 ---
 title: "Belize"
-created: 2026-06-19
-updated: 2026-06-19
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Central America]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/americas/belize
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-06-19
 ---
 
-# Sub-regions
+# Belize
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
 
-No records are included in this section of the prepared update.
+- **Region:** Central America
 
-# Cave Notes
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/americas/belize>
+
+## Notes
 
 - Winter Wonderland

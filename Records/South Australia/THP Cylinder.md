@@ -1,29 +1,55 @@
 ---
 title: "THP Cylinder"
-created: 2023-05-06
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Destroyed"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Compton"
+address: "Stafford Rd, Compton, South Australia, AUS, 5291"
 latitude: -37.801536
 longitude: 140.67548999999997
-suburb: "Compton"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/2e6e3a06-9622-4059-a4bb-1ea05ced5cfa.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
 altitude: "58 m"
-address: "Stafford Rd, Compton, South Australia, AUS, 5291"
 vertical_access: "No"
 goes_to_water: "No"
+cavedb: "https://app.cavedb.net/share/2e6e3a06-9622-4059-a4bb-1ea05ced5cfa.html"
+tags:
+  - caving
+status: seed
+created: 2023-05-06
+updated: 2026-10-13
 ---
 
-# About
+# THP Cylinder
+
+## Overview
 
 From Col's list
 
-# Images
+## Details
+
+### Identification
+
+- **Feature type:** Destroyed
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Compton
+- **Address:** Stafford Rd, Compton, South Australia, AUS, 5291
+- **Latitude:** -37.801536
+- **Longitude:** 140.67549
+- **Altitude:** 58 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Goes to water:** No
+
+## Images
 
 - [THP Cylinder - thp - 02](../../Assets/01a4e01cf3a58b1b857c4289c71a4ab76c924e9d0b3cd0cbb45731b68594dbe1.jpg)
 

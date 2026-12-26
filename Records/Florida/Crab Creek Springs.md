@@ -1,29 +1,59 @@
 ---
 title: "Crab Creek Springs"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Citrus County"
+address: "8698-8600, W Lykes Trail, Citrus County, Florida, USA, 34448"
 latitude: 28.71711399999998
 longitude: -82.57604500000002
-suburb: "Citrus County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/47637ecb-8df4-4c54-a635-850339a91326.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "0 m"
-address: "8698-8600, W Lykes Trail, Citrus County, Florida, USA, 34448"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/47637ecb-8df4-4c54-a635-850339a91326.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Crab Creek Springs
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Citrus County
+- **Address:** 8698-8600, W Lykes Trail, Citrus County, Florida, USA, 34448
+- **Latitude:** 28.717114
+- **Longitude:** -82.576045
+- **Altitude:** 0 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

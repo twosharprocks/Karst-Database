@@ -1,28 +1,30 @@
 ---
 title: "Thampanna Rockhole-"
-created: 2023-08-14
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
+region: "[[Australia]]"
+sub-region: "[[Western Australia]]"
+suburb: "Mundrabilla"
+address: "Old Coach Rd, Mundrabilla, Western Australia, AUS, 6443"
 latitude: -31.699090000000012
 longitude: 127.67372
-suburb: "Mundrabilla"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/d129877c-1946-40be-ac33-19983f0e8318.html"
-catalog-type: "cave"
-sub-region: "[[Western Australia]]"
 altitude: "101 m"
-address: "Old Coach Rd, Mundrabilla, Western Australia, AUS, 6443"
+cavedb: "https://app.cavedb.net/share/d129877c-1946-40be-ac33-19983f0e8318.html"
+tags:
+  - caving
+status: seed
+created: 2023-08-14
+updated: 2026-10-13
 ---
 
-# About
+# Thampanna Rockhole-
+
+## Overview
 
 Mark from ExploreOz - does not look correct from satellite
 Site should be close to [Old Homestead Cave](Old%20Homestead%20Cave.md)
 
 
-## ASF slide images
+### ASF slide images
 
 Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves the catalogue description and links to its source record.
 
@@ -108,3 +110,15 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1005-25, Box 1005. Catalogue description: Thampanna Cave - Waterfall passage. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201005/JNJ-S-1005-25.html).*
 
 <!-- ASF slide images: end -->
+
+## Details
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Western Australia
+- **Suburb:** Mundrabilla
+- **Address:** Old Coach Rd, Mundrabilla, Western Australia, AUS, 6443
+- **Latitude:** -31.69909
+- **Longitude:** 127.67372
+- **Altitude:** 101 m

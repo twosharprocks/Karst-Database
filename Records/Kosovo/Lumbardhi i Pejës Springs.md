@@ -1,19 +1,31 @@
 ---
 title: "Lumbardhi i Pejës Springs"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Kosovo]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Lumbardhi i Pejës Springs
+
+## Details
+
+### Location
+
+- **Region:** Kosovo
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 Lumbardhi i Pejës Springs, 42.681, 20.1373,
 
-# References
+## References
 
 - [Kosovo](../Regions/Kosovo.md)

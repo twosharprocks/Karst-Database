@@ -1,46 +1,96 @@
 ---
 title: La Ode Panu
-created: 2026-06-18
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
-region: "[[Sulawesi]]"
-rating: TDI Intro to Cave
+catalog-type: cave
 feature_type: Cave
+region: "[[Sulawesi]]"
+sub-region: "[[Muna Island]]"
+suburb: Muna
+address: "Muna, IDN, 93662"
 latitude: -5.179149999999993
 longitude: 122.58393999999998
-suburb: Muna
-cavedb: https://app.cavedb.net/share/fedd84ff-0cab-4c54-8515-4278a8af789d.html
-catalog-type: cave
-sub-region: "[[Muna Island]]"
 altitude: "13 m"
-address: "Muna, IDN, 93662"
+vertical_access: "No"
+entry_type: "Shore"
+entry_difficulty: "Easy"
+exploration_potential: "Medium"
+goes_to_water: "Yes"
+rating: TDI Intro to Cave
 cave_rating: "Cave"
 highest_cave_rating: "Advanced"
-vertical_access: "No"
-exploration_potential: "Medium"
-tourism_potential: "Medium"
-goes_to_water: "Yes"
-minimum_depth: "0 m"
-maximum_depth: "22 m"
+difficulty: "Easy"
 water_type: "Fresh"
 tidal: "No"
+minimum_depth: "0 m"
+maximum_depth: "22 m"
 temperature: "27–28 °C"
-difficulty: "Easy"
-entry_difficulty: "Easy"
-entry_type: "Shore"
+parking: "Good"
 has_showers: "No"
 has_toilets: "No"
 has_phone: "Yes"
 family: "Ok"
-parking: "Good"
+tourism_potential: "Medium"
+cavedb: https://app.cavedb.net/share/fedd84ff-0cab-4c54-8515-4278a8af789d.html
+tags:
+  - caving
+status: seed
+created: 2026-06-18
+updated: 2026-10-13
 ---
 
-# Images
+# La Ode Panu
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Sulawesi
+- **Subregion:** Muna Island
+- **Suburb:** Muna
+- **Address:** Muna, IDN, 93662
+- **Latitude:** -5.17915
+- **Longitude:** 122.58394
+- **Altitude:** 13 m
+
+### Access and warnings
+
+- **Vertical access:** No
+- **Entry type:** Shore
+- **Entry difficulty:** Easy
+
+### Cave and exploration data
+
+- **Exploration potential:** Medium
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Intro to Cave
+- **Cave rating:** Cave
+- **Highest recorded cave rating:** Advanced
+- **Difficulty:** Easy
+- **Water type:** Fresh
+- **Tidal:** No
+- **Minimum depth:** 0 m
+- **Maximum depth:** 22 m
+- **Temperature:** 27–28 °C
+
+### Amenities
+
+- **Parking:** Good
+- **Showers:** No
+- **Toilets:** No
+- **Phone:** Yes
+- **Family:** Ok
+- **Tourism potential:** Medium
+
+## Images
 
 - [La Ode Panu - La Ode Panu](../../Assets/a854c463d22e1ced6c3f3ef8578fe4b7cadf7a8de9c9fda9d92118410fdab53f.jpg)
 
-# References
+## References
 
 - [360 video - La Ode Panu](https://www.youtube.com/watch?v=6qN3ClxBs9g)

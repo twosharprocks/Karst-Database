@@ -1,32 +1,34 @@
 ---
 title: "Boesmansgat Sinkhole"
-created: 2023-12-19
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: -27.921807
-longitude: 23.641696000000024
-state: "Northern Cape"
-suburb: "ZF Mgcawu District Municipality"
 aliases:
   - "Bushman's Hole"
 region: "[[South Africa]]"
-rating: TDI Cavern
-cavedb: "https://app.cavedb.net/share/4d539d0b-6758-45d9-bb61-c29ee7228772.html"
-catalog-type: "cave"
-altitude: "1557 m"
+state: "Northern Cape"
+suburb: "ZF Mgcawu District Municipality"
 address: "ZF Mgcawu District Municipality, Northern Cape, ZAF"
+latitude: -27.921807
+longitude: 23.641696000000024
+altitude: "1557 m"
+goes_to_water: "Yes"
+rating: TDI Cavern
 cave_rating: "Basic"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
-maximum_depth: "270 m"
 water_type: "Fresh"
 tidal: "No"
+maximum_depth: "270 m"
+cavedb: "https://app.cavedb.net/share/4d539d0b-6758-45d9-bb61-c29ee7228772.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-19
+updated: 2026-10-13
 ---
 
-# About
+# Boesmansgat Sinkhole
+
+## Overview
 
 From [https://en.wikipedia.org/wiki/Boesmansgat](https://en.wikipedia.org/wiki/Boesmansgat)
 
@@ -38,7 +40,37 @@ On 24 November 2004, Verna van Schaik set the Guinness Woman's World Record for 
 
 In October 2022 Karen van den Oever broke her own Guinness World Record[4] as the world’s deepest diving woman when she descended to 246.65 metres (809.2 ft) using open-circuit equipment.[5]
 
-# Images
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** Bushman's Hole
+
+### Location
+
+- **Region:** South Africa
+- **State:** Northern Cape
+- **Suburb:** ZF Mgcawu District Municipality
+- **Address:** ZF Mgcawu District Municipality, Northern Cape, ZAF
+- **Latitude:** -27.921807
+- **Longitude:** 23.641696
+- **Altitude:** 1557 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Cavern
+- **Cave rating:** Basic
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+- **Maximum depth:** 270 m
+
+## Images
 
 - [Boesmansgat Sinkhole - View-of-the-surface-pool-of-Boesmansgat-cave-2](../../Assets/b66627561a1063c40797e388e5960a11fc42310364fafc40031958460b00fd53.jpg)
 - [Boesmansgat Sinkhole - Northern_Cape_Kalahari_Boesmansgat_Sinkhole](../../Assets/47dddea152cc8ee55245cae64d15bcd6d991dae5b7ed75a9ca6bc525db544471.jpg)

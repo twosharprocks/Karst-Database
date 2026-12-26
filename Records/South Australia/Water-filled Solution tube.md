@@ -1,33 +1,65 @@
 ---
 title: "Water-filled Solution tube"
-created: 2023-05-06
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "SolutionTube"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Compton"
+address: "Stafford Rd, Compton, South Australia, AUS, 5291"
 latitude: -37.79991000000001
 longitude: 140.67143199999998
-suburb: "Compton"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/41023299-23e1-4f03-a685-aef8bf45544e.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
 altitude: "50 m"
-address: "Stafford Rd, Compton, South Australia, AUS, 5291"
 vertical_access: "No"
 exploration_potential: "High"
+goes_to_water: "Yes"
 tourism_potential: "Low"
 disabled_access_potential: "Low"
-goes_to_water: "Yes"
+cavedb: "https://app.cavedb.net/share/41023299-23e1-4f03-a685-aef8bf45544e.html"
+tags:
+  - caving
+status: seed
+created: 2023-05-06
+updated: 2026-10-13
 ---
 
-# About
+# Water-filled Solution tube
+
+## Overview
 
 From Col's List
 MW / BC : hole with water to top.
 
-# Images
+## Details
+
+### Identification
+
+- **Feature type:** Solution Tube
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Compton
+- **Address:** Stafford Rd, Compton, South Australia, AUS, 5291
+- **Latitude:** -37.79991
+- **Longitude:** 140.671432
+- **Altitude:** 50 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** High
+- **Goes to water:** Yes
+
+### Amenities
+
+- **Tourism potential:** Low
+- **Disabled access potential:** Low
+
+## Images
 
 - [Water-filled Solution tube - Image 03](../../Assets/8984fe6a582a99542155ec9fe479f1ba7948f855faa45915c03938662a5c43c4.jpg)
 - [Water-filled Solution tube - thp](../../Assets/01a4e01cf3a58b1b857c4289c71a4ab76c924e9d0b3cd0cbb45731b68594dbe1.jpg)

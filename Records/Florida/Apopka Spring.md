@@ -1,29 +1,59 @@
 ---
 title: "Apopka Spring"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Lake County"
+address: "16323-16001, Magnolia Creek Ln, Lake County, Florida, USA, 34756"
 latitude: 28.566797000000008
 longitude: -81.68067000000002
-suburb: "Lake County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/9fc1452e-c65b-4fc7-966f-080ba1fc8740.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "20 m"
-address: "16323-16001, Magnolia Creek Ln, Lake County, Florida, USA, 34756"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/9fc1452e-c65b-4fc7-966f-080ba1fc8740.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Apopka Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Lake County
+- **Address:** 16323-16001, Magnolia Creek Ln, Lake County, Florida, USA, 34756
+- **Latitude:** 28.566797
+- **Longitude:** -81.68067
+- **Altitude:** 20 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

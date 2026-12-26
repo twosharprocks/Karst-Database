@@ -1,31 +1,67 @@
 ---
 title: "Citrus Blue Spring"
-created: 2023-07-23
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 28.969169999999963
-longitude: -82.31443999999999
-suburb: "Hernando"
 aliases:
   - "Citrus Blue"
   - "Big Citrus Blue"
   - "Big Blue"
   - "Citrus Big Blue"
 region: "[[United States]]"
-cavedb: "https://app.cavedb.net/share/1763b9a8-657c-4778-9a64-8c24a5ae1d0c.html"
-catalog-type: "cave"
 sub-region: "[[Florida]]"
-altitude: "10 m"
+suburb: "Hernando"
 address: "7265, N Big Blue Way, Hernando, Florida, USA, 34442-2420"
-source: "CaveAtlas"
+latitude: 28.969169999999963
+longitude: -82.31443999999999
+altitude: "10 m"
 vertical_access: "No"
 goes_to_water: "Yes"
+source: "CaveAtlas"
+cavedb: "https://app.cavedb.net/share/1763b9a8-657c-4778-9a64-8c24a5ae1d0c.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-23
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Citrus Blue Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** Citrus Blue; Big Citrus Blue; Big Blue; Citrus Big Blue
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Hernando
+- **Address:** 7265, N Big Blue Way, Hernando, Florida, USA, 34442-2420
+- **Latitude:** 28.96917
+- **Longitude:** -82.31444
+- **Altitude:** 10 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Sources and verification
+
+- **Source:** CaveAtlas
+
+## Images
+
+- [Citrus Blue Spring - citrus_plan](../../Assets/b172d7a283ceef830fec9c2d1123c116ff60948b791d74783eebe6d2564caf85.jpg)
+- [Citrus Blue Spring - citrus_profile](../../Assets/3c3be0519f6b3df0a75b16447ae07bb5c19ee2cd7424b9ade1e8e70e306fa8b8.jpg)
+
+## Notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 
@@ -38,11 +74,6 @@ Utilization - Citrus Blue Spring is surrounded by private property and is used l
 
 "Summer rainfall may cause flooding along the Withlacoochee river. Visibility in Citrus Blue Spring may be severely compromised, or even reduced to zero, during flooding events."
 
-# Images
-
-- [Citrus Blue Spring - citrus_plan](../../Assets/b172d7a283ceef830fec9c2d1123c116ff60948b791d74783eebe6d2564caf85.jpg)
-- [Citrus Blue Spring - citrus_profile](../../Assets/3c3be0519f6b3df0a75b16447ae07bb5c19ee2cd7424b9ade1e8e70e306fa8b8.jpg)
-
-# References
+## References
 
 - [CaveAtlas](http://www.caveatlas.com/systems/system.asp?ID=164&co=US)

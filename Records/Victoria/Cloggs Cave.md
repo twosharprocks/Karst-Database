@@ -1,23 +1,25 @@
 ---
 title: "Cloggs Cave"
-created: 2024-01-04
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Australia]]"
+sub-region: "[[Victoria]]"
+suburb: "Buchan"
+address: "Bruthen-Buchan Rd, Buchan, Victoria, AUS, 3885"
 latitude: -37.516670000000005
 longitude: 148.16667000000007
-suburb: "Buchan"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/e1a45d41-779e-4746-b110-ce3448c14367.html"
-catalog-type: "cave"
-sub-region: "[[Victoria]]"
 altitude: "170 m"
-address: "Bruthen-Buchan Rd, Buchan, Victoria, AUS, 3885"
+cavedb: "https://app.cavedb.net/share/e1a45d41-779e-4746-b110-ce3448c14367.html"
+tags:
+  - caving
+status: seed
+created: 2024-01-04
+updated: 2026-10-13
 ---
 
-# About
+# Cloggs Cave
+
+## Overview
 
 Cloggs Cave is a limestone cave and rockshelter with significant Aboriginal archaeological deposits, located on a cliff along the Snowy River gorge near the town of Buchan, Victoria.
 
@@ -31,9 +33,25 @@ An excavation reported in early 2021 revealed microscopic remains of bogong moth
 
 The findings were analysed using a special staining process. After the residues were placed on a microscope slide, they were stained with a special dye which turned fluorescent, which aided identification of the collagen and proteins, being the remains of the moth left on the rock.
 
-# Source notes
+## Details
 
-## ASF slide images
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Victoria
+- **Suburb:** Buchan
+- **Address:** Bruthen-Buchan Rd, Buchan, Victoria, AUS, 3885
+- **Latitude:** -37.51667
+- **Longitude:** 148.16667
+- **Altitude:** 170 m
+
+## Source notes
+
+### ASF slide images
 
 Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves the catalogue description and links to its source record.
 

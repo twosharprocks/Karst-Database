@@ -1,30 +1,61 @@
 ---
 title: Escondido
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: cave
 feature_type: Cave
-latitude: 20.194110000000023
-longitude: -87.49585000000002
+region: "[[Mexico]]"
+sub-region: "[[Yucatan]]"
 state: Quintana Roo
 suburb: Tulum Municipality
-region: "[[Mexico]]"
-rating: TDI Open Water Scuba Diver
-cavedb: https://app.cavedb.net/share/948dee10-93b2-459a-8119-4377e6c09672.html
-catalog-type: cave
-sub-region: "[[Yucatan]]"
-altitude: "8 m"
 address: "Ruta Sin Nombre, Tulum Municipality, Quintana Roo, MEX, 77762"
+latitude: 20.194110000000023
+longitude: -87.49585000000002
+altitude: "8 m"
+goes_to_water: "Yes"
+rating: TDI Open Water Scuba Diver
 cave_rating: "OpenWater"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: https://app.cavedb.net/share/948dee10-93b2-459a-8119-4377e6c09672.html
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Escondido
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Mexico
+- **Subregion:** Yucatan
+- **State:** Quintana Roo
+- **Suburb:** Tulum Municipality
+- **Address:** Ruta Sin Nombre, Tulum Municipality, Quintana Roo, MEX, 77762
+- **Latitude:** 20.19411
+- **Longitude:** -87.49585
+- **Altitude:** 8 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Open Water Scuba Diver
+- **Cave rating:** OpenWater
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from www.cavediving.com.
 

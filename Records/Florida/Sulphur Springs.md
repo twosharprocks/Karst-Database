@@ -1,29 +1,59 @@
 ---
 title: "Sulphur Springs"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Hillsborough County"
+address: "8030, Sulpher Springs Park Trail, Hillsborough County, Florida, USA, 33604"
 latitude: 28.02103699999998
 longitude: -82.45173
-suburb: "Hillsborough County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/d0114b55-031c-422d-b0fa-5530a471184c.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "2 m"
-address: "8030, Sulpher Springs Park Trail, Hillsborough County, Florida, USA, 33604"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/d0114b55-031c-422d-b0fa-5530a471184c.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Sulphur Springs
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Hillsborough County
+- **Address:** 8030, Sulpher Springs Park Trail, Hillsborough County, Florida, USA, 33604
+- **Latitude:** 28.021037
+- **Longitude:** -82.45173
+- **Altitude:** 2 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

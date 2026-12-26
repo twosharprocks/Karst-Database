@@ -1,19 +1,31 @@
 ---
 title: "Portunhos cave"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Portugal]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Portunhos cave
+
+## Details
+
+### Location
+
+- **Region:** Portugal
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 - [Portunhos cave](https://www.facebook.com/groups/715466411806907/permalink/24087096034217282)
 
-# References
+## References
 
 - [Portugal](../Regions/Portugal.md)

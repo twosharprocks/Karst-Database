@@ -1,19 +1,31 @@
 ---
 title: "Obod Spring"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Montenegro]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Obod Spring
+
+## Details
+
+### Location
+
+- **Region:** Montenegro
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 Obod Spring, 42.3674, 19.0262,
 
-# References
+## References
 
 - [Montenegro](../Regions/Montenegro.md)

@@ -1,36 +1,59 @@
 ---
 title: "Wombeyan Caves"
-created: 2023-06-28
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+system_name: "Wombeyan Caves"
+region: "[[Australia]]"
+sub-region: "[[New South Wales]]"
+suburb: "Wombeyan Caves"
+address: "21, Victoria Arch Dr, Wombeyan Caves, New South Wales, AUS, 2580"
 latitude: -34.30621500000001
 longitude: 149.96923700000002
-suburb: "Wombeyan Caves"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/d7f6c4ce-226c-4326-83c2-f200b7d6fa91.html"
-catalog-type: "cave"
-sub-region: "[[New South Wales]]"
 altitude: "599 m"
-address: "21, Victoria Arch Dr, Wombeyan Caves, New South Wales, AUS, 2580"
-system_name: "Wombeyan Caves"
 source: "SUSS"
+cavedb: "https://app.cavedb.net/share/d7f6c4ce-226c-4326-83c2-f200b7d6fa91.html"
+tags:
+  - caving
+status: seed
+created: 2023-06-28
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Wombeyan Caves
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **System name:** Wombeyan Caves
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** New South Wales
+- **Suburb:** Wombeyan Caves
+- **Address:** 21, Victoria Arch Dr, Wombeyan Caves, New South Wales, AUS, 2580
+- **Latitude:** -34.306215
+- **Longitude:** 149.969237
+- **Altitude:** 599 m
+
+### Sources and verification
+
+- **Source:** SUSS
+
+## Notes
 
 Repository - hand sketches and survey data
 - **Vimeo:** https://vimeo.com/122740018
 
-# Source notes
+## Source notes
 
-## ASF slide images
+### ASF slide images
 
 Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves the catalogue description and links to its source record.
 
-### Basin Cave
+#### Basin Cave
 
 ![Wombeyan - Basin Cave - ASF JNJ-S-1021-01 - Spongework](../../Assets/8e222e3a696af88e61700db060d3da805775216a5b5e9d2b85104f7143e38205.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1021-01, Box 1021. Catalogue description: Spongework. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201021/JNJ-S-1021-01.html).*
@@ -110,7 +133,7 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 ![Wombeyan - Basin Cave - ASF JNJ-S-1021-35 - Entrance chamber of Basin Cave](../../Assets/5e591809fb71e5e68e3fd990ed5da488113b4e46087aeb2e42829078f14e0721.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1021-35, Box 1021. Catalogue description: Entrance chamber of Basin Cave. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201021/JNJ-S-1021-35.html).*
 
-### Wombeyan area
+#### Wombeyan area
 
 ![Wombeyan - Wombeyan - ASF JNJ-S-1021-26 - River she-oaks in Wombeyan Creek lower gorge](../../Assets/883fe51b3f68015e5e2abc4bf39eb7505c020e67031af1007a9b0d9129261ce0.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1021-26, Box 1021. Catalogue description: River she-oaks in Wombeyan Creek lower gorge. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201021/JNJ-S-1021-26.html).*
@@ -478,17 +501,17 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 ![Wombeyan - Wombeyan - ASF JNJ-S-1029-18 - Flowstone cone - Mares Forest Creek gorge](../../Assets/4d20be5cd328a6223a358c8751a33e08e0e9f55788d54301f9f570fbfe3bebbd.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1029-18, Box 1029. Catalogue description: Flowstone cone - Mares Forest Creek gorge. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201029/JNJ-S-1029-18.html).*
 
-### W85
+#### W85
 
 ![Wombeyan - W85 - ASF JNJ-S-1021-29 - W85 cave](../../Assets/94e99d2f2d934b96615c55d12d6d724721b9282411ddfe5bda022df273640e26.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1021-29, Box 1021. Catalogue description: W85 cave. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201021/JNJ-S-1021-29.html).*
 
-### W91
+#### W91
 
 ![Wombeyan - W91 - ASF JNJ-S-1021-30 - W91 Spring - Conduit spring - Wombeyan Creek](../../Assets/19f6836c9a12ecfccf1e409befd0619b7284fd5badb6201bbde70a19cafee63c.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1021-30, Box 1021. Catalogue description: W91 Spring - Conduit spring - Wombeyan Creek. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201021/JNJ-S-1021-30.html).*
 
-### Mendicant
+#### Mendicant
 
 ![Wombeyan - Mendicant - ASF JNJ-S-1021-31 - Mendicant Cave](../../Assets/1107e5f13004330f9cb45f7a707686279b90fd25ccd95f202040a76d875337c6.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1021-31, Box 1021. Catalogue description: Mendicant Cave. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201021/JNJ-S-1021-31.html).*
@@ -496,7 +519,7 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 ![Wombeyan - Mendicant - ASF JNJ-S-1021-32 - Mendicant Cave - Animal polish of rocks](../../Assets/dff4785599ac73a1743cabf42bce194e1d478153cf1c5e59b56f0a159ac2050f.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1021-32, Box 1021. Catalogue description: Mendicant Cave - Animal polish of rocks. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201021/JNJ-S-1021-32.html).*
 
-### Sigma Cave
+#### Sigma Cave
 
 ![Wombeyan - Sigma Cave - ASF JNJ-S-1022-29 - Stals along joints - Fll and stalagmites](../../Assets/266727d760f23148741a5bb5a23d49a9b7310d033c85677a67c56b973a53d37d.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1022-29, Box 1022. Catalogue description: Stals along joints - Fll and stalagmites. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201022/JNJ-S-1022-29.html).*
@@ -510,7 +533,7 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 ![Wombeyan - Sigma Cave - ASF JNJ-S-1022-32 - Formations](../../Assets/66a708e8433699c233eb74a57062a0d9d99859dce5b311554141af4149b6ce7b.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1022-32, Box 1022. Catalogue description: Formations. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201022/JNJ-S-1022-32.html).*
 
-### Figtree Cave
+#### Figtree Cave
 
 ![Wombeyan - Figtree Cave - ASF JNJ-S-1025-01 - Opera House - Flat roof above shaft with gravel Etc](../../Assets/dedd536c69680aaf2bf5f92649f168ed5fb4e373129003ebc76ebe78f8224941.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1025-01, Box 1025. Catalogue description: Opera House - Flat roof above shaft with gravel ? Etc. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201025/JNJ-S-1025-01.html).*
@@ -551,12 +574,12 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 ![Wombeyan - Figtree Cave - ASF JNJ-S-1025-13 - Anastromoses](../../Assets/f24b1f8cddd3c6a07407fd227008d9fdc5f6650f423ae84b38349e606275cb0b.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1025-13, Box 1025. Catalogue description: Anastromoses. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201025/JNJ-S-1025-13.html).*
 
-### Bouverie Cave
+#### Bouverie Cave
 
 ![Wombeyan - Bouverie Cave - ASF JNJ-S-1026-02 - Shattered rockface in first chamber](../../Assets/f3a0f61764434850f59dd4cb2ef6d1738fca69435a83f05a9ffa3e6ba52756b8.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1026-02, Box 1026. Catalogue description: Shattered rockface in first chamber. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201026/JNJ-S-1026-02.html).*
 
-### Dyke Cave
+#### Dyke Cave
 
 ![Wombeyan - Dyke Cave - ASF JNJ-S-1026-03 - Shallow doline - Doline in outlier with Dyke Cave](../../Assets/951e2b2cecd0c3d6b5454b601895edf49662a1aa9f635e9bd71cc3462077320b.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1026-03, Box 1026. Catalogue description: Shallow doline - Doline in outlier with Dyke Cave. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201026/JNJ-S-1026-03.html).*
@@ -564,12 +587,12 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 ![Wombeyan - Dyke Cave - ASF JNJ-S-1026-05 - Shallow doline near Quarry Rd and Talraga Rd junction - Doline in outlier with Dyke Cave](../../Assets/49df4ae04d4d374e1e01f367813393b04b0b31d4870615b39c77d2fb2d58b46e.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1026-05, Box 1026. Catalogue description: Shallow doline near Quarry Rd and Talraga Rd junction - Doline in outlier with Dyke Cave. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201026/JNJ-S-1026-05.html).*
 
-### Victoria Arch
+#### Victoria Arch
 
 ![Wombeyan - Victoria Arch - ASF JNJ-S-1026-06 - Successive channel incuts and scallops](../../Assets/002d6bf47f5e579b08a450a1da412aabb4f58f2c5e9c431f8e81374f05d3233d.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1026-06, Box 1026. Catalogue description: Successive channel incuts and scallops. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201026/JNJ-S-1026-06.html).*
 
-### Creek Cave
+#### Creek Cave
 
 ![Wombeyan - Creek Cave - ASF JNJ-S-1026-07 - Canyon Creek Cave](../../Assets/6f3ed78795663a0e446bf584549a346c455a90c1536dfcd6f465a25a01ae9e05.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1026-07, Box 1026. Catalogue description: Canyon Creek Cave. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201026/JNJ-S-1026-07.html).*
@@ -598,7 +621,7 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 ![Wombeyan - Creek Cave - ASF JNJ-S-1026-15 - Marble Way](../../Assets/9cddc9106f30bd076197e01d1c4939c6141972740f201073bbfc5f107d4ee100.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1026-15, Box 1026. Catalogue description: Marble Way. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201026/JNJ-S-1026-15.html).*
 
-### Grants Cave
+#### Grants Cave
 
 ![Wombeyan - Grants Cave - ASF JNJ-S-1026-16 - Phreatic tube blocked by cemented fine gravel - Pendant - Gravel of false roof - In and out cave opposite](../../Assets/fe17ef96a4afc5d13d686ced72dbd5e83de59e66f4abdf266e2b8b7601bb4be1.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1026-16, Box 1026. Catalogue description: Phreatic tube blocked by cemented fine gravel - Pendant - Gravel of false roof - In and out cave opposite Grants Cave. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201026/JNJ-S-1026-16.html).*
@@ -636,7 +659,7 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 ![Wombeyan - Grants Cave - ASF JNJ-S-1026-27 - Scallops looking downstream](../../Assets/c4050f6f5aaf65f0c77adf49200605dfbf23a3d2b050c8a53f57dce6767360c3.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1026-27, Box 1026. Catalogue description: Scallops looking downstream. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201026/JNJ-S-1026-27.html).*
 
-### Glass Cave
+#### Glass Cave
 
 ![Wombeyan - Glass Cave - ASF JNJ-S-1027-01 - Cave coral](../../Assets/a4f69578760e19105e07a856b03ca360515dcc2b698b1dfa4e4e34ab7271d16a.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1027-01, Box 1027. Catalogue description: Cave coral. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201027/JNJ-S-1027-01.html).*
@@ -698,7 +721,7 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 ![Wombeyan - Glass Cave - ASF JNJ-S-1027-20 - Bat guano accumulating](../../Assets/4afd039a8c575bf0ab904341d0ae6b68ba77e9ac351b88dd4e34a9b5af796839.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1027-20, Box 1027. Catalogue description: Bat guano accumulating. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201027/JNJ-S-1027-20.html).*
 
-### Bullio Cave
+#### Bullio Cave
 
 ![Wombeyan - Bullio Cave - ASF JNJ-S-1027-21 - Scalloping and incut liwest level above river](../../Assets/86d7163ae0ddd2be00accb60f618809d4da34c3f282c1a1cc69a578b926ae5bd.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1027-21, Box 1027. Catalogue description: Scalloping and incut liwest level above river. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201027/JNJ-S-1027-21.html).*
@@ -739,7 +762,7 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 ![Wombeyan - Bullio Cave - ASF JNJ-S-1027-33 - Bullio cave sediments](../../Assets/bd6c87b38db6e24039fa89d5f43203d8211199d48f8b5170b57bc56a7eea2284.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1027-33, Box 1027. Catalogue description: Bullio cave sediments. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201027/JNJ-S-1027-33.html).*
 
-### Tinted Cave
+#### Tinted Cave
 
 ![Wombeyan - Tinted Cave - ASF JNJ-S-1029-01 - Cavers (Julia James) in cave](../../Assets/ccb6cc29492b059680f85c7676947e8ac65db8551186c5e6d5f133321ff33f2f.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1029-01, Box 1029. Catalogue description: Cavers (Julia James?) in cave. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201029/JNJ-S-1029-01.html).*
@@ -779,11 +802,11 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 
 <!-- ASF slide images: end -->
 
-## Links reviewed from Cave Data Ideas
+### Links reviewed from Cave Data Ideas
 
 - [Saved Facebook camping post](https://www.facebook.com/campingand4wddownunder/posts/pfbid02wZFPi74Kw3eWJmCGHxiNmDyZoNxj6ewkcq231YffEWZwFKdi77E5P94S7JcCSGUbl) (content not independently checked)
 
-# References
+## References
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Wombeyan_Caves)
 - [SUSS](https://suss.caves.org.au/cave/wombeyan/)

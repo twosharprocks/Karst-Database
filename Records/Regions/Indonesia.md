@@ -1,16 +1,35 @@
 ---
 title: "Indonesia"
-created: 2026-05-22
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "[[Asia]]"
+smarttraveller: https://www.smartraveller.gov.au/destinations/asia/indonesia
 tags:
   - caving
-smarttraveller: https://www.smartraveller.gov.au/destinations/asia/indonesia
-region: "[[Asia]]"
-catalog-type: "region"
+status: seed
+created: 2026-05-22
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Indonesia
+
+## Overview
+
+West Java Caves? 
+- https://www.houseofbelasun.com/discover/rawakalong-goa-lalay
+- [Rawakalong Goa Lalay](https://maps.app.goo.gl/zzkVJNDWWgcmP2kF9)
+
+## Details
+
+### Location
+
+- **Region:** Asia
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/asia/indonesia>
+
+## Sub-regions
+
 - [Kalimantan](Kalimantan.md)
 - [Moluccas](Moluccas.md)
 - [Muna Island](Muna%20Island.md)
@@ -18,7 +37,7 @@ catalog-type: "region"
 - [West Papua](West%20Papua.md)
 - [West Timor](West%20Timor.md)
 
-# Caves
+## Caves
 
 - [Aouk-Kladuk Underground River](../Indonesia/Aouk-Kladuk%20Underground%20River.md)
 - [Goa Lalay](../Indonesia/Goa%20Lalay.md)
@@ -31,12 +50,6 @@ catalog-type: "region"
 - [Rawakalong Goa Lalay](../Indonesia/Rawakalong%20Goa%20Lalay.md)
 - [Yogoluk Sinkhole](../Indonesia/Yogoluk%20Sinkhole.md)
 
-# About
-
-West Java Caves? 
-- https://www.houseofbelasun.com/discover/rawakalong-goa-lalay
-- [Rawakalong Goa Lalay](https://maps.app.goo.gl/zzkVJNDWWgcmP2kF9)
-
-# Source notes
+## Source notes
 
 https://www.sanctumexploration.com/ - Based in Bali, offer Full Cave

@@ -1,26 +1,30 @@
 ---
 title: "Latvia"
-created: 2026-09-11
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "[[Europe]]"
 tags:
   - caving
-region: "[[Europe]]"
-catalog-type: "region"
+status: seed
+created: 2026-09-11
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Latvia
 
-No records are included in this section of the prepared update.
-
-# Caves
-
-- [Riežupe sand caves](../Latvia/Rie%C5%BEupe%20sand%20caves.md)
-
-# About
+## Overview
 
 Latvia is a parent region used to organise cave notes. More specific administrative locations remain in each cave note's metadata.
 
-# References
+## Details
+
+### Location
+
+- **Region:** Europe
+
+## Caves
+
+- [Riežupe sand caves](../Latvia/Rie%C5%BEupe%20sand%20caves.md)
+
+## References
 
 - [Cave Regions](Cave%20Regions.md)

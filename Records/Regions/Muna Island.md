@@ -1,16 +1,63 @@
 ---
 title: Muna Island
-created: 2026-05-22
-updated: 2026-10-22
-status: seed
+catalog-type: region
 region: [[Indonesia]]
 sub-region: [[Sulawesi]]
-smarttraveller: https://www.smartraveller.gov.au/destinations/asia/indonesia
-catalog-type: region
 location_verification: "The exploratory site suggestions and coordinates in Cave Notes have not been independently verified."
+smarttraveller: https://www.smartraveller.gov.au/destinations/asia/indonesia
+status: seed
+created: 2026-05-22
+updated: 2026-10-22
 ---
 
-# Caves
+# Muna Island
+
+## Overview
+
+Region - Mawasangka (South)
+Flow from fresh water lens to ocean
+#### Boats from / to Muna
+Speedboats (superjet)
+- **Raha to Kendari and Baubau** in [Buton](http://thespicerouteend.com/buton-travel-guide-sulawesi/). 
+- Raha-Baubau: 2h, 150’000Rp
+- Raha-Kendari: 3h 
+- Baubau-Kendari: 185’000Rp to Kendari, price is 150’000Rp to Baubau, and Baubau Kendari is 185’000Rp.
+- Daily departure from Baubau at 7AM and 12AM everyday. Should be the same from Kendari.
+
+Ferries (operated by ASDP) 
+- Passengers and vehicles. 
+- To mainland Sulawesi: Board in Tampo (North Muna) to Torobulu. 
+- 4 departures per day (both ways): 7AM, 10AM, 13PM, 16PM (unless on Friday only 3 departures 8AM, 13PM, 16PM). 
+- The ticket is 32’000Rp per person, the trip takes 2 hours.
+- Would not recommend ferry unless you have a vehicle. 
+- _superjet_ costs same after transport from Raha to Tampo and then Torobulu to Kendari.
+
+Ojek (Motorcycle Taxi)
+- Raha to Tampo: 0.5hr, 50’000Rp 
+- When you arrive in Torobulu, shared taxi takes passengers to Kendari for 50’000Rp (2 hours).
+#### Accomodation
+Hotel Alia - Muna Island
+- First hotel after arriving at pier. 2 single beds and fan for 150’000Rp/night (including breakfast).
+- Other rooms with AC available.
+- Very nice owner/staff - will put you in touch with ojek drivers in Raha who will rent their motorbike for 100’000Rp/day.
+
+***[Kadena Glamping Muna](https://www.instagram.com/kadenaglampingmuna/) - Muna Island***
+- Has House Cave - [Gua La Pahia](https://maps.app.goo.gl/smSuazpdBpBAKvYs6)
+- Kadena Glamping 8% Discount Code: merdeka (book before 31Aug2025, Stay until 31 Dec2025)
+
+## Details
+
+### Location
+
+- **Region:** Indonesia
+- **Subregion:** Sulawesi
+- **Location verification:** The exploratory site suggestions and coordinates in Cave Notes have not been independently verified.
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/asia/indonesia>
+
+## Caves
 
 - [Goa Bawah Laut](../Muna%20Island/Goa%20Bawah%20Laut.md)
 - [Goa Kasmibuno](../Muna%20Island/Goa%20Kasmibuno.md)
@@ -44,40 +91,7 @@ location_verification: "The exploratory site suggestions and coordinates in Cave
 - [Permandian Moko](../Muna%20Island/Permandian%20Moko.md)
 - [Waara Karst Spring](../Muna%20Island/Waara%20Karst%20Spring.md)
 
-# About
-
-Region - Mawasangka (South)
-Flow from fresh water lens to ocean
-### Boats from / to Muna
-Speedboats (superjet)
-- **Raha to Kendari and Baubau** in [Buton](http://thespicerouteend.com/buton-travel-guide-sulawesi/). 
-- Raha-Baubau: 2h, 150’000Rp
-- Raha-Kendari: 3h 
-- Baubau-Kendari: 185’000Rp to Kendari, price is 150’000Rp to Baubau, and Baubau Kendari is 185’000Rp.
-- Daily departure from Baubau at 7AM and 12AM everyday. Should be the same from Kendari.
-
-Ferries (operated by ASDP) 
-- Passengers and vehicles. 
-- To mainland Sulawesi: Board in Tampo (North Muna) to Torobulu. 
-- 4 departures per day (both ways): 7AM, 10AM, 13PM, 16PM (unless on Friday only 3 departures 8AM, 13PM, 16PM). 
-- The ticket is 32’000Rp per person, the trip takes 2 hours.
-- Would not recommend ferry unless you have a vehicle. 
-- _superjet_ costs same after transport from Raha to Tampo and then Torobulu to Kendari.
-
-Ojek (Motorcycle Taxi)
-- Raha to Tampo: 0.5hr, 50’000Rp 
-- When you arrive in Torobulu, shared taxi takes passengers to Kendari for 50’000Rp (2 hours).
-### Accomodation
-Hotel Alia - Muna Island
-- First hotel after arriving at pier. 2 single beds and fan for 150’000Rp/night (including breakfast).
-- Other rooms with AC available.
-- Very nice owner/staff - will put you in touch with ojek drivers in Raha who will rent their motorbike for 100’000Rp/day.
-
-***[Kadena Glamping Muna](https://www.instagram.com/kadenaglampingmuna/) - Muna Island***
-- Has House Cave - [Gua La Pahia](https://maps.app.goo.gl/smSuazpdBpBAKvYs6)
-- Kadena Glamping 8% Discount Code: merdeka (book before 31Aug2025, Stay until 31 Dec2025)
-
-# Cave Notes
+## Notes
 
 - [muna_island_places](../../Assets/620b141b63bd9b53649928ce73e4ca8b5f08960a84722776a1fea46110894f1b.csv)
 - [Muna Insland - Want to go](../../Assets/ff9615be7edc61a1f6c241a16e1ff244c4d818a8ec7ea3d850843f9d6b8b7490.csv)

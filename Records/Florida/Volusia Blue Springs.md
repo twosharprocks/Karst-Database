@@ -1,29 +1,59 @@
 ---
 title: "Volusia Blue Springs"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Volusia County"
+address: "Unnamed Road, Volusia County, Florida, USA, 32763"
 latitude: 28.947175000000016
 longitude: -81.33974
-suburb: "Volusia County"
-region: "[[United States]]"
-rating: TDI Open Water Scuba Diver
-cavedb: "https://app.cavedb.net/share/d88de206-1087-4e25-a068-ae2f8099ddc3.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "1 m"
-address: "Unnamed Road, Volusia County, Florida, USA, 32763"
+goes_to_water: "Yes"
+rating: TDI Open Water Scuba Diver
 cave_rating: "OpenWater"
 highest_cave_rating: "Basic"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/d88de206-1087-4e25-a068-ae2f8099ddc3.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Volusia Blue Springs
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Volusia County
+- **Address:** Unnamed Road, Volusia County, Florida, USA, 32763
+- **Latitude:** 28.947175
+- **Longitude:** -81.33974
+- **Altitude:** 1 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Open Water Scuba Diver
+- **Cave rating:** OpenWater
+- **Highest recorded cave rating:** Basic
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

@@ -1,33 +1,74 @@
 ---
 title: "Elephant Cave"
-created: 2023-07-23
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 35.471299999999985
-longitude: 24.2432
-state: "Κρήτη"
-suburb: "Βάμος"
 aliases:
   - "Elephant's Cave"
 region: "[[Greece]]"
-cavedb: "https://app.cavedb.net/share/da650fec-78e9-43e6-a2cc-ebc3cdca7b0e.html"
-catalog-type: "cave"
-altitude: "15 m"
+state: "Κρήτη"
+suburb: "Βάμος"
 address: "Βάμος, Κρήτη, GRC, 730 07"
-source: "Omega Divers"
+latitude: 35.471299999999985
+longitude: 24.2432
+altitude: "15 m"
 vertical_access: "No"
-tourism_potential: "Medium"
 goes_to_water: "Yes"
+tourism_potential: "Medium"
+source: "Omega Divers"
+cavedb: "https://app.cavedb.net/share/da650fec-78e9-43e6-a2cc-ebc3cdca7b0e.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-23
+updated: 2026-10-13
 ---
 
-# About
+# Elephant Cave
+
+## Overview
 
 Sea cave
 
-# Additional Notes
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** Elephant's Cave
+
+### Location
+
+- **Region:** Greece
+- **State:** Κρήτη
+- **Suburb:** Βάμος
+- **Address:** Βάμος, Κρήτη, GRC, 730 07
+- **Latitude:** 35.4713
+- **Longitude:** 24.2432
+- **Altitude:** 15 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Amenities
+
+- **Tourism potential:** Medium
+
+### Sources and verification
+
+- **Source:** Omega Divers
+
+## Images
+
+- [Elephant Cave - Image 01](../../Assets/262ad6bcf69c032b71d58d4b2dff4ba1043274ee5f16cb0f8fe40d74b2fafcee.jpg)
+- [Elephant Cave - A-Peaceful-Place](../../Assets/6df1fe59f9a14ec53a03a1d500ec0cfcd24bd3cd1d07b2ed1fefd41292f70ca9.jpg)
+- [Elephant Cave - Image 02](../../Assets/af73d7908ad8286f8c458dbf2f02f1bd94a66f900622d803cb44d0f0a293e3da.jpg)
+
+## Notes
 
 The cavern’s entrance is between 7.5 and 12 meters deep with a width of about 9 meters. After swimming in for about 40 meters a series of exquisite red and white stalagmites and stalactites are revealed to greet divers as they emerge into the cave. Divers enter a world that has existed peacefully, for centuries transformed into a fabulous underwater paradise of colour and remarkable natural features. The cave’s natural “decoration” is absolutely magical. Gorgeous white and red formations decorate the ceiling and floor, glinting in the briefest touch of light. The existence of these formations above and below the water surface is a clear indication that the cave has been shaped several thousands of years ago, when the sea waters were much lower. Among the treasures of the cave are the fossilized remains of an elephant which include vertebra, teeth and a tusk. Especially interesting apart from the elephant bones are the numerous deer bones that belong to both normal and dwarf deer, merely 30cm tall. This is a spectacle that has to be seen to be believed. Why not join us for the dive of your life!
 - **CretanBeaches:** https://www.cretanbeaches.com/en/caves/cave-of-the-elephants-drapano-chania
@@ -41,12 +82,6 @@ The most importantly findings of the cave was the identification of palaeontolog
 
 Dives amid striking rock formations in a sea cave where prehistoric elephant bones were excavated.
 
-# Images
-
-- [Elephant Cave - Image 01](../../Assets/262ad6bcf69c032b71d58d4b2dff4ba1043274ee5f16cb0f8fe40d74b2fafcee.jpg)
-- [Elephant Cave - A-Peaceful-Place](../../Assets/6df1fe59f9a14ec53a03a1d500ec0cfcd24bd3cd1d07b2ed1fefd41292f70ca9.jpg)
-- [Elephant Cave - Image 02](../../Assets/af73d7908ad8286f8c458dbf2f02f1bd94a66f900622d803cb44d0f0a293e3da.jpg)
-
-# References
+## References
 
 - [Omega Divers](https://www.omegadivers.com/elephants-cave/)

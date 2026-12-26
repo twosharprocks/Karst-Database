@@ -1,19 +1,31 @@
 ---
 title: "Tham Pung Cave"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Thailand]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Tham Pung Cave
+
+## Details
+
+### Location
+
+- **Region:** Thailand
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 - Tham Pung Cave
 
-# References
+## References
 
 - [Thailand](../Regions/Thailand.md)

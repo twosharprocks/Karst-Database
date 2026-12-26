@@ -1,19 +1,23 @@
 ---
 title: "Samar"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "region"
+region: "[[Philippines]]"
 tags:
   - caving
-region: "[[Philippines]]"
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Sub-regions
+# Samar
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
+
+- **Region:** Philippines
+
+## Caves
 
 - [Langun-Gobingob Cave System](../Samar/Langun-Gobingob%20Cave%20System.md)
 - [Lobo Cave](../Samar/Lobo%20Cave.md)

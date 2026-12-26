@@ -1,20 +1,33 @@
 ---
 title: Cenote Angelita
-created: 2026-10-22
-updated: 2026-10-22
-status: seed
 catalog-type: cave
-tags:
-  - caving
 region: "[[Mexico]]"
 sub-region: "[[Yucatan]]"
 verification: unverified
+tags:
+  - caving
+status: seed
+created: 2026-10-22
+updated: 2026-10-22
 ---
 
-# Notes
+# Cenote Angelita
+
+## Details
+
+### Location
+
+- **Region:** Mexico
+- **Subregion:** Yucatan
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 - Cenote Angelita
 
-# References
+## References
 
 - [Yucatan](../Regions/Yucatan.md)

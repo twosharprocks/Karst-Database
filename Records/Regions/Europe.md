@@ -1,16 +1,31 @@
 ---
 title: "Europe"
-created: 2026-06-18
-updated: 2026-06-18
-status: seed
+catalog-type: "region"
+map: https://www.google.com/maps/place/
 tags:
   - trips
   - expeditions
-map: https://www.google.com/maps/place/
-catalog-type: "region"
+status: seed
+created: 2026-06-18
+updated: 2026-06-18
 ---
 
-# Sub-regions
+# Europe
+
+## Overview
+
+Atlantic
+Scandanavia
+Central
+Eastern
+
+## Details
+
+### Sources and verification
+
+- **Map:** <https://www.google.com/maps/place/>
+
+## Sub-regions
 
 - [Albania](Albania.md)
 - [Armenia](Armenia.md)
@@ -53,17 +68,6 @@ catalog-type: "region"
 - [Ukraine](Ukraine.md)
 - [United Kingdom](United%20Kingdom.md)
 
-# Caves
-
-No records are included in this section of the prepared update.
-
-# About
-
-Atlantic
-Scandanavia
-Central
-Eastern
-
-# Trips
+## Trips
 
 - - [Baltic Circle Diving tour](https://balticcirclediving.com/) (May-Sept) Tiff Norberg

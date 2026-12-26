@@ -1,20 +1,28 @@
 ---
 title: "Türkiye-Turkey"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "Middle East"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/turkiye
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Türkiye-Turkey
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
+
+- **Region:** Middle East
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/europe/turkiye>
+
+## Caves
 
 - [Alanya Cave](../T%C3%BCrkiye-Turkey/Alanya%20Cave.md)
 - [Altinbesik Cave](../T%C3%BCrkiye-Turkey/Altinbesik%20Cave.md)
@@ -26,7 +34,7 @@ No records are included in this section of the prepared update.
 - [Kızören Sinkhole](../T%C3%BCrkiye-Turkey/K%C4%B1z%C3%B6ren%20Sinkhole.md)
 - [Yalan Dünya Cave](../T%C3%BCrkiye-Turkey/Yalan%20D%C3%BCnya%20Cave.md)
 
-# Cave Notes
+## Notes
 
 - [Akhayat sinkhole](https://en.wikipedia.org/wiki/Akhayat_sinkhole "Akhayat sinkhole") – sinkhole in [Mersin Province](https://en.wikipedia.org/wiki/Mersin_Province "Mersin Province")
 - [Cennet and Cehennem](https://en.wikipedia.org/wiki/Cennet_and_Cehennem "Cennet and Cehennem") – two large sinkholes in the [Taurus Mountains](https://en.wikipedia.org/wiki/Taurus_Mountains "Taurus Mountains"), in Mersin Province

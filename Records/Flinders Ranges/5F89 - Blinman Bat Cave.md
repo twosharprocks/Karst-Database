@@ -1,13 +1,20 @@
 ---
 title: 5F89 - Blinman Bat Cave
-created: 2026-05-22
-updated: 2026-08-30
-status: seed
+catalog-type: "cave"
+region: "[[South Australia]]"
+sub-region: "[[Flinders Ranges]]"
 tags:
   - caving
-region: "[[South Australia]]"
-catalog-type: "cave"
-sub-region: "[[Flinders Ranges]]"
+status: seed
+created: 2026-05-22
+updated: 2026-08-30
 ---
 
+# 5F89 - Blinman Bat Cave
 
+## Details
+
+### Location
+
+- **Region:** South Australia
+- **Subregion:** Flinders Ranges

@@ -1,27 +1,58 @@
 ---
 title: "Grotta del Bue Marino"
-created: 2023-06-30
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 40.245879
-longitude: 9.623468000000003
+region: "[[Italy]]"
 state: "Sardegna"
 suburb: "Dorgali"
-region: "[[Italy]]"
-cavedb: "https://app.cavedb.net/share/80e89abb-7373-40fc-93eb-4920263f9e0f.html"
-catalog-type: "cave"
-altitude: "19 m"
 address: "Dorgali, Sardegna, ITA, 08022"
-source: "WikiCave.org"
+latitude: 40.245879
+longitude: 9.623468000000003
+altitude: "19 m"
 exploration_potential: "Medium"
-tourism_potential: "High"
 goes_to_water: "Yes"
+tourism_potential: "High"
+source: "WikiCave.org"
+cavedb: "https://app.cavedb.net/share/80e89abb-7373-40fc-93eb-4920263f9e0f.html"
+tags:
+  - caving
+status: seed
+created: 2023-06-30
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Grotta del Bue Marino
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Italy
+- **State:** Sardegna
+- **Suburb:** Dorgali
+- **Address:** Dorgali, Sardegna, ITA, 08022
+- **Latitude:** 40.245879
+- **Longitude:** 9.623468
+- **Altitude:** 19 m
+
+### Cave and exploration data
+
+- **Exploration potential:** Medium
+- **Goes to water:** Yes
+
+### Amenities
+
+- **Tourism potential:** High
+
+### Sources and verification
+
+- **Source:** WikiCave.org
+
+## Notes
 
 The dry cave area of the [Bue Marino](Bue%20Marino.md) system was opened to the public as a tourist attraction . In high summer, some boat operators travel here on a daily basis, to show the tourists the magnificent Stalactite formations. Right next to entrance, where the transport boats are moored, the dive starts. We descent to shallow water (1.50m), once inside we ascent to the surface in a large room. In this large hall you can still use the old stairs once used by tourists and explore the dry area of the cave safely. Our journey takes us underwater below a small bridge to the actual cave entrance of [Bue Marino](Bue%20Marino.md). Equipment check, safety drill, air planning and we are of into the cave system.
 
@@ -53,6 +84,6 @@ Slawek Packo (2009)
 "We did two dives in this cave. Both to the first dry part. It was around 90 min swim in - so long because of making video, then 3 hours trip around dry part and then 60 min swim back. This cave is truly amazing both under and above the water."
 - **Facebook:** https://www.facebook.com/groups/715466411806907/permalink/7989137561106386/
 
-# References
+## References
 
 - [Cave Atlas](http://caveatlas.com/systems/system.asp?ID=581&co=IT)

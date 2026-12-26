@@ -1,29 +1,59 @@
 ---
 title: "Blind Spring"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Hernando County"
+address: "9200-9232, Zebrafinch Ave, Hernando County, Florida, USA, 34614"
 latitude: 28.65762799999999
 longitude: -82.63476600000001
-suburb: "Hernando County"
-region: "[[United States]]"
-rating: TDI Cavern
-cavedb: "https://app.cavedb.net/share/c163783e-6227-43a4-936c-9930ca5720e6.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "0 m"
-address: "9200-9232, Zebrafinch Ave, Hernando County, Florida, USA, 34614"
+goes_to_water: "Yes"
+rating: TDI Cavern
 cave_rating: "Basic"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/c163783e-6227-43a4-936c-9930ca5720e6.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Blind Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Hernando County
+- **Address:** 9200-9232, Zebrafinch Ave, Hernando County, Florida, USA, 34614
+- **Latitude:** 28.657628
+- **Longitude:** -82.634766
+- **Altitude:** 0 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Cavern
+- **Cave rating:** Basic
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

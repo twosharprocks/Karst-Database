@@ -1,37 +1,60 @@
 ---
 title: "Yarrangobilly Caves"
-created: 2023-06-28
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+system_name: "Yarrangobilly Caves"
+region: "[[Australia]]"
+sub-region: "[[New South Wales]]"
+suburb: "Yarrangobilly"
+address: "50, Yarrangobilly Caves Rd, Yarrangobilly, New South Wales, AUS, 2720"
 latitude: -35.72473099999999
 longitude: 148.49136099999998
-suburb: "Yarrangobilly"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/473333b3-f6ba-40f2-8834-f3e19f8254e3.html"
-catalog-type: "cave"
-sub-region: "[[New South Wales]]"
 altitude: "975 m"
-address: "50, Yarrangobilly Caves Rd, Yarrangobilly, New South Wales, AUS, 2720"
-system_name: "Yarrangobilly Caves"
 source: "National Parks NSW"
+cavedb: "https://app.cavedb.net/share/473333b3-f6ba-40f2-8834-f3e19f8254e3.html"
+tags:
+  - caving
+status: seed
+created: 2023-06-28
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Yarrangobilly Caves
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **System name:** Yarrangobilly Caves
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** New South Wales
+- **Suburb:** Yarrangobilly
+- **Address:** 50, Yarrangobilly Caves Rd, Yarrangobilly, New South Wales, AUS, 2720
+- **Latitude:** -35.724731
+- **Longitude:** 148.491361
+- **Altitude:** 975 m
+
+### Sources and verification
+
+- **Source:** National Parks NSW
+
+## Notes
 
 - **NUCC:** https://nucc.caves.org.au/locations/yagby/
 
 Contains list and links to specific caves in the area
 
-# Source notes
+## Source notes
 
-## ASF slide images
+### ASF slide images
 
 Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves the catalogue description and links to its source record.
 
-### East Deep Creek
+#### East Deep Creek
 
 ![Yarrangobilly - East Deep Creek - ASF JNJ-S-00144 - Pool East Deep Creek cave, Yarrangobilly](../../Assets/11363ae9e02a20381c859c699f9f2a806640f0df4d07c77e4cf50cbb9aaace87.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-00144, Box 42. Catalogue description: ? Pool East Deep Creek cave, Yarrangobilly. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%2042/JNJ-S-00144.html).*
@@ -48,7 +71,7 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 ![Yarrangobilly - East Deep Creek - ASF JNJ-S-00303 - Canopies, East Deep Creek Cave, Yarrangobilly](../../Assets/479d0ada24b46864d77be2887a42e125e325c8f49dff4e9d4d34a6843a09d58d.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-00303, Box 47. Catalogue description: Canopies, East Deep Creek Cave, Yarrangobilly. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%2047/JNJ-S-00303.html).*
 
-### Janus Cave
+#### Janus Cave
 
 ![Yarrangobilly - Janus Cave - ASF JNJ-S-00145 - Frozen , Main Chamber, Janus Cave, Yarrongobilly](../../Assets/2cedf372587fc006d0b5070af2ff1c58bfcb459dedc8502269e3b503ac9dc898.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-00145, Box 42. Catalogue description: Frozen ?, Main Chamber, Janus Cave, Yarrongobilly. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%2042/JNJ-S-00145.html).*
@@ -74,7 +97,7 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 ![Yarrangobilly - Janus Cave - ASF JNJ-S-00304 - Main Cave, Janus Cave, Yarrangobilly](../../Assets/2b7aab81cce048ded49215d073e1e55421cf3e1ddba5e5621042cb315de878f8.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-00304, Box 47. Catalogue description: Main Cave, Janus Cave, Yarrangobilly. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%2047/JNJ-S-00304.html).*
 
-### Yarrangobilly area
+#### Yarrangobilly area
 
 ![Yarrangobilly - Yarrangobilly - ASF JNJ-S-00149 - Y46 outflow cave just upstream of Natural Bridge, left bank of Yarrongobilly River](../../Assets/e17f744838770ae7e04d7c4b1dbdcca094c8ec29c9dded456431a739085c2e82.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-00149, Box 42. Catalogue description: Y46 outflow cave just upstream of Natural Bridge, left bank of Yarrongobilly River. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%2042/JNJ-S-00149.html).*
@@ -475,7 +498,7 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 ![Yarrangobilly - Yarrangobilly - ASF JNJ-S-1015-27 - Calcited scallops](../../Assets/ec30adb128ecb790f6d7477854198b24cd1c6b0ad5814e56998d991f6139b809.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1015-27, Box 1015. Catalogue description: Calcited scallops. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201015/JNJ-S-1015-27.html).*
 
-### Coppermine Cave
+#### Coppermine Cave
 
 ![Yarrangobilly - Coppermine Cave - ASF JNJ-S-00152 - Amemometer in squeeze in Coppermine Cave, Yarrangobilly. N. Michie experiment](../../Assets/921494b4e2e40b4ac47ccabab619fb40f6c4c7da10076ea3a4aa45178e29616c.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-00152, Box 42. Catalogue description: Amemometer in squeeze in Coppermine Cave, Yarrangobilly. N. Michie experiment. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%2042/JNJ-S-00152.html).*
@@ -486,7 +509,7 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 ![Yarrangobilly - Coppermine Cave - ASF JNJ-S-00298 - Coppermine Cave, Yarrangobilly](../../Assets/1a388b1740cbb0c8dcfaa578d7c206deeeb7b1e36613ecf086f61682296a223e.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-00298, Box 47. Catalogue description: Coppermine Cave, Yarrangobilly. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%2047/JNJ-S-00298.html).*
 
-### Trickets Cave
+#### Trickets Cave
 
 ![Yarrangobilly - Trickets Cave - ASF JNJ-S-00294 - Trickets Cave in Yarrangobilly gorge](../../Assets/5152e77053782fe4b567ec3d1312e38001269291bfd42e5046d604054e4bdc5c.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-00294, Box 47. Catalogue description: Trickets Cave in Yarrangobilly gorge. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%2047/JNJ-S-00294.html).*
@@ -494,7 +517,7 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 ![Yarrangobilly - Trickets Cave - ASF JNJ-S-00299 - Yarrangobilly river from Trickets Cave](../../Assets/b73bfbc8327d5eef40d210657258591daf719879161f4ceb7c38fa15f57d5b5e.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-00299, Box 47. Catalogue description: Yarrangobilly river from Trickets Cave. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%2047/JNJ-S-00299.html).*
 
-### Y46
+#### Y46
 
 ![Yarrangobilly - Y46 - ASF JNJ-S-00297 - Y46, Staactites with algae, light](../../Assets/89aae7d2bdffac3095593f9b570ffe34a9a886d27f8d022ea5f1a7451fff2390.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-00297, Box 47. Catalogue description: Y46, Staactites with algae, light ?. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%2047/JNJ-S-00297.html).*
@@ -502,7 +525,7 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 ![Yarrangobilly - Y46 - ASF JNJ-S-00301 - Y46, Yarrangobilly](../../Assets/7e8002ef08327bdaedc3d03dd46a1c0cef03909382f625639c1afbb30cd117b7.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-00301, Box 47. Catalogue description: Y46, Yarrangobilly. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%2047/JNJ-S-00301.html).*
 
-### River cave
+#### River cave
 
 ![Yarrangobilly - River cave - ASF JNJ-S-1014-27 - Hohlen karren - River cave](../../Assets/ad9b6cfee636e4170e81c2aa916654793a5c4c785fd2d7b646d64c9c7780bff9.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1014-27, Box 1014. Catalogue description: Hohlen karren - River cave. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201014/JNJ-S-1014-27.html).*
@@ -513,7 +536,7 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 ![Yarrangobilly - River cave - ASF JNJ-S-1014-29 - Scallops - River cave](../../Assets/56ddbc266391e79358a14e0c098f18ae30e070ad802dc4524d86dc9879b2840f.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1014-29, Box 1014. Catalogue description: Scallops - River cave. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201014/JNJ-S-1014-29.html).*
 
-### Castle
+#### Castle
 
 ![Yarrangobilly - Castle - ASF JNJ-S-1015-28 - Stalactite on wire netting - Castle cave](../../Assets/d4074bf747ac6b0f67138e35b5d3a215f02d8dfb152c3536e70fd440d89a22f4.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1015-28, Box 1015. Catalogue description: Stalactite on wire netting - Castle cave. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201015/JNJ-S-1015-28.html).*
@@ -535,6 +558,6 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 
 <!-- ASF slide images: end -->
 
-# References
+## References
 
 - [National Parks NSW](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/yarrangobilly-area)

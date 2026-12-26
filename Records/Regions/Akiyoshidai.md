@@ -1,30 +1,19 @@
 ---
 title: "Akiyoshidai"
-created: 2026-06-19
-updated: 2026-10-31
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Japan]]"
 sub-region: Mine Prefecture
 smarttraveller: https://www.smartraveller.gov.au/destinations/asia/japan
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-10-31
 ---
 
-# Sub-regions
+# Akiyoshidai
 
-No records are included in this section of the prepared update.
-
-# Caves
-
-- [Akiyoshidai Cave](../Akiyoshidai/Akiyoshidai%20Cave.md)
-- [Akiyoshido Cave](../Akiyoshidai/Akiyoshido%20Cave.md)
-- [Oban-no-ike](../Akiyoshidai/Oban-no-ike.md)
-- [Ono Spring Water](../Akiyoshidai/Ono%20Spring%20Water.md)
-- [Ryugen Cave](../Akiyoshidai/Ryugen%20Cave.md)
-- [Terayama Cave](../Akiyoshidai/Terayama%20Cave.md)
-
-# About
+## Overview
 
 From https://tech-diving.jp/akiyoshidai
 
@@ -74,16 +63,34 @@ Previous studies have stated that "this section was affected by the former inten
 
 3) Fujii, Atsushi, Limestone Cave of Nishi-Akiyoshidai, Yamaguchi Caving Club 20th Anniversary Special Issue, November 1985, pp. 24-25
 
-# Trips
+## Details
 
-- [Trip - Akiyoshidai - 2026 May](https://github.com/twosharprocks/digitalgarden/blob/0fb1180950c91c217348506dff0bd6e1e087ea87/content/posts/Trip%20-%20Akiyoshidai%20-%202026%20May.md)
+### Location
 
-# To Sort
+- **Region:** Japan
+- **Subregion:** Mine Prefecture
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/asia/japan>
+
+## Caves
+
+- [Akiyoshidai Cave](../Akiyoshidai/Akiyoshidai%20Cave.md)
+- [Akiyoshido Cave](../Akiyoshidai/Akiyoshido%20Cave.md)
+- [Oban-no-ike](../Akiyoshidai/Oban-no-ike.md)
+- [Ono Spring Water](../Akiyoshidai/Ono%20Spring%20Water.md)
+- [Ryugen Cave](../Akiyoshidai/Ryugen%20Cave.md)
+- [Terayama Cave](../Akiyoshidai/Terayama%20Cave.md)
+
+## Notes
+
 - [Suijin Pond - Google Maps](https://maps.app.goo.gl/dyBhFPfhe12trvCp8)
 - [Beppu Benten Pond - Google Maps](https://maps.app.goo.gl/nYBDSdkrwJuaTLgk9)
 - [Nakaodo Cave - Google Maps](https://maps.app.goo.gl/GRpTRWV6fTEJHLYe9)
 - [Taishodo Cave - Google Maps](https://maps.app.goo.gl/nMGvgSUWNWS8ovjb7)
 - [Kagekiyodo Cave - Google Maps](https://maps.app.goo.gl/DywUNMJk4AXQuvF47)
-- 
 
-# References
+## Trips
+
+- [Trip - Akiyoshidai - 2026 May](https://github.com/twosharprocks/Digital-Garden/blob/6b0b39cb1da247f1ad93cfa31d51cff660427b39/content/posts/Trip%20-%20Akiyoshidai%20-%202026%20May.md)

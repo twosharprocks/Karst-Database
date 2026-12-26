@@ -1,18 +1,22 @@
 ---
 title: "Flinders Island - Tasmania"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "region"
+region: "[[Tasmania]]"
 tags:
   - caving
-region: "[[Tasmania]]"
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Sub-regions
+# Flinders Island - Tasmania
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
+
+- **Region:** Tasmania
+
+## Caves
 
 - [Ranga Cave](../Flinders%20Island%20-%20Tasmania/Ranga%20Cave.md)

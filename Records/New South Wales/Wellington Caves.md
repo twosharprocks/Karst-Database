@@ -1,36 +1,54 @@
 ---
 title: "Wellington Caves"
-created: 2026-06-18
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
-region: "[[Australia]]"
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Australia]]"
+sub-region: "[[New South Wales]]"
+suburb: "Apsley"
+address: "101, Caves Rd, Apsley, New South Wales, AUS, 2820"
 latitude: -32.620924401729894
 longitude: 148.93865704536438
-suburb: "Apsley"
-cavedb: "https://app.cavedb.net/share/783c6963-cb4f-4bb3-aac1-f2837c9e164b.html"
-catalog-type: "cave"
-sub-region: "[[New South Wales]]"
 altitude: "318 m"
-address: "101, Caves Rd, Apsley, New South Wales, AUS, 2820"
+cavedb: "https://app.cavedb.net/share/783c6963-cb4f-4bb3-aac1-f2837c9e164b.html"
+tags:
+  - caving
+status: seed
+created: 2026-06-18
+updated: 2026-10-13
 ---
 
-# About
+# Wellington Caves
+
+## Overview
 
 Tourist Caves
 
-## About
-[Trip - Wellington Caves - 2025 Sept](https://github.com/twosharprocks/digitalgarden/blob/0fb1180950c91c217348506dff0bd6e1e087ea87/content/posts/Trip%20-%20Wellington%20Caves%20-%202025%20Sept.md)
+### About
+[Trip - Wellington Caves - 2025 Sept](https://github.com/twosharprocks/Digital-Garden/blob/6b0b39cb1da247f1ad93cfa31d51cff660427b39/content/posts/Trip%20-%20Wellington%20Caves%20-%202025%20Sept.md)
 
 Accommodation
 - [Booking Cabins & Campsites](https://bookingsau.newbook.cloud/wellingtoncaves/index.php?place_booking&rand=12917)
 
-## Caves
+### Caves
 - [Limekiln-McCavity Cave](Limekiln-McCavity%20Cave.md)
 
-# References
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** New South Wales
+- **Suburb:** Apsley
+- **Address:** 101, Caves Rd, Apsley, New South Wales, AUS, 2820
+- **Latitude:** -32.620924
+- **Longitude:** 148.938657
+- **Altitude:** 318 m
+
+## References
 
 - [Source](https://cdg.caves.org.au/CDG-Articles/NSW/JOHNSTON-Wellington2013-OBrien.pdf)
 - [Source](https://lizrogersphotography.com/2012/01/backlighting-in-mccavity-cave/)

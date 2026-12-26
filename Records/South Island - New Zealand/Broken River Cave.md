@@ -1,20 +1,33 @@
 ---
 title: "Broken River Cave"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[New Zealand]]"
 sub-region: "[[South Island - New Zealand]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Broken River Cave
+
+## Details
+
+### Location
+
+- **Region:** New Zealand
+- **Subregion:** South Island - New Zealand
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 - [Broken River Cave](https://en.wikipedia.org/wiki/Broken_River_Cave "Broken River Cave")
 
-# References
+## References
 
 - [New Zealand](../Regions/New%20Zealand.md)

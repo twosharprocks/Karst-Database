@@ -1,23 +1,41 @@
 ---
 title: "Nullabor Cave-"
-created: 2023-08-14
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Australia]]"
+sub-region: "[[Western Australia]]"
+suburb: "Cocklebiddy"
+address: "Cocklebiddy, Western Australia, AUS, 6443"
 latitude: -32.07362899999998
 longitude: 126.41558699999996
-suburb: "Cocklebiddy"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/4fbd1f8e-b338-41a2-9966-111d929d5b9d.html"
-catalog-type: "cave"
-sub-region: "[[Western Australia]]"
 altitude: "77 m"
-address: "Cocklebiddy, Western Australia, AUS, 6443"
+cavedb: "https://app.cavedb.net/share/4fbd1f8e-b338-41a2-9966-111d929d5b9d.html"
+tags:
+  - caving
+status: seed
+created: 2023-08-14
+updated: 2026-10-13
 ---
 
-# Images
+# Nullabor Cave-
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Western Australia
+- **Suburb:** Cocklebiddy
+- **Address:** Cocklebiddy, Western Australia, AUS, 6443
+- **Latitude:** -32.073629
+- **Longitude:** 126.415587
+- **Altitude:** 77 m
+
+## Images
 
 - [Nullabor Cave_ - Image 01](../../Assets/2820c8676d13047e67a4fade254cbf444bf83217a92c7646b20ef4354f6955f8.jpg)
 - [Nullabor Cave_ - Image 02](../../Assets/6750d7ce2fbea092f5d946c0f97aaf6fec6dc39056cdf585c2e04918959a9368.jpg)

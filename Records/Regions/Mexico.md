@@ -1,27 +1,35 @@
 ---
 title: "Mexico"
-created: 2026-09-11
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "[[Central America]]"
 tags:
   - caving
-region: "[[Central America]]"
-catalog-type: "region"
+status: seed
+created: 2026-09-11
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Mexico
+
+## Overview
+
+Mexico is a parent region used to organise cave notes. More specific administrative locations remain in each cave note's metadata.
+
+## Details
+
+### Location
+
+- **Region:** Central America
+
+## Sub-regions
 
 - [Yucatan](Yucatan.md)
 
-# Caves
+## Caves
 
 - [Nacimiento del Río Mante](../Mexico/Nacimiento%20del%20R%C3%ADo%20Mante.md)
 - [Zacatón](../Mexico/Zacat%C3%B3n.md)
 
-# About
-
-Mexico is a parent region used to organise cave notes. More specific administrative locations remain in each cave note's metadata.
-
-# References
+## References
 
 - [Cave Regions](Cave%20Regions.md)

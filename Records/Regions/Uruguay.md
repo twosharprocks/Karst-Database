@@ -1,27 +1,31 @@
 ---
 title: "Uruguay"
-created: 2026-09-11
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "[[South America]]"
 tags:
   - caving
-region: "[[South America]]"
-catalog-type: "region"
+status: seed
+created: 2026-09-11
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Uruguay
 
-No records are included in this section of the prepared update.
+## Overview
 
-# Caves
+Uruguay is a parent region used to organise cave notes. More specific administrative locations remain in each cave note's metadata.
+
+## Details
+
+### Location
+
+- **Region:** South America
+
+## Caves
 
 - [Grutas of Salamanque](../Uruguay/Grutas%20of%20Salamanque.md)
 - [Mina de Oro Arrospide](../Uruguay/Mina%20de%20Oro%20Arrospide.md)
 
-# About
-
-Uruguay is a parent region used to organise cave notes. More specific administrative locations remain in each cave note's metadata.
-
-# References
+## References
 
 - [Cave Regions](Cave%20Regions.md)

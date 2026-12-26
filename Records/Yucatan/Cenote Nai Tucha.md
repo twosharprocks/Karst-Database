@@ -1,25 +1,52 @@
 ---
 title: Cenote Nai Tucha
-created: 2023-08-14
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: cave
 feature_type: Cave
-latitude: 20.362122999999997
-longitude: -87.419557
+system_name: "Sistema K'oox Baal"
+region: "[[Mexico]]"
+sub-region: "[[Yucatan]]"
 state: Quintana Roo
 suburb: Tulum
-region: "[[Mexico]]"
-cavedb: https://app.cavedb.net/share/48a844a5-2e53-4bcf-a0f5-c387f8525c52.html
-catalog-type: cave
-sub-region: "[[Yucatan]]"
-altitude: "19 m"
 address: "Tulum, Quintana Roo, MEX, 77760"
-system_name: "Sistema K'oox Baal"
+latitude: 20.362122999999997
+longitude: -87.419557
+altitude: "19 m"
 exploration_potential: "Medium"
-tourism_potential: "Medium"
 goes_to_water: "Yes"
+tourism_potential: "Medium"
+cavedb: https://app.cavedb.net/share/48a844a5-2e53-4bcf-a0f5-c387f8525c52.html
+tags:
+  - caving
+status: seed
+created: 2023-08-14
+updated: 2026-10-13
 ---
 
+# Cenote Nai Tucha
 
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **System name:** Sistema K'oox Baal
+
+### Location
+
+- **Region:** Mexico
+- **Subregion:** Yucatan
+- **State:** Quintana Roo
+- **Suburb:** Tulum
+- **Address:** Tulum, Quintana Roo, MEX, 77760
+- **Latitude:** 20.362123
+- **Longitude:** -87.419557
+- **Altitude:** 19 m
+
+### Cave and exploration data
+
+- **Exploration potential:** Medium
+- **Goes to water:** Yes
+
+### Amenities
+
+- **Tourism potential:** Medium

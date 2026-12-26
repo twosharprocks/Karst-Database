@@ -1,25 +1,43 @@
 ---
 title: "Spider Sink"
-created: 2023-08-14
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Depression"
+region: "[[Australia]]"
+sub-region: "[[Western Australia]]"
+suburb: "Madura"
+address: "Madura, Western Australia, AUS, 6443"
 latitude: -31.642775
 longitude: 127.22607100000005
-suburb: "Madura"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/d51455c2-7478-4097-8786-2681127f5259.html"
-catalog-type: "cave"
-sub-region: "[[Western Australia]]"
 altitude: "118 m"
-address: "Madura, Western Australia, AUS, 6443"
+cavedb: "https://app.cavedb.net/share/d51455c2-7478-4097-8786-2681127f5259.html"
+tags:
+  - caving
+status: seed
+created: 2023-08-14
+updated: 2026-10-13
 ---
 
-# Source notes
+# Spider Sink
 
-## ASF slide images
+## Details
+
+### Identification
+
+- **Feature type:** Depression
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Western Australia
+- **Suburb:** Madura
+- **Address:** Madura, Western Australia, AUS, 6443
+- **Latitude:** -31.642775
+- **Longitude:** 127.226071
+- **Altitude:** 118 m
+
+## Source notes
+
+### ASF slide images
 
 Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves the catalogue description and links to its source record.
 

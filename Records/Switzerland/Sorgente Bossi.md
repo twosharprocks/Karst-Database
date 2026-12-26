@@ -1,23 +1,41 @@
 ---
 title: "Sorgente Bossi"
-created: 2023-06-30
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 45.95654000000002
-longitude: 8.994109999999978
+region: "[[Switzerland]]"
 state: "Ticino"
 suburb: "Arogno"
-region: "[[Switzerland]]"
-cavedb: "https://app.cavedb.net/share/32ceda84-17eb-4932-ac4d-d1f0919eff86.html"
-catalog-type: "cave"
-altitude: "599 m"
 address: "Tre Merli, Arogno, Ticino, CHE, 6822"
+latitude: 45.95654000000002
+longitude: 8.994109999999978
+altitude: "599 m"
+cavedb: "https://app.cavedb.net/share/32ceda84-17eb-4932-ac4d-d1f0919eff86.html"
+tags:
+  - caving
+status: seed
+created: 2023-06-30
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Sorgente Bossi
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Switzerland
+- **State:** Ticino
+- **Suburb:** Arogno
+- **Address:** Tre Merli, Arogno, Ticino, CHE, 6822
+- **Latitude:** 45.95654
+- **Longitude:** 8.99411
+- **Altitude:** 599 m
+
+## Notes
 
 Location
 The outlet of the karst spring is not far from the village of Arogno at the foot of Monte Generoso, right next to the road. Along with "Cà del Feree", "Bucco della Sovaglia" and "Sorgente del Paolaccio", it is one of the most important sources of Monte Generosso. This limestone massif, which rises to an altitude of 1701m, is to the north and west of Lake Lugano , bordered on the east by Lago di Como and on the SSW by the Capolago-Chiasso zone, the main massif covers an area of ​​about 50km 2 , the whole area of ​​Monte Generoso includes more than 100km 2
@@ -48,6 +66,6 @@ Luckily, since autumn 2009, our colleagues Sebastian Kuster & Hubert Zistler hav
 
 Hake78
 
-# References
+## References
 
 - [Cavediver.ch](http://www.cavediver.ch/hoehlentauchen/projekte/sorgente_bossi/index.html)

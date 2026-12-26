@@ -1,29 +1,59 @@
 ---
 title: "Peacock Springs - Orange Grove"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Suwannee County"
+address: "18975, 180th St, Suwannee County, Florida, USA, 32060"
 latitude: 30.127279999999985
 longitude: -83.13067999999998
-suburb: "Suwannee County"
-region: "[[United States]]"
-rating: TDI Open Water Scuba Diver
-cavedb: "https://app.cavedb.net/share/a7a7e702-6ac1-46f2-ba38-b83592008300.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "9 m"
-address: "18975, 180th St, Suwannee County, Florida, USA, 32060"
+goes_to_water: "Yes"
+rating: TDI Open Water Scuba Diver
 cave_rating: "OpenWater"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/a7a7e702-6ac1-46f2-ba38-b83592008300.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Peacock Springs - Orange Grove
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Suwannee County
+- **Address:** 18975, 180th St, Suwannee County, Florida, USA, 32060
+- **Latitude:** 30.12728
+- **Longitude:** -83.13068
+- **Altitude:** 9 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Open Water Scuba Diver
+- **Cave rating:** OpenWater
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

@@ -1,20 +1,36 @@
 ---
 title: "Nullabor Cave - e9359e65"
-created: 2023-07-23
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Nullarbor"
+address: "Nullarbor, South Australia, AUS, 5690"
 latitude: -31.26910700000002
 longitude: 130.87142399999993
-suburb: "Nullarbor"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/e9359e65-af00-4517-a381-38a04e08d248.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
 altitude: "69 m"
-address: "Nullarbor, South Australia, AUS, 5690"
+cavedb: "https://app.cavedb.net/share/e9359e65-af00-4517-a381-38a04e08d248.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-23
+updated: 2026-10-13
 ---
 
+# Nullabor Cave - e9359e65
 
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Nullarbor
+- **Address:** Nullarbor, South Australia, AUS, 5690
+- **Latitude:** -31.269107
+- **Longitude:** 130.871424
+- **Altitude:** 69 m

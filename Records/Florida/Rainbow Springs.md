@@ -1,29 +1,59 @@
 ---
 title: "Rainbow Springs"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Marion County"
+address: "19000-19014, SW 83rd Place Rd, Marion County, Florida, USA, 34432"
 latitude: 29.102138999999966
 longitude: -82.43777899999998
-suburb: "Marion County"
-region: "[[United States]]"
-rating: TDI Open Water Scuba Diver
-cavedb: "https://app.cavedb.net/share/b748cd7b-5aac-4aff-956c-ed6287f2ac58.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "9 m"
-address: "19000-19014, SW 83rd Place Rd, Marion County, Florida, USA, 34432"
+goes_to_water: "Yes"
+rating: TDI Open Water Scuba Diver
 cave_rating: "OpenWater"
 highest_cave_rating: "Basic"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/b748cd7b-5aac-4aff-956c-ed6287f2ac58.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Rainbow Springs
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Marion County
+- **Address:** 19000-19014, SW 83rd Place Rd, Marion County, Florida, USA, 34432
+- **Latitude:** 29.102139
+- **Longitude:** -82.437779
+- **Altitude:** 9 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Open Water Scuba Diver
+- **Cave rating:** OpenWater
+- **Highest recorded cave rating:** Basic
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

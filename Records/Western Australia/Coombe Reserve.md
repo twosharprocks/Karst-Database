@@ -1,33 +1,73 @@
 ---
 title: "Coombe Reserve"
-created: 2023-11-19
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
+region: "[[Australia]]"
+sub-region: "[[Western Australia]]"
+suburb: "Perth"
+address: "25, The Coombe, Perth, Western Australia, AUS, 6012"
 latitude: -32.01241199999998
 longitude: 115.77574800000002
-suburb: "Perth"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/02e4b45f-3960-41c7-ab42-4226c993ff07.html"
-catalog-type: "cave"
-sub-region: "[[Western Australia]]"
 altitude: "14 m"
-address: "25, The Coombe, Perth, Western Australia, AUS, 6012"
-source: "Facebook"
 vertical_access: "No"
+goes_to_water: "Yes"
+tidal: "Yes"
+maximum_depth: "22 m"
 tourism_potential: "Medium"
 disabled_access_potential: "Medium"
-goes_to_water: "Yes"
-maximum_depth: "22 m"
-tidal: "Yes"
+source: "Facebook"
+cavedb: "https://app.cavedb.net/share/02e4b45f-3960-41c7-ab42-4226c993ff07.html"
+tags:
+  - caving
+status: seed
+created: 2023-11-19
+updated: 2026-10-13
 ---
 
-# About
+# Coombe Reserve
+
+## Overview
 
 Local wreck trail and cave training area. Cave line and poles installed, along with series of "shallow wrecks" (5-9m) close to shore with other wrecks in deeper water (22m)
 
-# Additional Notes
+## Details
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Western Australia
+- **Suburb:** Perth
+- **Address:** 25, The Coombe, Perth, Western Australia, AUS, 6012
+- **Latitude:** -32.012412
+- **Longitude:** 115.775748
+- **Altitude:** 14 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Tidal:** Yes
+- **Maximum depth:** 22 m
+
+### Amenities
+
+- **Tourism potential:** Medium
+- **Disabled access potential:** Medium
+
+### Sources and verification
+
+- **Source:** Facebook
+
+## Images
+
+- [Coombe Reserve - Coombes](../../Assets/dd04a1aaa10989aa267fe3405ea4874dae2c49bb8ad15d08d593be0003f79356.jpg)
+
+## Notes
 
 (Post by Joseph Bicanic on 19-Nov-2023)
 I’ve set up a new pole trail at The Coombe which, when set up (line installed), mirrors the requirements for CDAA Cave and Advanced Cave Training Dives. This pole trail can also be used for Basic Cave Divers. I’m hoping this gets used and maintained so the poles have any growth removed so as to make is less likely for Divers to cut their hans on the growth.
@@ -49,11 +89,7 @@ Enjoy
 
 Significant detail, videos, positional data and photogrammetry
 
-# Images
-
-- [Coombe Reserve - Coombes](../../Assets/dd04a1aaa10989aa267fe3405ea4874dae2c49bb8ad15d08d593be0003f79356.jpg)
-
-# References
+## References
 
 - [HowieScuba](https://www.howiesscuba.com/the-coombe-reserve.php)
 - [Facebook - Post](https://www.facebook.com/groups/CavernCaveDiversWA/permalink/2290836711306852)

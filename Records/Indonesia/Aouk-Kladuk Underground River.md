@@ -1,30 +1,65 @@
 ---
 title: "Aouk-Kladuk Underground River"
-created: 2023-08-14
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Indonesia]]"
+suburb: "Sorong"
+address: "Sorong, IDN, 23777"
 latitude: -1.0930999999999926
 longitude: 131.79474400000004
-suburb: "Sorong"
-region: "[[Indonesia]]"
-cavedb: "https://app.cavedb.net/share/f6b4b3e9-fe50-4f4f-ae79-a6c2e7354bad.html"
-catalog-type: "cave"
 altitude: "120 m"
-address: "Sorong, IDN, 23777"
-source: "Wondermondo"
 exploration_potential: "High"
-tourism_potential: "Low"
 goes_to_water: "Yes"
+tourism_potential: "Low"
+source: "Wondermondo"
+cavedb: "https://app.cavedb.net/share/f6b4b3e9-fe50-4f4f-ae79-a6c2e7354bad.html"
+tags:
+  - caving
+status: seed
+created: 2023-08-14
+updated: 2026-10-13
 ---
 
-# About
+# Aouk-Kladuk Underground River
+
+## Overview
 
 Largest known underground river in the world
 
-# Additional Notes
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Indonesia
+- **Suburb:** Sorong
+- **Address:** Sorong, IDN, 23777
+- **Latitude:** -1.0931
+- **Longitude:** 131.794744
+- **Altitude:** 120 m
+
+### Cave and exploration data
+
+- **Exploration potential:** High
+- **Goes to water:** Yes
+
+### Amenities
+
+- **Tourism potential:** Low
+
+### Sources and verification
+
+- **Source:** Wondermondo
+
+## Images
+
+- [Aouk-Kladuk Underground River - 4-Kladuk_Ilgen-shaft](../../Assets/40e09ea0514982fd12f67d05e05cfa9732ac7bc9c0ae8d0faa40d61d6ab717bc.jpg)
+- [Aouk-Kladuk Underground River - IT_papua_water3](../../Assets/495e32067e81e5e250b769f0c525112165c0a89c3a262389a2d31efb895c726f.jpg)
+
+## Notes
 
 "Rivers in Ayamaru Plateau often disappear under mountain ridges and reappear on the other side. If these rivers are seen even on satellite images through the thick canopy of the rainforest – these should be fairly large streams that should form enormous caves.
 
@@ -36,11 +71,6 @@ One such river is the 250 km long Aouk River, which in lover reaches is called K
 Page in Italian
 - **DarknessBelow:** https://darknessbelow.co.uk/news-exploring-large-river-caves-in-west-papua/
 
-# Images
-
-- [Aouk-Kladuk Underground River - 4-Kladuk_Ilgen-shaft](../../Assets/40e09ea0514982fd12f67d05e05cfa9732ac7bc9c0ae8d0faa40d61d6ab717bc.jpg)
-- [Aouk-Kladuk Underground River - IT_papua_water3](../../Assets/495e32067e81e5e250b769f0c525112165c0a89c3a262389a2d31efb895c726f.jpg)
-
-# References
+## References
 
 - [Wondermondo](https://www.wondermondo.com/aouk-kladuk-underground-river/)

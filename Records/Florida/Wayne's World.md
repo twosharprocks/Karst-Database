@@ -1,29 +1,59 @@
 ---
 title: "Wayne's World"
-created: 2023-12-11
-updated: 2026-10-29
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Pasco County"
+address: "7284-7330, Stevens Dr, Pasco County, Florida, USA, 34667"
 latitude: 28.36842999999999
 longitude: -82.6945
-suburb: "Pasco County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/4689b059-a246-4d6f-99cd-0f30fb2d5f4f.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "1 m"
-address: "7284-7330, Stevens Dr, Pasco County, Florida, USA, 34667"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/4689b059-a246-4d6f-99cd-0f30fb2d5f4f.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-29
 ---
 
-# Source notes
+# Wayne's World
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Pasco County
+- **Address:** 7284-7330, Stevens Dr, Pasco County, Florida, USA, 34667
+- **Latitude:** 28.36843
+- **Longitude:** -82.6945
+- **Altitude:** 1 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 The Wayne’s World Sink Cave System is a coastal cave system in Hudson, Florida. Located only 3,000 feet east of the Gulf of Mexico, the system is tidally influenced. The cave system contains a mixture of tannic freshwater and saltwater. Tunnels that are springs at high tide become siphons at low tide and vice versa. The system is home to a variety of fauna including cave-adapted crayfish, isopods, and amphipods, anemones, mussels, hydrobiid snails, hydroids, and a species of feather duster worm that is found only in this cave system.
 

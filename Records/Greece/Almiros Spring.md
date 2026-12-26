@@ -1,30 +1,60 @@
 ---
 title: "Almiros Spring"
-created: 2023-07-23
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 35.33321999999998
-longitude: 25.04717000000005
+region: "[[Greece]]"
 state: "Κρήτη"
 suburb: "Γάζι"
-region: "[[Greece]]"
-cavedb: "https://app.cavedb.net/share/d4b8dd48-4460-4089-96d8-08995d6026f6.html"
-catalog-type: "cave"
-altitude: "14 m"
 address: "Βουρεξάκη Ευμ., Γάζι, Κρήτη, GRC, 715 00"
-source: "Google"
-tourism_potential: "Low"
+latitude: 35.33321999999998
+longitude: 25.04717000000005
+altitude: "14 m"
 goes_to_water: "Yes"
+tourism_potential: "Low"
+source: "Google"
+cavedb: "https://app.cavedb.net/share/d4b8dd48-4460-4089-96d8-08995d6026f6.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-23
+updated: 2026-10-13
 ---
 
-# About
+# Almiros Spring
+
+## Overview
 
 Sinkhole leading to cave (see TikTok video)
 
-# Additional Notes
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Greece
+- **State:** Κρήτη
+- **Suburb:** Γάζι
+- **Address:** Βουρεξάκη Ευμ., Γάζι, Κρήτη, GRC, 715 00
+- **Latitude:** 35.33322
+- **Longitude:** 25.04717
+- **Altitude:** 14 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Amenities
+
+- **Tourism potential:** Low
+
+### Sources and verification
+
+- **Source:** Google
+
+## Notes
 
 A short film from Almyros cave exploration near Herakleion, Crete, Greece.
 Members of the team were Nikolas Giannoulakis, V.P., Kostas Kostidis, Markos Digenis, Kountouras Sotiris.
@@ -48,7 +78,7 @@ Water resources come from two areas. The Psiloritis mountains and the surroundin
 Water supply ranges from 3 till 40 cubic meters per second. A small artificial lake is formed around the spring from where a small stream ends up in the sea. It is however, remarkable that at the beginning of spring when the supply is the maximum, water is almost potable.
 From the springs a wide river starts that finishes at the beach Ammoudara, after creating one of the most important wetlands of East Crete. At the wetland of Almyros many birds can be observed all year round, as well as the Theophrastus’ palm tree (Phoenix theophrasti) which only exists in Crete and in an area in the southeast Turkey.
 
-# References
+## References
 
 - [Google](https://goo.gl/maps/idm68P1YrB8CrUZX7)
 - [TikTok](https://www.tiktok.com/@sotiris_kountouras/video/7187481414940577030)

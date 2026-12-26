@@ -1,29 +1,59 @@
 ---
 title: "Beacon Woods - Nexxus"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Pasco County"
+address: "12417, Unnamed Road, Pasco County, Florida, USA, 34667"
 latitude: 28.337519999999984
 longitude: -82.68303800000001
-suburb: "Pasco County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/c0693e8b-f3a8-45b1-a749-c140abf7a8bc.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "10 m"
-address: "12417, Unnamed Road, Pasco County, Florida, USA, 34667"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/c0693e8b-f3a8-45b1-a749-c140abf7a8bc.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Beacon Woods - Nexxus
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Pasco County
+- **Address:** 12417, Unnamed Road, Pasco County, Florida, USA, 34667
+- **Latitude:** 28.33752
+- **Longitude:** -82.683038
+- **Altitude:** 10 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 The Beacon Woods cave system was connected to [Wayne's World](Wayne%27s%20World.md)
 

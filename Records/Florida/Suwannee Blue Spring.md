@@ -1,29 +1,59 @@
 ---
 title: "Suwannee Blue Spring"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Suwannee County"
+address: "157th Ln, Suwannee County, Florida, USA, 32066"
 latitude: 30.081000000000017
 longitude: -83.06900000000002
-suburb: "Suwannee County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/3ab0b94c-e845-4e85-b2ce-41a467e28717.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "4 m"
-address: "157th Ln, Suwannee County, Florida, USA, 32066"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/3ab0b94c-e845-4e85-b2ce-41a467e28717.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Suwannee Blue Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Suwannee County
+- **Address:** 157th Ln, Suwannee County, Florida, USA, 32066
+- **Latitude:** 30.081
+- **Longitude:** -83.069
+- **Altitude:** 4 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

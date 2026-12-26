@@ -1,18 +1,22 @@
 ---
 title: "Arizona"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "region"
+region: "[[United States]]"
 tags:
   - caving
-region: "[[United States]]"
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Sub-regions
+# Arizona
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
+
+- **Region:** United States
+
+## Caves
 
 - [Kartchner Caverns](../Arizona/Kartchner%20Caverns.md)

@@ -1,17 +1,27 @@
 ---
 title: "Ravana's Cave"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Sri Lanka]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Ravana's Cave
 
-# References
+## Details
+
+### Location
+
+- **Region:** Sri Lanka
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## References
 
 - [Sri Lanka](../Regions/Sri%20Lanka.md)

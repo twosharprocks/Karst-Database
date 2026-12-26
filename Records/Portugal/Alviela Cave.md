@@ -1,38 +1,92 @@
 ---
 title: "Alviela Cave"
-created: 2025-09-16
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 39.44565299999999
-longitude: -8.712158000000045
+region: "[[Portugal]]"
 state: "Santarém District"
 suburb: "Alcanena"
-region: "[[Portugal]]"
-rating: TDI Intro to Cave
-cavedb: "https://app.cavedb.net/share/3eef770d-a38e-49c0-8796-85ef962fd52e.html"
-catalog-type: "cave"
-altitude: "76 m"
 address: "CM1442, Alcanena, Santarém District, PRT, 2380"
+latitude: 39.44565299999999
+longitude: -8.712158000000045
+altitude: "76 m"
+vertical_access: "Yes"
+entry_difficulty: "Hard"
+surveyed_length: "2100 m"
+exploration_potential: "High"
+goes_to_water: "Yes"
+rating: TDI Intro to Cave
 cave_rating: "Cave"
 highest_cave_rating: "Advanced"
-vertical_access: "Yes"
-exploration_potential: "High"
-tourism_potential: "Medium"
-disabled_access_potential: "Low"
-goes_to_water: "Yes"
-surveyed_length: "2100 m"
-maximum_depth: "215 m"
+difficulty: "Hard"
 water_type: "Fresh"
 tidal: "No"
+maximum_depth: "215 m"
 temperature: "10–16 °C"
-difficulty: "Hard"
-entry_difficulty: "Hard"
+tourism_potential: "Medium"
+disabled_access_potential: "Low"
+cavedb: "https://app.cavedb.net/share/3eef770d-a38e-49c0-8796-85ef962fd52e.html"
+tags:
+  - caving
+status: seed
+created: 2025-09-16
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Alviela Cave
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Portugal
+- **State:** Santarém District
+- **Suburb:** Alcanena
+- **Address:** CM1442, Alcanena, Santarém District, PRT, 2380
+- **Latitude:** 39.445653
+- **Longitude:** -8.712158
+- **Altitude:** 76 m
+
+### Access and warnings
+
+- **Vertical access:** Yes
+- **Entry difficulty:** Hard
+
+### Cave and exploration data
+
+- **Surveyed length:** 2100 m
+- **Exploration potential:** High
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Intro to Cave
+- **Cave rating:** Cave
+- **Highest recorded cave rating:** Advanced
+- **Difficulty:** Hard
+- **Water type:** Fresh
+- **Tidal:** No
+- **Maximum depth:** 215 m
+- **Temperature:** 10–16 °C
+
+### Amenities
+
+- **Tourism potential:** Medium
+- **Disabled access potential:** Low
+
+## Maps
+
+- [Alviela Cave - alviera-map](../../Assets/4e23ebddd30911501490211ac4fa72ae6207936cc877619f8cf9a115c1456b91.jpg)
+
+## Images
+
+- [Alviela Cave - mapenc](../../Assets/7018f73ae3ee52b4dc2c741163f3b84182eb7fe231c9cc911c14a500d48e041f.jpg)
+- [Alviela Cave - alviera-map](../../Assets/4e23ebddd30911501490211ac4fa72ae6207936cc877619f8cf9a115c1456b91.jpg)
+
+## Notes
 
 Access is difficult – 4m long ladders and ropes required to negotiate through a short (25m) but cumbersome dry cave session to reach the water.
 
@@ -50,16 +104,7 @@ Although the spring is permanent, you can only dive in dry season. It is possibl
 In the rainy season, it is impossible to penetrate the system due to the strong current and flow rate. Access to the water is difficult and time-consuming due to the various drops of 3mts to overcome and a small gallery of 10mts with only 1.3mts of height.
 PNSAC authorization is required. (Luís, R. 2018)
 
-# Maps
-
-- [Alviela Cave - alviera-map](../../Assets/4e23ebddd30911501490211ac4fa72ae6207936cc877619f8cf9a115c1456b91.jpg)
-
-# Images
-
-- [Alviela Cave - mapenc](../../Assets/7018f73ae3ee52b4dc2c741163f3b84182eb7fe231c9cc911c14a500d48e041f.jpg)
-- [Alviela Cave - alviera-map](../../Assets/4e23ebddd30911501490211ac4fa72ae6207936cc877619f8cf9a115c1456b91.jpg)
-
-# References
+## References
 
 - [CaveAtlas.com](http://www.caveatlas.com/systems/system.asp?ID=650&co=PT)
 - [da4c23cf-2d4c-4194-adae-6627a8e7cc14](https://www.youtube.com/watch?v=5y4l9bNTqp0)

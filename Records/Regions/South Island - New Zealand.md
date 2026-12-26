@@ -1,19 +1,23 @@
 ---
 title: "South Island - New Zealand"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "region"
+region: "[[New Zealand]]"
 tags:
   - caving
-region: "[[New Zealand]]"
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Sub-regions
+# South Island - New Zealand
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
+
+- **Region:** New Zealand
+
+## Caves
 
 - [Aurora Cave](../South%20Island%20-%20New%20Zealand/Aurora%20Cave.md)
 - [Blue Creek Resurgence](../South%20Island%20-%20New%20Zealand/Blue%20Creek%20Resurgence.md)

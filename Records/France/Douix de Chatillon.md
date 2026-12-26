@@ -1,31 +1,66 @@
 ---
 title: "Douix de Chatillon"
-created: 2023-12-12
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 47.85982799999999
-longitude: 4.5788499999999885
+region: "[[France]]"
 state: "Bourgogne-Franche-Comté"
 suburb: "Châtillon-sur-Seine"
-region: "[[France]]"
-cavedb: "https://app.cavedb.net/share/f0dc021a-4908-4d38-b6a8-298656df2c2e.html"
-catalog-type: "cave"
-altitude: "228 m"
 address: "Rue de la Douix, Châtillon-sur-Seine, Bourgogne-Franche-Comté, FRA, 21400"
-goes_to_water: "Yes"
+latitude: 47.85982799999999
+longitude: 4.5788499999999885
+altitude: "228 m"
+entry_difficulty: "Easy"
 surveyed_length: "180 m"
-maximum_depth: "17 m"
+goes_to_water: "Yes"
+difficulty: "VeryHard"
 water_type: "Fresh"
 tidal: "No"
+maximum_depth: "17 m"
 temperature: "11–11 °C"
-difficulty: "VeryHard"
-entry_difficulty: "Easy"
+cavedb: "https://app.cavedb.net/share/f0dc021a-4908-4d38-b6a8-298656df2c2e.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-12
+updated: 2026-10-13
 ---
 
-# Images
+# Douix de Chatillon
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** France
+- **State:** Bourgogne-Franche-Comté
+- **Suburb:** Châtillon-sur-Seine
+- **Address:** Rue de la Douix, Châtillon-sur-Seine, Bourgogne-Franche-Comté, FRA, 21400
+- **Latitude:** 47.859828
+- **Longitude:** 4.57885
+- **Altitude:** 228 m
+
+### Access and warnings
+
+- **Entry difficulty:** Easy
+
+### Cave and exploration data
+
+- **Surveyed length:** 180 m
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Difficulty:** VeryHard
+- **Water type:** Fresh
+- **Tidal:** No
+- **Maximum depth:** 17 m
+- **Temperature:** 11–11 °C
+
+## Images
 
 - [Douix de Chatillon - P7120858-2](../../Assets/e370e8551729b475801bb8d3807b147d882e9a0b75d096c348aecaa862421375.jpg)
 - [Douix de Chatillon - P7100190-2](../../Assets/eee6098154b0e45c3dca5deaae27ba7250c9e7d82499cfe3e57edb4da3f38aa0.jpg)

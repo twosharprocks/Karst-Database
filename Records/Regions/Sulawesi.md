@@ -1,20 +1,39 @@
 ---
 title: "Sulawesi"
-created: 2026-06-19
-updated: 2026-12-23
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Indonesia]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/asia/indonesia
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-12-23
 ---
 
-# Sub-regions
+# Sulawesi
+
+## Overview
+
+- [Dry Season](https://www.travelguide-en.org/sulawesi-climate/#): May to October
+- Water temp: 25-28 degrees (comfortable in a wetsuit)
+- Newer caves: Percolation ongoing (reduced vis on return)
+- Highly diverse caves: long/shallow, deep/decompression, sumps
+
+## Details
+
+### Location
+
+- **Region:** Indonesia
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/asia/indonesia>
+
+## Sub-regions
 
 - [Baubau Island](Baubau%20Island.md)
 
-# Caves
+## Caves
 
 - [Air Lawonolita](../Sulawesi/Air%20Lawonolita.md)
 - [Air Mawarama](../Sulawesi/Air%20Mawarama.md)
@@ -91,35 +110,29 @@ catalog-type: "region"
 - [Unnamed - f6c86dfe](../Sulawesi/Unnamed%20-%20f6c86dfe.md)
 - [Wa Ode Angka Cave](../Sulawesi/Wa%20Ode%20Angka%20Cave.md)
 
-# Cave Notes
+## Notes
 
 Sulawesi - Indonesia is listed under [Oceania](Oceania.md) in [Cave Regions](Cave%20Regions.md).
 
-# About
+## Banggai Islands
 
-- [Dry Season](https://www.travelguide-en.org/sulawesi-climate/#): May to October
-- Water temp: 25-28 degrees (comfortable in a wetsuit)
-- Newer caves: Percolation ongoing (reduced vis on return)
-- Highly diverse caves: long/shallow, deep/decompression, sumps
-
-# Banggai Islands
 - [Membanggai Travel](https://www.facebook.com/groups/sulawesitourism/permalink/1149335854146198/)
-- 
 
-# Kolaka (South East Sulawesi)
+## Kolaka (South East Sulawesi)
+
 - [Danau Biru](https://maps.app.goo.gl/kn3CNMFfJMthdch26)
-## Makassar (South Sulawesi)
+### Makassar (South Sulawesi)
 - Lots of cave but heavily influenced by rain
 
-## East Luwu (South Sulawesi)
+### East Luwu (South Sulawesi)
 - [Lake Matano - Google Maps](https://maps.app.goo.gl/ykVcyXDHpg5Xxz7v6)
 
-## Wakatobi National Park (South East Sulawesi)
+### Wakatobi National Park (South East Sulawesi)
 - Wangi Wangi Island 
 	- [Sulawesi Dive Trek](https://www.sulawesidivetrek.com/index.php/cave-diving/cave-exploration/) & Robin Cuesta 
 - Tomea Island 
 	- [Wakatobi Dive Resort](https://maps.app.goo.gl/bcxuuk3Av9CNqMcN9))
-## Buton Island  (South East Sulawesi)
+### Buton Island  (South East Sulawesi)
 Region - [Bau-Bau](https://maps.app.goo.gl/q5gYnAPqkr3jeV4M7) (Capital - South)
 - [Goa Lanto](https://maps.app.goo.gl/CQM4CTBdCpUcwxjS7) - [Robin has already been mapping](https://www.facebook.com/SulawesiDiveTrek/posts/cave-diving-indonesia-mapping-project-goa-lanto-baubautoday-was-supposed-to-be-a/787097386029772/) ("Cave Diving Indonesia" book?)
 Region - Butur (North) 
@@ -127,16 +140,18 @@ Region - Butur (North)
 Region Kapantareh
 - [Danau Langkadea](https://maps.app.goo.gl/83VpK5Fzbk87QHZt5)
 
-## Muna Island
+### Muna Island
 - [Kadena Glamping Dive Resort](https://maps.app.goo.gl/ZioZRpKZppd9k8mw9)
-# Trips
-- [Trip - Sulawesi - 2025 Aug](https://github.com/twosharprocks/digitalgarden/blob/0fb1180950c91c217348506dff0bd6e1e087ea87/content/posts/Trip%20-%20Sulawesi%20-%202025%20Aug.md)
+
+## Trips
+
+- [Trip - Sulawesi - 2025 Aug](https://github.com/twosharprocks/Digital-Garden/blob/6b0b39cb1da247f1ad93cfa31d51cff660427b39/content/posts/Trip%20-%20Sulawesi%20-%202025%20Aug.md)
 ---
 
-# Source notes
+## Source notes
 
 - [Rock and Roll Divers - Facebook](https://www.facebook.com/rocknrolldiver) & [Instagram](https://www.instagram.com/rrdivers/)
 
-# References
+## References
 
 - [Sulawesi Independent Travel Map](https://www.google.com/maps/d/viewer?mid=1mQrdl3_-45V4hTScID__NlBH095Ey3Qi&femb=1&ll=-3.735069015906936%2C122.0860285375&z=7)

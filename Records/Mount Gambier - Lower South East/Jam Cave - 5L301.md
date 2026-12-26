@@ -1,63 +1,112 @@
 ---
 title: "Jam Cave - 5L301"
-created: 2026-04-09
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
-region: "[[South Australia]]"
-rating: CDAA Advanced Cave, TDI Full Cave
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: -37.78198201999999
-longitude: 140.55924157999993
-suburb: "The District Council of Grant"
 aliases:
   - "Jam Cave"
-cavedb: "https://app.cavedb.net/share/17b92fe0-324a-4cfc-92e7-1921f5ecc0ea.html"
-catalog-type: "cave"
-sub-region: "[[Mount Gambier - Lower South East]]"
-altitude: "49 m"
-address: "The District Council of Grant, South Australia, AUS, 5291"
 reference: "L301"
-source: "Forestry SA"
-cave_rating: "Advanced"
-highest_cave_rating: "Advanced"
+region: "[[South Australia]]"
+sub-region: "[[Mount Gambier - Lower South East]]"
+suburb: "The District Council of Grant"
+address: "The District Council of Grant, South Australia, AUS, 5291"
+latitude: -37.78198201999999
+longitude: 140.55924157999993
+altitude: "49 m"
+access_and_warnings: "Forestry"
 vertical_access: "Yes"
 exploration_potential: "VeryHigh"
-tourism_potential: "High"
 goes_to_water: "Yes"
-maximum_depth: "9 m"
+rating: CDAA Advanced Cave, TDI Full Cave
+cave_rating: "Advanced"
+highest_cave_rating: "Advanced"
 water_type: "Fresh"
 tidal: "No"
+maximum_depth: "9 m"
 has_showers: "No"
 has_toilets: "No"
-access_and_warnings: "Forestry"
+tourism_potential: "High"
+source: "Forestry SA"
+cavedb: "https://app.cavedb.net/share/17b92fe0-324a-4cfc-92e7-1921f5ecc0ea.html"
+tags:
+  - caving
+status: seed
+created: 2026-04-09
+updated: 2026-10-13
 ---
 
-# About
+# Jam Cave - 5L301
+
+## Overview
 
 BC visited 04/23: 70 cm hole descending straight down. Need ropes to enter exit, ideally an ascender as it is a hard climb out. Opens in 5m cavern area with big mound in the center that looks like accumulation or someone trying to fill it. Area at the bottom of the pile has fresh water in it.  Digging is hard and there will be a lot of material to remove for any hope of progressing.
 
-## About
+### About
 
 There's more cave in L301, heading back up from the northern pool! Check the 3D model for more detail
 
-# Source notes
+## Details
 
-## Lower South East Cave Reference — Page 590
+### Identification
 
-Tube 1m diameter drops 8m to a chamber 9 x 6 x 1.5m high; pools.
+- **Feature type:** Cave
+- **Aliases:** Jam Cave
+- **Reference:** L301
 
-## Forestry SA
+### Location
 
-L0301, Thin Roof: N, Fence: Y. Dimensions: ?. Features: recently fenced (July '99)
+- **Region:** South Australia
+- **Subregion:** Mount Gambier - Lower South East
+- **Suburb:** The District Council of Grant
+- **Address:** The District Council of Grant, South Australia, AUS, 5291
+- **Latitude:** -37.781982
+- **Longitude:** 140.559242
+- **Altitude:** 49 m
 
-# Images
+### Access and warnings
+
+- **Access notes:** Forestry
+- **Vertical access:** Yes
+
+### Cave and exploration data
+
+- **Exploration potential:** VeryHigh
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** CDAA Advanced Cave, TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+- **Maximum depth:** 9 m
+
+### Amenities
+
+- **Showers:** No
+- **Toilets:** No
+- **Tourism potential:** High
+
+### Sources and verification
+
+- **Source:** Forestry SA
+
+## Images
 
 - [5L301 - Jam Cave - Image 01](../../Assets/53d5cbaa0a30ff773778f46b3cf2aaf52ee86d1b074703d93e878cbf9be87ad8.jpg)
 - [5L301 - Jam Cave - Image 02](../../Assets/3b0b7f92f3b75615eaed3c84e912eca7649e575b8706c96313b81c8938c2b769.jpg)
 
-# References
+## Source notes
+
+### Lower South East Cave Reference — Page 590
+
+Tube 1m diameter drops 8m to a chamber 9 x 6 x 1.5m high; pools.
+
+### Forestry SA
+
+L0301, Thin Roof: N, Fence: Y. Dimensions: ?. Features: recently fenced (July '99)
+
+## References
 
 - [Lower South East Cave Reference (Horne, 1993)](../../Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/Lower%20South%20East%20Cave%20Reference%20%28Horne%2C%201993%29.pdf)
 - [5cba547d-c283-4ab2-9085-f5510016d85a](https://www.youtube.com/watch?v=IZXCYAXs6Bs)

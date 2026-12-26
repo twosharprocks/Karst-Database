@@ -1,25 +1,52 @@
 ---
 title: "Blackberry Bush"
-created: 2023-07-30
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Depression"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Tantanoola"
+address: "31666, Princes Hwy, Tantanoola, South Australia, AUS, 5280"
 latitude: -37.687408000000005
 longitude: 140.48386800000003
-suburb: "Tantanoola"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/0bd82544-6637-49e2-b8cb-13f6aed49714.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
 altitude: "26 m"
-address: "31666, Princes Hwy, Tantanoola, South Australia, AUS, 5280"
 vertical_access: "No"
 exploration_potential: "Low"
 goes_to_water: "No"
+cavedb: "https://app.cavedb.net/share/0bd82544-6637-49e2-b8cb-13f6aed49714.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-30
+updated: 2026-10-13
 ---
 
-# About
+# Blackberry Bush
+
+## Overview
 
 2021-Aug: MW visited on foot. Fallen trees and large blackberry bush, no obvious feature or karst
+
+## Details
+
+### Identification
+
+- **Feature type:** Depression
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Tantanoola
+- **Address:** 31666, Princes Hwy, Tantanoola, South Australia, AUS, 5280
+- **Latitude:** -37.687408
+- **Longitude:** 140.483868
+- **Altitude:** 26 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** Low
+- **Goes to water:** No

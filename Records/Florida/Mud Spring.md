@@ -1,29 +1,59 @@
 ---
 title: "Mud Spring"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Hernando County"
+address: "8111-8101, Marys Fish Camp Rd, Hernando County, Florida, USA, 34607"
 latitude: 28.546351000000016
 longitude: -82.62538799999999
-suburb: "Hernando County"
-region: "[[United States]]"
-rating: TDI Cavern
-cavedb: "https://app.cavedb.net/share/92a7d720-ef7b-422d-8967-ab8f10b1dc5f.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "1 m"
-address: "8111-8101, Marys Fish Camp Rd, Hernando County, Florida, USA, 34607"
+goes_to_water: "Yes"
+rating: TDI Cavern
 cave_rating: "Basic"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/92a7d720-ef7b-422d-8967-ab8f10b1dc5f.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Mud Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Hernando County
+- **Address:** 8111-8101, Marys Fish Camp Rd, Hernando County, Florida, USA, 34607
+- **Latitude:** 28.546351
+- **Longitude:** -82.625388
+- **Altitude:** 1 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Cavern
+- **Cave rating:** Basic
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 31.
 

@@ -1,18 +1,22 @@
 ---
 title: "Vavaʻu"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "region"
+region: "[[Tonga]]"
 tags:
   - caving
-region: "[[Tonga]]"
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Sub-regions
+# Vavaʻu
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
+
+- **Region:** Tonga
+
+## Caves
 
 - [Mariner’s Cave](../Vava%CA%BBu/Mariner%E2%80%99s%20Cave.md)

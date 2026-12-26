@@ -1,29 +1,59 @@
 ---
 title: "Bathtub Spring"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Suwannee County"
+address: "19639, 198th Terrace, Suwannee County, Florida, USA, 32060"
 latitude: 30.091999999999985
 longitude: -83.09820000000002
-suburb: "Suwannee County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/82496d4c-9f30-479c-9239-90f034dde01d.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "9 m"
-address: "19639, 198th Terrace, Suwannee County, Florida, USA, 32060"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/82496d4c-9f30-479c-9239-90f034dde01d.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Bathtub Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Suwannee County
+- **Address:** 19639, 198th Terrace, Suwannee County, Florida, USA, 32060
+- **Latitude:** 30.092
+- **Longitude:** -83.0982
+- **Altitude:** 9 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

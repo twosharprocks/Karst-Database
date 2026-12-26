@@ -1,26 +1,53 @@
 ---
 title: "Bobhill Springs"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Spring Hill"
+address: "Travel Park Dr, Spring Hill, Florida, USA, 34607"
 latitude: 28.434860000000015
 longitude: -82.64141000000001
-suburb: "Spring Hill"
-region: "[[United States]]"
-cavedb: "https://app.cavedb.net/share/360c7a97-c19f-4531-9f0e-943fd9bd51be.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "3 m"
-address: "Travel Park Dr, Spring Hill, Florida, USA, 34607"
 goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/360c7a97-c19f-4531-9f0e-943fd9bd51be.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Bobhill Springs
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Spring Hill
+- **Address:** Travel Park Dr, Spring Hill, Florida, USA, 34607
+- **Latitude:** 28.43486
+- **Longitude:** -82.64141
+- **Altitude:** 3 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 31.
 

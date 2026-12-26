@@ -1,27 +1,31 @@
 ---
-catalog-type: region
 title: Honduras
-created: 2026-06-18
-updated: 2026-06-18
-status: seed
+catalog-type: region
+region:
+sub-region:
+map: https://www.google.com/maps/place/
+smarttraveller: https://www.smartraveller.gov.au/destinations/americas/honduras
 tags:
   - trips
   - expeditions
-region:
-sub-region:
-smarttraveller: https://www.smartraveller.gov.au/destinations/americas/honduras
-map: https://www.google.com/maps/place/
+status: seed
+created: 2026-06-18
+updated: 2026-06-18
 ---
 
-# About
+# Honduras
 
+## Details
 
-# Caves
-- 
-# Trips
-- 
+### Sources and verification
+
+- **Map:** <https://www.google.com/maps/place/>
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/americas/honduras>
+
+## Trips
+
 ---
 
-# References
+## References
 
 - [Freshwater cave exploration - Facebook](https://www.facebook.com/groups/2218647744/posts/10163523585382745/)

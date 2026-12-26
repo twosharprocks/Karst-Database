@@ -1,22 +1,44 @@
 ---
 title: "Vanuatu"
-created: 2026-06-19
-updated: 2026-10-31
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Oceania]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/pacific/vanuatu
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-10-31
 ---
 
-# Sub-regions
+# Vanuatu
+
+## Overview
+
+Vanuatu offers **year-round diving**, but the **dry season** from **October to May** is considered the best time to visit.
+
+[Espiritu Santo](../Vanuatu/Santo.md)
+- [Riri Blue Hole - Google Maps](https://maps.app.goo.gl/dmThApj2N5P4F8CeA)
+- [Millennium Cave - Google Maps](https://maps.app.goo.gl/91wCneMfQwacYiXVA)
+- [Matevulu Blue Hole - Google Maps](https://maps.app.goo.gl/YDqpjwEHRwRHiUR68)
+- [Thar Secret Blue Hole - Google Maps](https://maps.app.goo.gl/QxPRMoVUS5ksnGUHA)
+- [Nanda Blue Hole - Google Maps](https://maps.app.goo.gl/xkymE9tHnCfoAJZd6)
+- [Jackie's Blue Hole - Google Maps](https://maps.app.goo.gl/79pqReuPZPgAMnXH9)
+
+## Details
+
+### Location
+
+- **Region:** Oceania
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/pacific/vanuatu>
+
+## Sub-regions
+
 - [Espiritu Santo](../Vanuatu/Santo.md)
-- 
 
-No records are included in this section of the prepared update.
-
-# Caves
+## Caves
 
 - [Amarirua](../Vanuatu/Amarirua.md)
 - [Amarur](../Vanuatu/Amarur.md)
@@ -72,19 +94,7 @@ No records are included in this section of the prepared update.
 - [Yekavon](../Vanuatu/Yekavon.md)
 - [Yeth Veun](../Vanuatu/Yeth%20Veun.md)
 
-# About
+## References
 
-Vanuatu offers **year-round diving**, but the **dry season** from **October to May** is considered the best time to visit.
-
-[Espiritu Santo](../Vanuatu/Santo.md)
-- [Riri Blue Hole - Google Maps](https://maps.app.goo.gl/dmThApj2N5P4F8CeA)
-- [Millennium Cave - Google Maps](https://maps.app.goo.gl/91wCneMfQwacYiXVA)
-- [Matevulu Blue Hole - Google Maps](https://maps.app.goo.gl/YDqpjwEHRwRHiUR68)
-- [Thar Secret Blue Hole - Google Maps](https://maps.app.goo.gl/QxPRMoVUS5ksnGUHA)
-- [Nanda Blue Hole - Google Maps](https://maps.app.goo.gl/xkymE9tHnCfoAJZd6)
-- [Jackie's Blue Hole - Google Maps](https://maps.app.goo.gl/79pqReuPZPgAMnXH9)
-
-# References
-
-- [Script - Cave Finder - Vanuatu](https://github.com/twosharprocks/digitalgarden/blob/b9982354c51e1a88e467a9d2a3396956f3b9ab37/content/posts/Script%20-%20Cave%20Finder%20-%20Vanuatu.md)
+- [Script - Cave Finder - Vanuatu](https://github.com/twosharprocks/Digital-Garden/blob/6b0b39cb1da247f1ad93cfa31d51cff660427b39/content/posts/Script%20-%20Cave%20Finder%20-%20Vanuatu.md)
 - [I Explored the Islands of Vanuatu – Here’s Why it Should be on Your 2025 Bucket List](https://weareexplorers.co/vanuatu-2025-bucket-list/)

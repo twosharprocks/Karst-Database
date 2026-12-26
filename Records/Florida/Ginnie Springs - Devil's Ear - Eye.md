@@ -1,29 +1,59 @@
 ---
 title: "Ginnie Springs - Devil's Ear - Eye"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Gilchrist County"
+address: "5000, NE 60th Ave, Gilchrist County, Florida, USA, 32643"
 latitude: 29.835090000000037
 longitude: -82.69659000000001
-suburb: "Gilchrist County"
-region: "[[United States]]"
-rating: TDI Open Water Scuba Diver
-cavedb: "https://app.cavedb.net/share/6e40ac95-040a-4306-bd57-c65039910d37.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "7 m"
-address: "5000, NE 60th Ave, Gilchrist County, Florida, USA, 32643"
+goes_to_water: "Yes"
+rating: TDI Open Water Scuba Diver
 cave_rating: "OpenWater"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/6e40ac95-040a-4306-bd57-c65039910d37.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Ginnie Springs - Devil's Ear - Eye
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Gilchrist County
+- **Address:** 5000, NE 60th Ave, Gilchrist County, Florida, USA, 32643
+- **Latitude:** 29.83509
+- **Longitude:** -82.69659
+- **Altitude:** 7 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Open Water Scuba Diver
+- **Cave rating:** OpenWater
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 
@@ -73,6 +103,6 @@ spring is heavily used for swimming and scuba diving and is a hotspot for cave d
 
 facilities are located nearby to the east.
 
-# References
+## References
 
 - [c6750aad-27ae-487f-9a3c-8565d22a6a91](https://www.youtube.com/watch?v=WD7q_9HhFZE)

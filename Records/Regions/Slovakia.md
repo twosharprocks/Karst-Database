@@ -1,24 +1,32 @@
 ---
 title: "Slovakia"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Europe]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/slovakia
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Slovakia
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
+
+- **Region:** Europe
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/europe/slovakia>
+
+## Caves
 
 - [Demanovsky jaskynny system \[cs\]](../Slovakia/Demanovsky%20jaskynny%20system%20%5Bcs%5D.md)
 - [Opal Mine](../Slovakia/Opal%20Mine.md)
 
-# Cave Notes
+## Notes
 
 - [Opal Mine, Presov](https://www.scubadiving.com/scuba-diving-through-slovakias-enchanting-opal-mines)

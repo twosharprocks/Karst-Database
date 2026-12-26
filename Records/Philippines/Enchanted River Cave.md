@@ -1,31 +1,33 @@
 ---
 title: "Enchanted River Cave"
-created: 2024-03-08
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 8.458849999999984
-longitude: 126.354829
+region: "[[Philippines]]"
 state: "Caraga"
 suburb: "Surigao del Sur"
-region: "[[Philippines]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/a7e3569b-0acc-45ff-b513-42fd96650ac6.html"
-catalog-type: "cave"
-altitude: "21 m"
 address: "Unnamed Road, Surigao del Sur, Caraga, PHL"
+latitude: 8.458849999999984
+longitude: 126.354829
+altitude: "21 m"
+vertical_access: "No"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-vertical_access: "No"
-tourism_potential: "High"
-goes_to_water: "Yes"
 water_type: "Salt"
 tidal: "Yes"
+tourism_potential: "High"
+cavedb: "https://app.cavedb.net/share/a7e3569b-0acc-45ff-b513-42fd96650ac6.html"
+tags:
+  - caving
+status: seed
+created: 2024-03-08
+updated: 2026-10-13
 ---
 
-# About
+# Enchanted River Cave
+
+## Overview
 
 [https://filipinocavedivers.com/2015/03/14/hinatuan-enchanted-river-underwater-cave-system-herucs-rapid-source-assessment/](https://filipinocavedivers.com/2015/03/14/hinatuan-enchanted-river-underwater-cave-system-herucs-rapid-source-assessment/)
 
@@ -41,7 +43,43 @@ HERUCS is a contiguous ecosystem joining the underwater cave and the terrestrial
 
 The cave is a siphon and the current will help you on the way in but exiting will be more stenuous and time consuming.
 
-# Images
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Philippines
+- **State:** Caraga
+- **Suburb:** Surigao del Sur
+- **Address:** Unnamed Road, Surigao del Sur, Caraga, PHL
+- **Latitude:** 8.45885
+- **Longitude:** 126.354829
+- **Altitude:** 21 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Salt
+- **Tidal:** Yes
+
+### Amenities
+
+- **Tourism potential:** High
+
+## Images
 
 - [Enchanted River Cave - approach-complex-side-ab](../../Assets/411ff61ab63170c7c48df87a8a691227e1ee41e5b1eba3e67a1b34531e19d4bc.jpg)
 - [Enchanted River Cave - Hinatuan_enchanted_river](../../Assets/900c80a4f4bfddc587602eb5c9e7d7ad0273d160f1c13e5a5beaa704b4f26b79.jpg)
@@ -53,7 +91,7 @@ The cave is a siphon and the current will help you on the way in but exiting wil
 - [Enchanted River Cave - fig-3b](../../Assets/835e28c19abc1e2dcf2b61377703764d2438d31dd787ffa7eb4cac80934a4d70.jpg)
 - [Enchanted River Cave - Image 01](../../Assets/57de47f6faa50cb98245ce8517fbe9a676517fc22c61e863fe6422ea85393d88.webp)
 
-# References
+## References
 
 - [854e2197-be45-4e63-b790-3bf321a79d94](https://www.youtube.com/watch?v=DN1G3c-kOFk)
 - [85ddc13c-c986-48db-88f7-38684938e62e](https://www.youtube.com/watch?v=PrsbcCpRusc)

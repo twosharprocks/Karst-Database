@@ -1,29 +1,59 @@
 ---
 title: "Jewfish Sink"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Pasco County"
+address: "Pasco County, Florida, USA"
 latitude: 28.429332999999986
 longitude: -82.70914500000003
-suburb: "Pasco County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/9974a1d4-4800-42a9-8633-43a4c6f51300.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "0 m"
-address: "Pasco County, Florida, USA"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/9974a1d4-4800-42a9-8633-43a4c6f51300.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Jewfish Sink
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Pasco County
+- **Address:** Pasco County, Florida, USA
+- **Latitude:** 28.429333
+- **Longitude:** -82.709145
+- **Altitude:** 0 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 31.
 

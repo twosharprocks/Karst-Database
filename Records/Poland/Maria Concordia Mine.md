@@ -1,32 +1,73 @@
 ---
 title: "Maria Concordia Mine"
-created: 2023-08-13
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Mine"
-latitude: 50.90198099999998
-longitude: 16.73576700000001
-state: "Lower Silesian Voivodeship"
-suburb: "Wrocław County"
 aliases:
   - "Kopalnia Maria Concordia"
 region: "[[Poland]]"
-rating: TDI Intro to Cave
-cavedb: "https://app.cavedb.net/share/2dafe7a1-f94f-4bf4-80b8-c9e2214d15f4.html"
-catalog-type: "cave"
-altitude: "194 m"
+state: "Lower Silesian Voivodeship"
+suburb: "Wrocław County"
 address: "7-1, Turystyczna, Wrocław County, Lower Silesian Voivodeship, POL, 58"
-source: "Google Maps"
-cave_rating: "Cave"
+latitude: 50.90198099999998
+longitude: 16.73576700000001
+altitude: "194 m"
 vertical_access: "Yes"
 exploration_potential: "Low"
-tourism_potential: "Medium"
 goes_to_water: "Yes"
+rating: TDI Intro to Cave
+cave_rating: "Cave"
+tourism_potential: "Medium"
+source: "Google Maps"
+cavedb: "https://app.cavedb.net/share/2dafe7a1-f94f-4bf4-80b8-c9e2214d15f4.html"
+tags:
+  - caving
+status: seed
+created: 2023-08-13
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Maria Concordia Mine
+
+## Details
+
+### Identification
+
+- **Feature type:** Mine
+- **Aliases:** Kopalnia Maria Concordia
+
+### Location
+
+- **Region:** Poland
+- **State:** Lower Silesian Voivodeship
+- **Suburb:** Wrocław County
+- **Address:** 7-1, Turystyczna, Wrocław County, Lower Silesian Voivodeship, POL, 58
+- **Latitude:** 50.901981
+- **Longitude:** 16.735767
+- **Altitude:** 194 m
+
+### Access and warnings
+
+- **Vertical access:** Yes
+
+### Cave and exploration data
+
+- **Exploration potential:** Low
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Intro to Cave
+- **Cave rating:** Cave
+
+### Amenities
+
+- **Tourism potential:** Medium
+
+### Sources and verification
+
+- **Source:** Google Maps
+
+## Notes
 
 "Maria Concordia, an old, flooded Magnesite mine with its irregular corridors, beautiful magnesite veins and crystal clear water seemed to be the perfect site to conduct the survey. Our goal is to create a complete photogrammetry scan of all 4 corridor levels, along with the 40m deep shaft."
 - **GoogleMaps:** https://goo.gl/maps/egfnCc5R76Zpa9zE9
@@ -37,6 +78,6 @@ goes_to_water: "Yes"
 
 At the moment, we do not have a compressor room, but we help in organizing the filling of the cylinder at a friendly diving center in Wrocław (0.5 h from Sobótka)."
 
-# References
+## References
 
 - [Maria Concordia Project](https://themariaconcordiaproject.com/)

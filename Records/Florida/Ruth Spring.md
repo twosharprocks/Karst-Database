@@ -1,29 +1,59 @@
 ---
 title: "Ruth Spring"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Lafayette County"
+address: "NE Ruth Springs Rd, Lafayette County, Florida, USA, 32066"
 latitude: 29.995769999999993
 longitude: -82.97681
-suburb: "Lafayette County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/70a016ad-7b42-4f58-bd3e-a25260b64051.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "6 m"
-address: "NE Ruth Springs Rd, Lafayette County, Florida, USA, 32066"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/70a016ad-7b42-4f58-bd3e-a25260b64051.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Ruth Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Lafayette County
+- **Address:** NE Ruth Springs Rd, Lafayette County, Florida, USA, 32066
+- **Latitude:** 29.99577
+- **Longitude:** -82.97681
+- **Altitude:** 6 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

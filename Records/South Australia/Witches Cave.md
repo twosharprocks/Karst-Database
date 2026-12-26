@@ -1,45 +1,68 @@
 ---
 title: "Witches Cave"
-created: 2023-02-04
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+reference: "L0253"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Compton"
+address: "Compton, South Australia, AUS, 5291"
 latitude: -37.769199000000015
 longitude: 140.65004599999997
-suburb: "Compton"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/97f8b6c7-10e5-4796-9594-ead7dc4b7060.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
 altitude: "80 m"
-address: "Compton, South Australia, AUS, 5291"
-reference: "L0253"
-source: "Forestry SA"
 vertical_access: "No"
 exploration_potential: "VeryHigh"
+source: "Forestry SA"
+cavedb: "https://app.cavedb.net/share/97f8b6c7-10e5-4796-9594-ead7dc4b7060.html"
+tags:
+  - caving
+status: seed
+created: 2023-02-04
+updated: 2026-10-13
 ---
 
-# About
+# Witches Cave
+
+## Overview
 
 2021March: MW visited on Foot. Large cave entrance with lots of potential - need to return with dry caving gear.
 
-# Source notes
+## Details
 
-## Lower South East Cave Reference — Page 494
+### Identification
 
-Lying to the south-east of nearby 5L254, Witch's Cave (apparently so named because it "looks like a witch's cauldron", according to Kevin Mott!) has not yet been entered or explored. It appears as a sheer-sided sinkhole about 12 metres in diameter and 4m or so deep, with much wire rubbish blocking an apparent undercut area on the northwestern (?) side.
-A strong outblowing wind was observed by the author during a brief visit in October 1984, indicating either the existence of a large underground expanse or a connection with other features which lie nearby.
-Further exploration and mapping is warranted; only a rough sketch is available at this time.
+- **Feature type:** Cave
+- **Reference:** L0253
 
-# Images
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Compton
+- **Address:** Compton, South Australia, AUS, 5291
+- **Latitude:** -37.769199
+- **Longitude:** 140.650046
+- **Altitude:** 80 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** VeryHigh
+
+### Sources and verification
+
+- **Source:** Forestry SA
+
+## Images
 
 - [L0253 - Witches Cave - witches](../../Assets/3c7d8334a38768bc089ad1bcd07580fccfe0fde1a5032610b22963b52c0ab14b.jpg)
 - [L0253 - Witches Cave - witches2](../../Assets/b67fd259a0990d011857c2e41dadc66e91108a0e149a26e08456d7cff2f2f8b0.jpg)
 
 
-## ASF slide images
+### ASF slide images
 
 Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves the catalogue description and links to its source record.
 
@@ -108,6 +131,14 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 
 <!-- ASF slide images: end -->
 
-# References
+## Source notes
+
+### Lower South East Cave Reference — Page 494
+
+Lying to the south-east of nearby 5L254, Witch's Cave (apparently so named because it "looks like a witch's cauldron", according to Kevin Mott!) has not yet been entered or explored. It appears as a sheer-sided sinkhole about 12 metres in diameter and 4m or so deep, with much wire rubbish blocking an apparent undercut area on the northwestern (?) side.
+A strong outblowing wind was observed by the author during a brief visit in October 1984, indicating either the existence of a large underground expanse or a connection with other features which lie nearby.
+Further exploration and mapping is warranted; only a rough sketch is available at this time.
+
+## References
 
 - [Lower South East Cave Reference (Horne, 1993)](../../Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/Lower%20South%20East%20Cave%20Reference%20%28Horne%2C%201993%29.pdf)

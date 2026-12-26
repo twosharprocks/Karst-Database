@@ -1,27 +1,56 @@
 ---
 title: Cypress Sink
-created: 2023-12-11
-updated: 2026-10-29
-status: seed
-tags:
-  - caving
+catalog-type: cave
 feature_type: Cave
-latitude: 30.65138889000002
-longitude: -83.37222222000003
+region: "[[United States]]"
+sub-region: "[[Georgia - United States]]"
 state: Georgia
 suburb: Brooks County
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: https://app.cavedb.net/share/2aee12cc-b4f3-444f-acc9-d720489b6f23.html
-catalog-type: cave
-altitude: 24 m
 address: 609, County Rd 83, Brooks County, Georgia, USA, 31643
-sub-region: "[[Georgia - United States]]"
+latitude: 30.65138889000002
+longitude: -83.37222222000003
+altitude: 24 m
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: https://app.cavedb.net/share/2aee12cc-b4f3-444f-acc9-d720489b6f23.html
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-29
 ---
 
+# Cypress Sink
 
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Georgia - United States
+- **State:** Georgia
+- **Suburb:** Brooks County
+- **Address:** 609, County Rd 83, Brooks County, Georgia, USA, 31643
+- **Latitude:** 30.651389
+- **Longitude:** -83.372222
+- **Altitude:** 24 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No

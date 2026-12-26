@@ -1,19 +1,31 @@
 ---
 title: "Grlja Spring"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Montenegro]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Grlja Spring
+
+## Details
+
+### Location
+
+- **Region:** Montenegro
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 Grlja Spring, 42.5451, 19.9484,
 
-# References
+## References
 
 - [Montenegro](../Regions/Montenegro.md)

@@ -1,23 +1,41 @@
 ---
 title: "Unnamed - f495e23d"
-created: 2024-07-23
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Depression"
+region: "[[Australia]]"
+sub-region: "[[Western Australia]]"
+suburb: "Madura"
+address: "Madura, Western Australia, AUS, 6443"
 latitude: -32.07211799999999
 longitude: 126.52513599999997
-suburb: "Madura"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/f495e23d-da84-4880-bb9d-26f478d7a28f.html"
-catalog-type: "cave"
-sub-region: "[[Western Australia]]"
 altitude: "17 m"
-address: "Madura, Western Australia, AUS, 6443"
+cavedb: "https://app.cavedb.net/share/f495e23d-da84-4880-bb9d-26f478d7a28f.html"
+tags:
+  - caving
+status: seed
+created: 2024-07-23
+updated: 2026-10-13
 ---
 
-# Images
+# Unnamed - f495e23d
+
+## Details
+
+### Identification
+
+- **Feature type:** Depression
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Western Australia
+- **Suburb:** Madura
+- **Address:** Madura, Western Australia, AUS, 6443
+- **Latitude:** -32.072118
+- **Longitude:** 126.525136
+- **Altitude:** 17 m
+
+## Images
 
 - [Unnamed - Image 29](../../Assets/ac70abd55e71956ff56dedaddc904f0cde615b85adecf4f74bf46ec4950600bd.jpg)
 - [Unnamed - Image 26](../../Assets/52b7e58c66c8a59e325ace10d0190f3451442c989f6824aee5c171798cbb3068.jpg)

@@ -1,20 +1,36 @@
 ---
 title: Yucatan
-created: 2026-06-19
-updated: 2026-10-22
-status: seed
-tags:
-  - caving
+catalog-type: region
 region: "[[Mexico]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/americas/mexico
-catalog-type: region
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-10-22
 ---
 
-# Sub-regions
+# Yucatan
 
-No records are included in this section of the prepared update.
+## Overview
 
-# Caves
+- [Mexican Cave Maps ](http://www.mexicancaves.org/maps/?fbclid=IwY2xjawGS4VhleHRuA2FlbQIxMQABHZ4oNZAWyLwJpV0p0CZb2GPudbd-fWd3371aK74woVJXWxg2MNbPbwnTAA_aem_SJHnA5dJsyOUi-RYICCOFw)
+Tulum
+* [Underworld Tulum](https://underworldtulum.com/) - also run [Cave Camp](https://www.cavecamp.com/) 
+* [Hidden Worlds](https://www.dive-caves.com/) - Marissa Eckert
+
+## Details
+
+### Location
+
+- **Region:** Mexico
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/americas/mexico>
+
+## Caves
+
 - [Aerolito de Paraiso](../Yucatan/Aerolito%20de%20Paraiso.md)
 - [Car Wash](../Yucatan/Car%20Wash.md)
 - [Caracol](../Yucatan/Caracol.md)
@@ -83,7 +99,7 @@ No records are included in this section of the prepared update.
 - [Vaca Ha](../Yucatan/Vaca%20Ha.md)
 - [Xunaan Ha](../Yucatan/Xunaan%20Ha.md)
 
-# Cave Notes
+## Notes
 
 - Tulum 
 	- [Cenote Angelita](../Yucatan/Cenote%20Angelita.md)
@@ -92,10 +108,3 @@ No records are included in this section of the prepared update.
 	- Ox Bel Ha 
 	- The Pit
 - Zacaton, Tamaulipas (Super Deep - 339m)
-
-# About
-
-- [Mexican Cave Maps ](http://www.mexicancaves.org/maps/?fbclid=IwY2xjawGS4VhleHRuA2FlbQIxMQABHZ4oNZAWyLwJpV0p0CZb2GPudbd-fWd3371aK74woVJXWxg2MNbPbwnTAA_aem_SJHnA5dJsyOUi-RYICCOFw)
-Tulum
-* [Underworld Tulum](https://underworldtulum.com/) - also run [Cave Camp](https://www.cavecamp.com/) 
-* [Hidden Worlds](https://www.dive-caves.com/) - Marissa Eckert

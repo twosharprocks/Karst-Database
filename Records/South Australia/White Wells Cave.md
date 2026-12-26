@@ -1,31 +1,58 @@
 ---
 title: "White Wells Cave"
-created: 2023-07-23
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Yalata"
+address: "Eyre Hwy, Yalata, South Australia, AUS, 5690"
 latitude: -31.424964999999986
 longitude: 130.99165500000004
-suburb: "Yalata"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/232fe0ac-b4d0-4910-93e2-e588c2a253fa.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
 altitude: "51 m"
-address: "Eyre Hwy, Yalata, South Australia, AUS, 5690"
 vertical_access: "Yes"
 has_showers: "No"
 has_toilets: "No"
+cavedb: "https://app.cavedb.net/share/232fe0ac-b4d0-4910-93e2-e588c2a253fa.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-23
+updated: 2026-10-13
 ---
 
-# About
+# White Wells Cave
+
+## Overview
 
 Checked 2024-07 by MW 
 6m vertical entrance requiring wire ladder
 
-# Images
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Yalata
+- **Address:** Eyre Hwy, Yalata, South Australia, AUS, 5690
+- **Latitude:** -31.424965
+- **Longitude:** 130.991655
+- **Altitude:** 51 m
+
+### Access and warnings
+
+- **Vertical access:** Yes
+
+### Amenities
+
+- **Showers:** No
+- **Toilets:** No
+
+## Images
 
 - [White Wells Cave - Image 01](../../Assets/69de509fb7663fbc8d1ae53357ca0587959b4d8f28234e758712d088bdb68095.jpg)
 - [White Wells Cave - Image 03](../../Assets/830d5751d39163e792a36eb4125e12f4a5d9c59605b30f094610b01e527a16eb.jpg)
@@ -38,7 +65,7 @@ Checked 2024-07 by MW
 - [White Wells Cave - Image 02](../../Assets/5b3a7bde9a4180c40bf53f43bb9f021da06c060a69eca28f2c125e3abcc5c6df.jpg)
 
 
-## ASF slide images
+### ASF slide images
 
 Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves the catalogue description and links to its source record.
 

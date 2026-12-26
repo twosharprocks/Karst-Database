@@ -1,28 +1,62 @@
 ---
 title: "Şesuri Pothole"
-created: 2025-09-16
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 46.49157300000002
-longitude: 22.812319000000002
-state: "Alba County"
-suburb: "Garda de Sus"
 aliases:
   - "Avenul din Șesuri"
   - "Peștera 1 Mai"
 region: "[[Romania]]"
-cavedb: "https://app.cavedb.net/share/28d53d39-0ae9-4c38-9d61-c93d3e3915a2.html"
-catalog-type: "cave"
-altitude: "1138 m"
+state: "Alba County"
+suburb: "Garda de Sus"
 address: "DJ750, Garda de Sus, Alba County, ROU, 517317"
+latitude: 46.49157300000002
+longitude: 22.812319000000002
+altitude: "1138 m"
 vertical_access: "Yes"
 surveyed_length: "3865 m"
+cavedb: "https://app.cavedb.net/share/28d53d39-0ae9-4c38-9d61-c93d3e3915a2.html"
+tags:
+  - caving
+status: seed
+created: 2025-09-16
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Şesuri Pothole
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** Avenul din Șesuri; Peștera 1 Mai
+
+### Location
+
+- **Region:** Romania
+- **State:** Alba County
+- **Suburb:** Garda de Sus
+- **Address:** DJ750, Garda de Sus, Alba County, ROU, 517317
+- **Latitude:** 46.491573
+- **Longitude:** 22.812319
+- **Altitude:** 1138 m
+
+### Access and warnings
+
+- **Vertical access:** Yes
+
+### Cave and exploration data
+
+- **Surveyed length:** 3865 m
+
+## Images
+
+- [Şesuri Pothole - Avenul-din-Sesuri](../../Assets/dfb98ec4425b0ed9259e03d6c9f99c1fcc9b65a36ba52e8d9470e9ae7c573960.jpg)
+- [Şesuri Pothole - Avenul-din-Sesuri2](../../Assets/3899694985f2f378868822900606a893c71e9557ea16781e101a67bd8071541d.jpg)
+- [Şesuri Pothole - Avenul-din-Sesuri - entry](../../Assets/b9c6cd90a3fad56715563c99cff0e6a1fdeb330c3f514580b9174ad660e75ae5.jpg)
+- [Şesuri Pothole - avenul-din-sesuri-profil](../../Assets/5ba23bd8c3e9374a9fdb39b988eaad3c236a59cb60ea48daba78917f72c60950.jpg)
+
+## Notes
 
 It is a complex underground network dug into Middle Triassic limestone, totaling 3865 m of galleries and shafts, achieving a level difference of 219 m.
 
@@ -56,13 +90,6 @@ In March 1978 Liviu Vălenaș and Nicolae Sasu manage to traverse the entire cav
 After 1978, nothing more was discovered in this chasm, but various impostors claimed galleries as having been discovered by them, in reality they were the galleries explored and surveyed by Liviu Vălenaș, Petru Brijan, Nicolae Sasu, Ovidiu Cuc and Eva Györfi in March-April 1978.
 - **Google Maps:** https://maps.app.goo.gl/mhJ3EhThHGCGYV99A
 
-# Images
-
-- [Şesuri Pothole - Avenul-din-Sesuri](../../Assets/dfb98ec4425b0ed9259e03d6c9f99c1fcc9b65a36ba52e8d9470e9ae7c573960.jpg)
-- [Şesuri Pothole - Avenul-din-Sesuri2](../../Assets/3899694985f2f378868822900606a893c71e9557ea16781e101a67bd8071541d.jpg)
-- [Şesuri Pothole - Avenul-din-Sesuri - entry](../../Assets/b9c6cd90a3fad56715563c99cff0e6a1fdeb330c3f514580b9174ad660e75ae5.jpg)
-- [Şesuri Pothole - avenul-din-sesuri-profil](../../Assets/5ba23bd8c3e9374a9fdb39b988eaad3c236a59cb60ea48daba78917f72c60950.jpg)
-
-# References
+## References
 
 - [Wikipedia - Ro](https://ro.wikipedia.org/wiki/Avenul_din_%C8%98esuri)

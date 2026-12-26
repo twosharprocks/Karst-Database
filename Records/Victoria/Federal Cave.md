@@ -1,32 +1,51 @@
 ---
 title: "Federal Cave"
-created: 2023-04-16
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+system_name: "[[Buchan Caves]]"
+region: "[[Australia]]"
+sub-region: "[[Victoria]]"
+suburb: "Buchan"
+address: "Caves Rd, Buchan, Victoria, AUS, 3885"
 latitude: -37.496122458668395
 longitude: 148.16481292247772
-suburb: "Buchan"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/0e7d7972-5d6f-4941-9bc2-e0b15ce2f5df.html"
-catalog-type: "cave"
-sub-region: "[[Victoria]]"
 altitude: "108 m"
-address: "Caves Rd, Buchan, Victoria, AUS, 3885"
-system_name: "[[Buchan Caves]]"
+cavedb: "https://app.cavedb.net/share/0e7d7972-5d6f-4941-9bc2-e0b15ce2f5df.html"
+tags:
+  - caving
+status: seed
+created: 2023-04-16
+updated: 2026-10-13
 ---
 
-# About
+# Federal Cave
+
+## Overview
 
 Tourist Cave - Buchan
 
 Federal Cave in the [Buchan Caves](Buchan%20Caves.md) Reserve was originally developed as a show cave, lit by a power generator. In 1970 mains power was connected to [Fairy Cave](Fairy%20Cave.md) and [Royal Cave](Royal%20Cave.md), but Federal Cave was closed to visitors. For many years, the cave was basically left alone, but now the Friends of [Buchan Caves](Buchan%20Caves.md) are restoring this cave. They have installed a wash-water system along the former tourist path, and used it to clean the formations. They also removed the decaying pre-war electrics and hand-rails. The now offered cave tour has a different style that focuses on interpreting the geology of this most interesting cave.
 
-# Source notes
+## Details
 
-## ASF slide images
+### Identification
+
+- **Feature type:** Cave
+- **System name:** Buchan Caves
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Victoria
+- **Suburb:** Buchan
+- **Address:** Caves Rd, Buchan, Victoria, AUS, 3885
+- **Latitude:** -37.496122
+- **Longitude:** 148.164813
+- **Altitude:** 108 m
+
+## Source notes
+
+### ASF slide images
 
 Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves the catalogue description and links to its source record.
 

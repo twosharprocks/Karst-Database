@@ -1,24 +1,18 @@
 ---
 title: "Réunion Island"
-created: 2026-06-19
-updated: 2026-06-19
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Africa]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/france
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-06-19
 ---
 
-# Sub-regions
+# Réunion Island
 
-No records are included in this section of the prepared update.
-
-# Caves
-
-- [Takamaka Valley Spring](../R%C3%A9union%20Island/Takamaka%20Valley%20Spring.md)
-
-# About
+## Overview
 
 Fly Perth -> Mauritius - Réunion
 - Cheapest flights Jan-Aug
@@ -28,7 +22,21 @@ Fly Perth -> Mauritius - Réunion
 - **Potential:** Search for anchialine pools or submerged karst pockets inland or near coastal freshwater springs.
 - **Best Season:** May to October (dry season).
 
-# Cave Notes
+## Details
+
+### Location
+
+- **Region:** Africa
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/europe/france>
+
+## Caves
+
+- [Takamaka Valley Spring](../R%C3%A9union%20Island/Takamaka%20Valley%20Spring.md)
+
+## Notes
 
 - Source de la Rivière Sainte-Suzanne, -20.9065, 55.6017, Strong resurgence on eastern slopes; spring-fed river emerging from volcanic fissure.  
 - Source Bras Cabot (Salazie Cirque), -21.0003, 55.5376, High-altitude spring at base of basalt cliffs; potentially linked to perched aquifer system.  

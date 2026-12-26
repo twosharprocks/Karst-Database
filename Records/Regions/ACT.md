@@ -1,23 +1,27 @@
 ---
 title: "ACT"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "[[Australia]]"
 tags:
   - caving
-region: "[[Australia]]"
-catalog-type: "region"
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# ACT
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
+
+- **Region:** Australia
+
+## Caves
 
 - [Cotter Caves](../ACT/Cotter%20Caves.md)
 - [Lennox House Cave - Location TBC](../ACT/Lennox%20House%20Cave%20-%20Location%20TBC.md)
 
-# Cave Notes
+## Notes
 
 - Lake Burley Griffin (under Treasury Building)

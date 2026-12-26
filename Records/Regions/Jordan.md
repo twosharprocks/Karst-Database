@@ -1,17 +1,21 @@
 ---
 title: "Jordan"
-created: 2026-06-19
-updated: 2026-06-19
-status: seed
+catalog-type: "region"
 region: "Middle East"
 smarttraveller: https://www.smartraveller.gov.au/destinations/middle-east/jordan
-catalog-type: "region"
+status: seed
+created: 2026-06-19
+updated: 2026-06-19
 ---
 
-# Sub-regions
+# Jordan
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
 
-No records are included in this section of the prepared update.
+- **Region:** Middle East
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/middle-east/jordan>

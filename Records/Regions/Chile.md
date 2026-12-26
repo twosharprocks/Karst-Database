@@ -1,26 +1,30 @@
 ---
 title: "Chile"
-created: 2026-09-11
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "[[South America]]"
 tags:
   - caving
-region: "[[South America]]"
-catalog-type: "region"
+status: seed
+created: 2026-09-11
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Chile
 
-No records are included in this section of the prepared update.
-
-# Caves
-
-- [Roiho system](../Chile/Roiho%20system.md)
-
-# About
+## Overview
 
 Chile is a parent region used to organise cave notes. More specific administrative locations remain in each cave note's metadata.
 
-# References
+## Details
+
+### Location
+
+- **Region:** South America
+
+## Caves
+
+- [Roiho system](../Chile/Roiho%20system.md)
+
+## References
 
 - [Cave Regions](Cave%20Regions.md)

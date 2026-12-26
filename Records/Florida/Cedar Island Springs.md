@@ -1,26 +1,53 @@
 ---
 title: "Cedar Island Springs"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Pasco County"
+address: "6928-6946, Southwind Dr, Pasco County, Florida, USA, 34667"
 latitude: 28.38025700000003
 longitude: -82.70748200000003
-suburb: "Pasco County"
-region: "[[United States]]"
-cavedb: "https://app.cavedb.net/share/5f9f8486-379d-4d07-bb3e-cfed169e85ef.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "0 m"
-address: "6928-6946, Southwind Dr, Pasco County, Florida, USA, 34667"
 goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/5f9f8486-379d-4d07-bb3e-cfed169e85ef.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Cedar Island Springs
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Pasco County
+- **Address:** 6928-6946, Southwind Dr, Pasco County, Florida, USA, 34667
+- **Latitude:** 28.380257
+- **Longitude:** -82.707482
+- **Altitude:** 0 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

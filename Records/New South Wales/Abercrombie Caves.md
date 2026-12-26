@@ -1,39 +1,70 @@
 ---
 title: "Abercrombie Caves"
-created: 2023-06-28
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+system_name: "Abercrombie Caves"
+region: "[[Australia]]"
+sub-region: "[[New South Wales]]"
+suburb: "Abercrombie River"
+address: "King Solomons Temple Trak, Abercrombie River, New South Wales, AUS, 2795"
 latitude: -33.911587999999995
 longitude: 149.35871199999997
-suburb: "Abercrombie River"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/0f23ab73-18cf-4e07-b80e-81ebda340eec.html"
-catalog-type: "cave"
-sub-region: "[[New South Wales]]"
 altitude: "626 m"
-address: "King Solomons Temple Trak, Abercrombie River, New South Wales, AUS, 2795"
-system_name: "Abercrombie Caves"
-source: "National Parks NSW"
-tourism_potential: "Medium"
 goes_to_water: "Yes"
+tourism_potential: "Medium"
+source: "National Parks NSW"
+cavedb: "https://app.cavedb.net/share/0f23ab73-18cf-4e07-b80e-81ebda340eec.html"
+tags:
+  - caving
+status: seed
+created: 2023-06-28
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Abercrombie Caves
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **System name:** Abercrombie Caves
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** New South Wales
+- **Suburb:** Abercrombie River
+- **Address:** King Solomons Temple Trak, Abercrombie River, New South Wales, AUS, 2795
+- **Latitude:** -33.911588
+- **Longitude:** 149.358712
+- **Altitude:** 626 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Amenities
+
+- **Tourism potential:** Medium
+
+### Sources and verification
+
+- **Source:** National Parks NSW
+
+## Notes
 
 You'll begin with a walk over the surface limestone, where you'll enjoy impressive views of the rock formations and karst landscape. You might glimpse some local wildlife, such as wallabies, lizards, scrub wrens and lyre birds. This is a different kind of cave tour – you won't forget Archway Cave's huge entrances, massive formations, colourful twilight zones and picturesque views. It even has a gold miners dance platform, built in 1880.
 
 It's a good idea to wear sturdy shoes and bring a camera. Bring a packed lunch if you're planning a day at Abercrombie Caves. There is no mobile phone reception in this park.
 
-# Source notes
+## Source notes
 
-## ASF slide images
+### ASF slide images
 
 Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves the catalogue description and links to its source record.
 
-### Abercrombie area
+#### Abercrombie area
 
 ![Abercrombie - Abercrombie - ASF JNJ-S-00236 - Steeply inclined marble, Abercrombie Caves, May 1955](../../Assets/a6174e591e3740f098938c33d318c14060e4eef09d18c19534afd38d6dacb5e7.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-00236, Box 45. Catalogue description: Steeply inclined marble, Abercrombie Caves, May 1955. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%2045/JNJ-S-00236.html).*
@@ -173,7 +204,7 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 ![Abercrombie - Abercrombie - ASF JNJ-S-1016-38 - Abercrombie Cavthedral cave - Old pressure passage](../../Assets/6ea7fb8f84f33b34a4963c7aba70b75f558d797eb7d502df9d70af53b9c7d3ae.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-1016-38, Box 1016. Catalogue description: Abercrombie Cavthedral cave - Old pressure passage. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%201016/JNJ-S-1016-38.html).*
 
-### Arch Cave
+#### Arch Cave
 
 ![Abercrombie - Arch Cave - ASF JNJ-S-00240 - Abercrombie Arch Cave North end & phototropism](../../Assets/ea568e99a41f34a9c8070e16ffd548e0d419b3492d5efe5dc9da2368173608f5.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-00240, Box 45. Catalogue description: Abercrombie Arch Cave North end & phototropism. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%2045/JNJ-S-00240.html).*
@@ -235,18 +266,18 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 ![Abercrombie - Arch Cave - ASF JNJ-S-00267 - Abercrombie, Arch Cave, Elongate stals & algae](../../Assets/4104065bef7a98d947d306fab647515683576b8f6eb40f318cfe81f9e7d8df5a.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-00267, Box 45. Catalogue description: Abercrombie, Arch Cave, Elongate stals & algae. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%2045/JNJ-S-00267.html).*
 
-### Bushrangers Cave
+#### Bushrangers Cave
 
 ![Abercrombie - Bushrangers Cave - ASF JNJ-S-00241 - Abercrobie Bushrangers Cave, Jointed wall & phreatic](../../Assets/aaf00385b51c35dffda440a8b630dae8b8d1d0af274bb20cd66476605a2139eb.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-00241, Box 45. Catalogue description: Abercrobie Bushrangers Cave, Jointed wall & phreatic. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%2045/JNJ-S-00241.html).*
 
-### Cathedral Cave
+#### Cathedral Cave
 
 ![Abercrombie - Cathedral Cave - ASF JNJ-S-00243 - Abercrombie Cathedral Cave, entrance series](../../Assets/ad363485ed938a3f43d8fe097865818b10d1e4d0712e5a67d2decfe077ec6f2a.jpg)
 *ASF Joe N. Jennings slide catalogue, JNJ-S-00243, Box 45. Catalogue description: Abercrombie Cathedral Cave, entrance series?. [ASF record](https://st1.asflib.net/MEDIA/ASFJJSlidesCatalogue/Box%2045/JNJ-S-00243.html).*
 
 <!-- ASF slide images: end -->
 
-# References
+## References
 
 - [National Parks NSW](https://www.nationalparks.nsw.gov.au/things-to-do/guided-tours/archway-cave-tour)

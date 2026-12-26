@@ -1,36 +1,88 @@
 ---
 title: "Utopia"
-created: 2023-06-30
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 40.13165315771016
-longitude: 9.669808745384216
+system_name: "Supramonte"
+region: "[[Italy]]"
 state: "Sardegna"
 suburb: "Provincia di Nuoro"
-region: "[[Italy]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/3b0a2857-f589-4dc2-aeb7-d8ded05037c4.html"
-catalog-type: "cave"
-altitude: "10 m"
 address: "Strada Senza Nome, Provincia di Nuoro, Sardegna, ITA, 08040"
-system_name: "Supramonte"
-source: "WikiCave.org"
-cave_rating: "Advanced"
-highest_cave_rating: "Advanced"
+latitude: 40.13165315771016
+longitude: 9.669808745384216
+altitude: "10 m"
 vertical_access: "No"
 exploration_potential: "High"
-tourism_potential: "Low"
 goes_to_water: "Yes"
+rating: TDI Full Cave
+cave_rating: "Advanced"
+highest_cave_rating: "Advanced"
 water_type: "Salt"
 tidal: "Yes"
 has_showers: "No"
 has_toilets: "No"
+tourism_potential: "Low"
+source: "WikiCave.org"
+cavedb: "https://app.cavedb.net/share/3b0a2857-f589-4dc2-aeb7-d8ded05037c4.html"
+tags:
+  - caving
+status: seed
+created: 2023-06-30
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Utopia
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **System name:** Supramonte
+
+### Location
+
+- **Region:** Italy
+- **State:** Sardegna
+- **Suburb:** Provincia di Nuoro
+- **Address:** Strada Senza Nome, Provincia di Nuoro, Sardegna, ITA, 08040
+- **Latitude:** 40.131653
+- **Longitude:** 9.669809
+- **Altitude:** 10 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** High
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Salt
+- **Tidal:** Yes
+
+### Amenities
+
+- **Showers:** No
+- **Toilets:** No
+- **Tourism potential:** Low
+
+### Sources and verification
+
+- **Source:** WikiCave.org
+
+## Images
+
+- [Utopia - utopia_grundriss](../../Assets/09f3193f68ef2ba789dd9d202503ff6f10def387b6f11956bd41f50724d68acb.jpg)
+- [Utopia - utopia](../../Assets/369f352b47c4d7514fd3b2916b95f22ff78287ce9805dcd2665856d3bb342db1.jpg)
+- [Utopia - Utopia_aufriss](../../Assets/a890c44465ab71d738cc11172ecca3920be48c0bc747d2e97b4ad9f4d9738a4d.jpg)
+
+## Notes
 
 Anchor the boat at a point where the cliffs tower 400m over the sea. Follow a rocky, triangular shaft down to 28 meters. The entrance of this giant cave system looks like “the gate to the center of the earth.” Huge halls open up and the path leads parallel to the cliffs until finally the cave leads inland. The glow of the lamps is barely enough to illuminate the sidewalls. This system is not suitable for everyone and should only be visited by experienced cave divers. The dive should be done with mixed gases as air quickly reaches its limits and long decompressions are required.
 
@@ -94,12 +146,6 @@ up to this time 4262m researched and measured and explored down to -102m
 – Thorsten Wälde was able to further explore the cave at over -125m and he was able to lay approx. 200m at this depth. The deep passage ended at about -101m and no continuation of the passage was found. This passage is currently the EOL.
 -2022 More New Passages have been discovered and are currently being surveyed and mapped
 
-# Images
-
-- [Utopia - utopia_grundriss](../../Assets/09f3193f68ef2ba789dd9d202503ff6f10def387b6f11956bd41f50724d68acb.jpg)
-- [Utopia - utopia](../../Assets/369f352b47c4d7514fd3b2916b95f22ff78287ce9805dcd2665856d3bb342db1.jpg)
-- [Utopia - Utopia_aufriss](../../Assets/a890c44465ab71d738cc11172ecca3920be48c0bc747d2e97b4ad9f4d9738a4d.jpg)
-
-# References
+## References
 
 - [Protec Sardinia - Cave](https://protecsardinia.com/utopia/?lang=en)

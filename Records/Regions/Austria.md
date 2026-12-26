@@ -1,27 +1,31 @@
 ---
 title: "Austria"
-created: 2026-09-11
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "[[Europe]]"
 tags:
   - caving
-region: "[[Europe]]"
-catalog-type: "region"
+status: seed
+created: 2026-09-11
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Austria
 
-No records are included in this section of the prepared update.
+## Overview
 
-# Caves
+Austria is a parent region used to organise cave notes. More specific administrative locations remain in each cave note's metadata.
+
+## Details
+
+### Location
+
+- **Region:** Europe
+
+## Caves
 
 - [Schönberg-Höhlensystem](../Austria/Sch%C3%B6nberg-H%C3%B6hlensystem.md)
 - [Steinbrücken Cave](../Austria/Steinbr%C3%BCcken%20Cave.md)
 
-# About
-
-Austria is a parent region used to organise cave notes. More specific administrative locations remain in each cave note's metadata.
-
-# References
+## References
 
 - [Cave Regions](Cave%20Regions.md)

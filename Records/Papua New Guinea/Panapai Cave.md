@@ -1,19 +1,31 @@
 ---
 title: "Panapai Cave"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Papua New Guinea]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Panapai Cave
+
+## Details
+
+### Location
+
+- **Region:** Papua New Guinea
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 - [Panapai Cave](http://www.pngbd.com/photos/scuba-ventures-kavieng/p11986-panapai-cave.html)
 
-# References
+## References
 
 - [Papua New Guinea](../Regions/Papua%20New%20Guinea.md)

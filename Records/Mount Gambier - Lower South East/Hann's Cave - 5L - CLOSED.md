@@ -1,13 +1,20 @@
 ---
 title: Hann's Cave - 5L - CLOSED
-created: 2026-06-18
-updated: 2026-08-30
-status: seed
+catalog-type: "cave"
+region: "[[South Australia]]"
+sub-region: "[[Mount Gambier - Lower South East]]"
 tags:
   - caving
-region: "[[South Australia]]"
-catalog-type: "cave"
-sub-region: "[[Mount Gambier - Lower South East]]"
+status: seed
+created: 2026-06-18
+updated: 2026-08-30
 ---
 
+# Hann's Cave - 5L - CLOSED
 
+## Details
+
+### Location
+
+- **Region:** South Australia
+- **Subregion:** Mount Gambier - Lower South East

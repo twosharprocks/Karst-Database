@@ -1,29 +1,59 @@
 ---
 title: "Spring Creek"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Wakulla County"
+address: "4199-4171, State Hwy 365, Wakulla County, Florida, USA, 32327"
 latitude: 30.08010999999999
 longitude: -84.32951000000003
-suburb: "Wakulla County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/85488269-57ce-4e9c-be3d-e9464661f101.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "1 m"
-address: "4199-4171, State Hwy 365, Wakulla County, Florida, USA, 32327"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/85488269-57ce-4e9c-be3d-e9464661f101.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Spring Creek
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Wakulla County
+- **Address:** 4199-4171, State Hwy 365, Wakulla County, Florida, USA, 32327
+- **Latitude:** 30.08011
+- **Longitude:** -84.32951
+- **Altitude:** 1 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

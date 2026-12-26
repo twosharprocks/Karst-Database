@@ -1,23 +1,44 @@
 ---
 title: "Cueva El Jarrito"
-created: 2025-06-15
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 23.030097
-longitude: -81.553456
-state: "Matanzas"
-suburb: "Matanzas"
 aliases:
   - "Little Jug Cave"
 region: "[[Cuba]]"
-cavedb: "https://app.cavedb.net/share/13e58911-4400-4855-9d0a-09ac3e435e47.html"
-catalog-type: "cave"
-altitude: "45 m"
+state: "Matanzas"
+suburb: "Matanzas"
 address: "Carretera A Las Cuevas, Matanzas, Matanzas, CUB"
+latitude: 23.030097
+longitude: -81.553456
+altitude: "45 m"
 source: "Public"
+cavedb: "https://app.cavedb.net/share/13e58911-4400-4855-9d0a-09ac3e435e47.html"
+tags:
+  - caving
+status: seed
+created: 2025-06-15
+updated: 2026-10-13
 ---
 
+# Cueva El Jarrito
 
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** Little Jug Cave
+
+### Location
+
+- **Region:** Cuba
+- **State:** Matanzas
+- **Suburb:** Matanzas
+- **Address:** Carretera A Las Cuevas, Matanzas, Matanzas, CUB
+- **Latitude:** 23.030097
+- **Longitude:** -81.553456
+- **Altitude:** 45 m
+
+### Sources and verification
+
+- **Source:** Public

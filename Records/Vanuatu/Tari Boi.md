@@ -1,25 +1,51 @@
 ---
 title: "Tari Boi"
-created: 2025-01-04
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: -15.658333333333331
-longitude: 167.0919444444445
+region: "[[Vanuatu]]"
 state: "Sanma Province"
 suburb: "West Malo"
-region: "[[Vanuatu]]"
-cavedb: "https://app.cavedb.net/share/db4d8418-2fd5-4729-b546-95f8ffdeed11.html"
-catalog-type: "cave"
-altitude: "78 m"
 address: "West Malo, Sanma Province, VUT"
-source: "https://en.wikipedia.org/wiki/List_of_longest_cave_by_country"
+latitude: -15.658333333333331
+longitude: 167.0919444444445
+altitude: "78 m"
 surveyed_length: "40 m"
+source: "https://en.wikipedia.org/wiki/List_of_longest_cave_by_country"
+cavedb: "https://app.cavedb.net/share/db4d8418-2fd5-4729-b546-95f8ffdeed11.html"
+tags:
+  - caving
+status: seed
+created: 2025-01-04
+updated: 2026-10-13
 ---
 
-# About
+# Tari Boi
+
+## Overview
 
 Depth : Nonem
 Length : 40m
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Vanuatu
+- **State:** Sanma Province
+- **Suburb:** West Malo
+- **Address:** West Malo, Sanma Province, VUT
+- **Latitude:** -15.658333
+- **Longitude:** 167.091944
+- **Altitude:** 78 m
+
+### Cave and exploration data
+
+- **Surveyed length:** 40 m
+
+### Sources and verification
+
+- **Source:** <https://en.wikipedia.org/wiki/List_of_longest_cave_by_country>

@@ -1,29 +1,59 @@
 ---
 title: "Hospital Hole"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Hernando County"
+address: "5472-5598, Darlene St, Hernando County, Florida, USA, 34607"
 latitude: 28.53057000000001
 longitude: -82.62329999999997
-suburb: "Hernando County"
-region: "[[United States]]"
-rating: TDI Open Water Scuba Diver
-cavedb: "https://app.cavedb.net/share/f7ed5814-d4f7-451d-b12c-61eebca15401.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "1 m"
-address: "5472-5598, Darlene St, Hernando County, Florida, USA, 34607"
+goes_to_water: "Yes"
+rating: TDI Open Water Scuba Diver
 cave_rating: "OpenWater"
 highest_cave_rating: "Basic"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/f7ed5814-d4f7-451d-b12c-61eebca15401.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Hospital Hole
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Hernando County
+- **Address:** 5472-5598, Darlene St, Hernando County, Florida, USA, 34607
+- **Latitude:** 28.53057
+- **Longitude:** -82.6233
+- **Altitude:** 1 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Open Water Scuba Diver
+- **Cave rating:** OpenWater
+- **Highest recorded cave rating:** Basic
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Hospital Hole is a submarine sink located in the Weeki Wachee River.  It is in a
 

@@ -1,35 +1,68 @@
 ---
 title: "Jenolan Caves"
-created: 2023-06-28
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: -33.82048900000001
-longitude: 150.02119700000003
-suburb: "Jenolan"
 aliases:
   - "Fish River Caves"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/c3d229e3-729f-4c43-b8a1-53de9ed9ff30.html"
-catalog-type: "cave"
-sub-region: "[[New South Wales]]"
-altitude: "795 m"
-address: "4654, Jenolan Caves Rd, Jenolan, New South Wales, AUS, 2790"
 system_name: "Jenolan Caves"
-source: "National Parks NSW"
+region: "[[Australia]]"
+sub-region: "[[New South Wales]]"
+suburb: "Jenolan"
+address: "4654, Jenolan Caves Rd, Jenolan, New South Wales, AUS, 2790"
+latitude: -33.82048900000001
+longitude: 150.02119700000003
+altitude: "795 m"
 exploration_potential: "Medium"
-tourism_potential: "Medium"
 goes_to_water: "Yes"
+tourism_potential: "Medium"
+source: "National Parks NSW"
+cavedb: "https://app.cavedb.net/share/c3d229e3-729f-4c43-b8a1-53de9ed9ff30.html"
+tags:
+  - caving
+status: seed
+created: 2023-06-28
+updated: 2026-10-13
 ---
 
-# About
+# Jenolan Caves
+
+## Overview
 
 List of caves in Jenolan System
 - Lucas, River, Chifley, Imperial, Orient, Ribbon, Pool of Cerberus, Jubilee, Temple of Baal, [Nettle Cave](Nettle%20Cave%20-%20Jenolan.md), The Grand Arch, Elder Cave, Aladdin Cave, [Jersey Cave](Jersey%20Cave.md), [Arch Cave](Arch%20Cave.md)
 
-# Additional Notes
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** Fish River Caves
+- **System name:** Jenolan Caves
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** New South Wales
+- **Suburb:** Jenolan
+- **Address:** 4654, Jenolan Caves Rd, Jenolan, New South Wales, AUS, 2790
+- **Latitude:** -33.820489
+- **Longitude:** 150.021197
+- **Altitude:** 795 m
+
+### Cave and exploration data
+
+- **Exploration potential:** Medium
+- **Goes to water:** Yes
+
+### Amenities
+
+- **Tourism potential:** Medium
+
+### Sources and verification
+
+- **Source:** National Parks NSW
+
+## Notes
 
 - **Wikipedia:** https://en.wikipedia.org/wiki/Jenolan_Caves
 
@@ -48,9 +81,9 @@ Repository for [Mammoth Cave](../Western%20Australia/Mammoth%20Cave.md) - survex
 
 - **LizRogers:** https://lizrogersphotography.com/2014/07/diving-jenolan-caves/
 
-# Source notes
+## Source notes
 
-## ASF slide images
+### ASF slide images
 
 Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves the catalogue description and links to its source record.
 
@@ -110,6 +143,6 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 
 <!-- ASF slide images: end -->
 
-# References
+## References
 
 - [National Parks NSW](https://www.nationalparks.nsw.gov.au/things-to-do/guided-tours/jenolan-caves-guided-tours)

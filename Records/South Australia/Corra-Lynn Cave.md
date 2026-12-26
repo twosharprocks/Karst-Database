@@ -1,30 +1,67 @@
 ---
 title: "Corra-Lynn Cave"
-created: 2023-06-23
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
-feature_type: "Cave"
-latitude: -34.71644700000002
-longitude: 137.69094199999995
-suburb: "Curramulka"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/36f5b4ea-b313-467b-8baa-1ef6f92665ac.html"
 catalog-type: "cave"
-sub-region: "[[South Australia]]"
-altitude: "129 m"
-address: "Goldsworthy Rd, Curramulka, South Australia, AUS, 5580"
+feature_type: "Cave"
 reference: "5Y1"
 system_name: "Corra-Lynn"
-source: "ASF"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Curramulka"
+address: "Goldsworthy Rd, Curramulka, South Australia, AUS, 5580"
+latitude: -34.71644700000002
+longitude: 137.69094199999995
+altitude: "129 m"
 vertical_access: "No"
 exploration_potential: "Medium"
-tourism_potential: "High"
 goes_to_water: "No"
+tourism_potential: "High"
+source: "ASF"
+cavedb: "https://app.cavedb.net/share/36f5b4ea-b313-467b-8baa-1ef6f92665ac.html"
+tags:
+  - caving
+status: seed
+created: 2023-06-23
+updated: 2026-10-13
 ---
 
-# Images
+# Corra-Lynn Cave
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Reference:** 5Y1
+- **System name:** Corra-Lynn
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Curramulka
+- **Address:** Goldsworthy Rd, Curramulka, South Australia, AUS, 5580
+- **Latitude:** -34.716447
+- **Longitude:** 137.690942
+- **Altitude:** 129 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** Medium
+- **Goes to water:** No
+
+### Amenities
+
+- **Tourism potential:** High
+
+### Sources and verification
+
+- **Source:** ASF
+
+## Images
 
 - [5Y1 - Corra-Lynn Cave - Image 02](../../Assets/6c01db2947b4d1647c85b6ca4287d25d5cf9f1cec9e8baa45b7598d82ace061b.jpg)
 - [5Y1 - Corra-Lynn Cave - Image 01](../../Assets/6450f307bd595d66a0d804ef4449dec0d75cc11f1f8d392870d688a575209405.jpg)

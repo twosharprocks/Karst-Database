@@ -1,29 +1,59 @@
 ---
 title: "Joe's Sink"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Hernando County"
+address: "11010, State Rte 50, Hernando County, Florida, USA, 34613"
 latitude: 28.531345999999985
 longitude: -82.54381699999999
-suburb: "Hernando County"
-region: "[[United States]]"
-rating: TDI Open Water Scuba Diver
-cavedb: "https://app.cavedb.net/share/7099495b-b3c6-4a1c-b4e4-1b79d2349637.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "7 m"
-address: "11010, State Rte 50, Hernando County, Florida, USA, 34613"
+goes_to_water: "Yes"
+rating: TDI Open Water Scuba Diver
 cave_rating: "OpenWater"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/7099495b-b3c6-4a1c-b4e4-1b79d2349637.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Joe's Sink
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Hernando County
+- **Address:** 11010, State Rte 50, Hernando County, Florida, USA, 34613
+- **Latitude:** 28.531346
+- **Longitude:** -82.543817
+- **Altitude:** 7 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Open Water Scuba Diver
+- **Cave rating:** OpenWater
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Joe's Sink is a series of solution tubes and a small passage in the southeast
 

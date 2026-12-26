@@ -1,29 +1,59 @@
 ---
 title: "Peacock Springs - Peacock I"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Suwannee County"
+address: "18081, 185th Rd, Suwannee County, Florida, USA, 32060"
 latitude: 30.12297000000001
 longitude: -83.13297
-suburb: "Suwannee County"
-region: "[[United States]]"
-rating: TDI Cavern
-cavedb: "https://app.cavedb.net/share/c3330cfd-7b27-40dd-a044-34a9586f7840.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "8 m"
-address: "18081, 185th Rd, Suwannee County, Florida, USA, 32060"
+goes_to_water: "Yes"
+rating: TDI Cavern
 cave_rating: "Basic"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/c3330cfd-7b27-40dd-a044-34a9586f7840.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Peacock Springs - Peacock I
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Suwannee County
+- **Address:** 18081, 185th Rd, Suwannee County, Florida, USA, 32060
+- **Latitude:** 30.12297
+- **Longitude:** -83.13297
+- **Altitude:** 8 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Cavern
+- **Cave rating:** Basic
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

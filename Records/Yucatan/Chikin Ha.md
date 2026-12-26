@@ -1,27 +1,56 @@
 ---
 title: Chikin Ha
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: cave
 feature_type: Cave
-latitude: 20.498050000000035
-longitude: -87.26138000000003
+region: "[[Mexico]]"
+sub-region: "[[Yucatan]]"
 state: Quintana Roo
 suburb: Solidaridad
-region: "[[Mexico]]"
-rating: TDI Open Water Scuba Diver
-cavedb: https://app.cavedb.net/share/e15bc300-b1a4-4a0d-8eea-469d0927efec.html
-catalog-type: cave
-sub-region: "[[Yucatan]]"
-altitude: "10 m"
 address: "Divers parking Access, Solidaridad, Quintana Roo, MEX, 77734"
+latitude: 20.498050000000035
+longitude: -87.26138000000003
+altitude: "10 m"
+goes_to_water: "Yes"
+rating: TDI Open Water Scuba Diver
 cave_rating: "OpenWater"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: https://app.cavedb.net/share/e15bc300-b1a4-4a0d-8eea-469d0927efec.html
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
+# Chikin Ha
 
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Mexico
+- **Subregion:** Yucatan
+- **State:** Quintana Roo
+- **Suburb:** Solidaridad
+- **Address:** Divers parking Access, Solidaridad, Quintana Roo, MEX, 77734
+- **Latitude:** 20.49805
+- **Longitude:** -87.26138
+- **Altitude:** 10 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Open Water Scuba Diver
+- **Cave rating:** OpenWater
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No

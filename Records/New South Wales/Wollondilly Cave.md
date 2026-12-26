@@ -1,36 +1,71 @@
 ---
 title: "Wollondilly Cave"
-created: 2023-06-28
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+system_name: "[[Wombeyan Caves]]"
+region: "[[Australia]]"
+sub-region: "[[New South Wales]]"
+suburb: "Wombeyan Caves"
+address: "Muilwaree Cave Trak, [[Wombeyan Caves]], New South Wales, AUS, 2580"
 latitude: -34.30968899999999
 longitude: 149.96630800000003
-suburb: "Wombeyan Caves"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/b5e15bb5-d467-40a5-9fa9-d054458c0f62.html"
-catalog-type: "cave"
-sub-region: "[[New South Wales]]"
 altitude: "629 m"
-address: "Muilwaree Cave Trak, [[Wombeyan Caves]], New South Wales, AUS, 2580"
-system_name: "[[Wombeyan Caves]]"
-source: "National Parks NSW"
 vertical_access: "No"
 exploration_potential: "Low"
 tourism_potential: "High"
+source: "National Parks NSW"
+cavedb: "https://app.cavedb.net/share/b5e15bb5-d467-40a5-9fa9-d054458c0f62.html"
+tags:
+  - caving
+status: seed
+created: 2023-06-28
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Wollondilly Cave
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **System name:** Wombeyan Caves
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** New South Wales
+- **Suburb:** Wombeyan Caves
+- **Address:** Muilwaree Cave Trak, Wombeyan Caves, New South Wales, AUS, 2580
+- **Latitude:** -34.309689
+- **Longitude:** 149.966308
+- **Altitude:** 629 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** Low
+
+### Amenities
+
+- **Tourism potential:** High
+
+### Sources and verification
+
+- **Source:** National Parks NSW
+
+## Notes
 
 Let yourself be taken into a mystical underworld on a guided tour through Wollondilly Cave. It is the longest and most varied cave in the [Wombeyan Caves](Wombeyan%20Caves.md) network and stretches across an incredible five levels.
 
 The cave walls will come alive before your eyes, sparkling throughout the five major chambers. It’s remarkable to think that the pathways through the cave were created by free-flowing streams and that the cave has been undergoing transformations for millions of years. Don’t forget to use the flash on your camera to capture the fascinating cave formations like stalactites and stalagmites you’ll see along the way
 
-# Source notes
+## Source notes
 
-## ASF slide images
+### ASF slide images
 
 Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves the catalogue description and links to its source record.
 
@@ -117,6 +152,6 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 
 <!-- ASF slide images: end -->
 
-# References
+## References
 
 - [National Parks NSW](https://www.nationalparks.nsw.gov.au/things-to-do/show-caves/wollondilly-cave)

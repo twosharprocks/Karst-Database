@@ -1,42 +1,18 @@
 ---
 title: "Thailand"
-created: 2026-06-19
-updated: 2026-12-23
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Asia]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/asia/thailand
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-12-23
 ---
 
-# Sub-regions
+# Thailand
 
-No records are included in this section of the prepared update.
-
-# Caves
-
-- [2 Caves](../Thailand/2%20Caves.md)
-- [30 Meter Cave](../Thailand/30%20Meter%20Cave.md)
-- [Bat Cave - 89b378de](../Thailand/Bat%20Cave%20-%2089b378de.md)
-- [Boh Yah Mines](../Thailand/Boh%20Yah%20Mines.md)
-- [Khao Sok](../Thailand/Khao%20Sok.md)
-- [Klang Cave](../Thailand/Klang%20Cave.md)
-- [Long Cave](../Thailand/Long%20Cave.md)
-- [Sre Keow](../Thailand/Sre%20Keow.md)
-- [Tham Din Pieng cave](../Thailand/Tham%20Din%20Pieng%20cave.md)
-- [Tham Lum Pho (Approx)](../Thailand/Tham%20Lum%20Pho%20%28Approx%29.md)
-- [Tham Nong Tao](../Thailand/Tham%20Nong%20Tao.md)
-- [Tham Phra Wang Daeng](../Thailand/Tham%20Phra%20Wang%20Daeng.md)
-- [Tham Phusi Kew Cave](../Thailand/Tham%20Phusi%20Kew%20Cave.md)
-- [Tham Pop Kan Mai](../Thailand/Tham%20Pop%20Kan%20Mai.md)
-- [Tham Pung Cave](../Thailand/Tham%20Pung%20Cave.md)
-- [Tham Vian Thian](../Thailand/Tham%20Vian%20Thian.md)
-- [Thep Pratan](../Thailand/Thep%20Pratan.md)
-- [Toh Wang](../Thailand/Toh%20Wang.md)
-- [Unnamed - 02f5f247](../Thailand/Unnamed%20-%2002f5f247.md)
-
-# About
+## Overview
 
 Mikko Passi - [TechDiveAsia](https://techdiveasia.com/)
 - Boh Yai Mine - [Photogrammetry (Facebook)](https://www.facebook.com/watch/?ref=saved&v=1379673419739017)
@@ -58,7 +34,39 @@ Didier Rateau - [Facebook](https://www.facebook.com/didier.rateau.7)
 	- [2026 EXPLO - NE Thailand - Feb 11-15](https://www.facebook.com/groups/caversgroup/permalink/10161722931743639/)
 - [Facebook Video - Tham Patihan (Open Sump)](https://www.facebook.com/100008195562907/videos/558454957267274/)
 
-# Cave Notes
+## Details
+
+### Location
+
+- **Region:** Asia
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/asia/thailand>
+
+## Caves
+
+- [2 Caves](../Thailand/2%20Caves.md)
+- [30 Meter Cave](../Thailand/30%20Meter%20Cave.md)
+- [Bat Cave - 89b378de](../Thailand/Bat%20Cave%20-%2089b378de.md)
+- [Boh Yah Mines](../Thailand/Boh%20Yah%20Mines.md)
+- [Khao Sok](../Thailand/Khao%20Sok.md)
+- [Klang Cave](../Thailand/Klang%20Cave.md)
+- [Long Cave](../Thailand/Long%20Cave.md)
+- [Sre Keow](../Thailand/Sre%20Keow.md)
+- [Tham Din Pieng cave](../Thailand/Tham%20Din%20Pieng%20cave.md)
+- [Tham Lum Pho (Approx)](../Thailand/Tham%20Lum%20Pho%20%28Approx%29.md)
+- [Tham Nong Tao](../Thailand/Tham%20Nong%20Tao.md)
+- [Tham Phra Wang Daeng](../Thailand/Tham%20Phra%20Wang%20Daeng.md)
+- [Tham Phusi Kew Cave](../Thailand/Tham%20Phusi%20Kew%20Cave.md)
+- [Tham Pop Kan Mai](../Thailand/Tham%20Pop%20Kan%20Mai.md)
+- [Tham Pung Cave](../Thailand/Tham%20Pung%20Cave.md)
+- [Tham Vian Thian](../Thailand/Tham%20Vian%20Thian.md)
+- [Thep Pratan](../Thailand/Thep%20Pratan.md)
+- [Toh Wang](../Thailand/Toh%20Wang.md)
+- [Unnamed - 02f5f247](../Thailand/Unnamed%20-%2002f5f247.md)
+
+## Notes
 
 - Nong Khai province
 Pha Taem National Park
@@ -79,10 +87,10 @@ Sakon Nakhon Province (Isan)
 - **Trang Province** – Bordering Malaysia, these areas include deep limestone formations with limited but promising cave exploration potential.
 - **Chiang Mai/Chiang Rai** (Northern Thailand) – Contains dry karst systems, some caves may include sumps, but most exploration is land-based.
 
-# Trips
+## Trips
 
-- [Trip - Thailand - Boh Yai Mines - 2026 Jan](https://github.com/twosharprocks/digitalgarden/blob/0fb1180950c91c217348506dff0bd6e1e087ea87/content/posts/Trip%20-%20Thailand%20-%20Boh%20Yai%20Mines%20-%202026%20Jan.md)
+- [Trip - Thailand - Boh Yai Mines - 2026 Jan](https://github.com/twosharprocks/Digital-Garden/blob/6b0b39cb1da247f1ad93cfa31d51cff660427b39/content/posts/Trip%20-%20Thailand%20-%20Boh%20Yai%20Mines%20-%202026%20Jan.md)
 
-# References
+## References
 
 - [Thailand Digital Nomad Visa Explained with Requirements, Benefits and How to Apply](https://www.thedigitalnomad.asia/inspiration/digital-nomads/thailand-digital-nomad-visa/)

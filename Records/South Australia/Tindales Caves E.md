@@ -1,38 +1,32 @@
 ---
 title: "Tindales Caves E"
-created: 2023-02-04
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: -37.68465723
-longitude: 140.49602311
-suburb: "Tantanoola"
 aliases:
   - "L18"
   - "L018"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/60682d31-d673-407f-aec6-c8491c95efdc.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
-altitude: "48 m"
-address: "Mile Hill Rd, Tantanoola, South Australia, AUS, 5280"
 reference: "L0018"
-source: "Forestry SA"
-vertical_access: "Yes"
-tourism_potential: "Low"
-goes_to_water: "No"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Tantanoola"
+address: "Mile Hill Rd, Tantanoola, South Australia, AUS, 5280"
+latitude: -37.68465723
+longitude: 140.49602311
+altitude: "48 m"
 access_and_warnings: "Forestry"
+vertical_access: "Yes"
+karst_type: "unknown"
 entrance_type: "pothole"
 entrance_count: "Unknown"
-development: "entrance tube leads to long fissure passage with bedding plane flatteners"
-karst_type: "unknown"
 surveyed_length: "180.0 m"
-survey_status: "surveyed"
 vertical_extent: "11.00 m"
-exploration_status: "reasonably explored, some unexplored leads"
+development: "entrance tube leads to long fissure passage with bedding plane flatteners"
+survey_status: "surveyed"
 pitches: "6.0"
+exploration_status: "reasonably explored, some unexplored leads"
+goes_to_water: "No"
+tourism_potential: "Low"
+source: "Forestry SA"
 metadata_sources:
   - "entrance_type: ASF; https://kid.caves.org.au/kid/"
   - "entrance_count: ASF; https://kid.caves.org.au/kid/"
@@ -43,9 +37,17 @@ metadata_sources:
   - "vertical_extent: ASF; https://kid.caves.org.au/kid/"
   - "exploration_status: ASF; https://kid.caves.org.au/kid/"
   - "pitches: ASF; https://kid.caves.org.au/kid/"
+cavedb: "https://app.cavedb.net/share/60682d31-d673-407f-aec6-c8491c95efdc.html"
+tags:
+  - caving
+status: seed
+created: 2023-02-04
+updated: 2026-10-13
 ---
 
-# About
+# Tindales Caves E
+
+## Overview
 
 2021-Aug: MW visited on foot & photographed. Plastic "Danger" tape around substantial steel hatch - no obvious lock, but site definitely well sealed.
 
@@ -55,17 +57,52 @@ metadata_sources:
 
 2023-Aug: MW, NB and BW rechecked lock with more WD-40, managed to get hatch open. MW dropped down solution tube but needed wire rope ladder to reach caev floor (3-4m climbable solution tube followed by 2-3m drop). FIlmed South first to dead-end, filmed North. Significant formations as well as extensive graffiti throughout cave - beautiful cave but not big enough to justify tourism.
 
-# Source notes
+## Details
 
-## Lower South East Cave Reference — Page 58
+### Identification
 
-The entrance to this large (200 metre long?) horizontal cave system is a gated 8 metre deep chimney-like hole about 0.75 metres across near the surface, and the main passage heads off both to the north-west and south-east from the base of this tube (which is considerably narrower). The cave reaches a maximum depth of 13 metres below ground level and is generally around 3 metres high, with a lot of decoration. There is also a lot of old graffiti and considerable damage to many features. This cave was the fifth in a series of five features which Norman B. Tindale (B.Sc.) named "A" through to "E" for identification purposes in May 1931, during a research visit to the Tantanoola Caves system at the nearby "Up and Down Rocks" (where he named the other four features, with "A" naturally being allotted to the main tourist cave). Tindales Cave "E" was found to contain a considerable amount of old (and recent) bone material, and it was apparently "lost" from about 1938 until sometime around the early 1960s, when CEGSA was provided with information from Messrs. Peter Gower and George Brown of Tantanoola via Mr. Fred W. Aslin in July 1965. A CEGSA trip report dated April 1966 by Norman Hocknell mentioned air temper- ature measurements in the cave of around 56 to 57.5 degrees F (wet and dry bulb) while the (dry bulb) external temperature was 55 degrees F. Some 14 wetas (Speleotettix tindalei) were also collected during this trip. A follow-up trip (report dated September 1967) referred to a noticeable increase in vandalism; perhaps the immediate precursing factor to the gating which followed soon afterwards.
+- **Feature type:** Cave
+- **Aliases:** L18; L018
+- **Reference:** L0018
 
-## Forestry SA
+### Location
 
-L0018, Thin Roof: N, Fence: N. Dimensions: ?. Features: Significant decoration N.B.Tindale named caves A to E during research visit to Tant System Already gated : has been vandailse
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Tantanoola
+- **Address:** Mile Hill Rd, Tantanoola, South Australia, AUS, 5280
+- **Latitude:** -37.684657
+- **Longitude:** 140.496023
+- **Altitude:** 48 m
 
-# Images
+### Access and warnings
+
+- **Access notes:** Forestry
+- **Vertical access:** Yes
+
+### Cave and exploration data
+
+- **Karst type:** unknown
+- **Entrance type:** pothole
+- **Entrance count:** Unknown
+- **Surveyed length:** 180.0 m
+- **Vertical extent:** 11.00 m
+- **Development:** entrance tube leads to long fissure passage with bedding plane flatteners
+- **Survey status:** surveyed
+- **Pitches:** 6.0
+- **Exploration status:** reasonably explored, some unexplored leads
+- **Goes to water:** No
+
+### Amenities
+
+- **Tourism potential:** Low
+
+### Sources and verification
+
+- **Source:** Forestry SA
+- **Metadata sources:** entrance\_type: ASF; https://kid.caves.org.au/kid/; entrance\_count: ASF; https://kid.caves.org.au/kid/; development: ASF; https://kid.caves.org.au/kid/; karst\_type: ASF; https://kid.caves.org.au/kid/; surveyed\_length: ASF; https://kid.caves.org.au/kid/; survey\_status: ASF; https://kid.caves.org.au/kid/; vertical\_extent: ASF; https://kid.caves.org.au/kid/; exploration\_status: ASF; https://kid.caves.org.au/kid/; pitches: ASF; https://kid.caves.org.au/kid/
+
+## Images
 
 - [L0018 - Tindales Caves E - Image 07](../../Assets/b0314e81ab91146d76369780000468bb98be27c3ceae0ad667eb503951340b17.jpg)
 - [L0018 - Tindales Caves E - Image 03](../../Assets/1346bdc116e088bb4fdba1f155bce13261b736940c078f05673ae4454e32f377.jpg)
@@ -83,7 +120,17 @@ L0018, Thin Roof: N, Fence: N. Dimensions: ?. Features: Significant decoration N
 - [L0018 - Tindales Caves E - Image 09](../../Assets/5314847263cac51e24ec3bb147019495010b30c515dc84d9ffe1dd3bb4885e3e.jpg)
 - [L0018 - Tindales Caves E - Image 06](../../Assets/0ee91811217eeea3118087d8fbe4d8ebc9d8f9e05abc17d1913a7fd03beb3ffd.jpg)
 
-# References
+## Source notes
+
+### Lower South East Cave Reference — Page 58
+
+The entrance to this large (200 metre long?) horizontal cave system is a gated 8 metre deep chimney-like hole about 0.75 metres across near the surface, and the main passage heads off both to the north-west and south-east from the base of this tube (which is considerably narrower). The cave reaches a maximum depth of 13 metres below ground level and is generally around 3 metres high, with a lot of decoration. There is also a lot of old graffiti and considerable damage to many features. This cave was the fifth in a series of five features which Norman B. Tindale (B.Sc.) named "A" through to "E" for identification purposes in May 1931, during a research visit to the Tantanoola Caves system at the nearby "Up and Down Rocks" (where he named the other four features, with "A" naturally being allotted to the main tourist cave). Tindales Cave "E" was found to contain a considerable amount of old (and recent) bone material, and it was apparently "lost" from about 1938 until sometime around the early 1960s, when CEGSA was provided with information from Messrs. Peter Gower and George Brown of Tantanoola via Mr. Fred W. Aslin in July 1965. A CEGSA trip report dated April 1966 by Norman Hocknell mentioned air temper- ature measurements in the cave of around 56 to 57.5 degrees F (wet and dry bulb) while the (dry bulb) external temperature was 55 degrees F. Some 14 wetas (Speleotettix tindalei) were also collected during this trip. A follow-up trip (report dated September 1967) referred to a noticeable increase in vandalism; perhaps the immediate precursing factor to the gating which followed soon afterwards.
+
+### Forestry SA
+
+L0018, Thin Roof: N, Fence: N. Dimensions: ?. Features: Significant decoration N.B.Tindale named caves A to E during research visit to Tant System Already gated : has been vandailse
+
+## References
 
 - [Lower South East Cave Reference (Horne, 1993)](../../Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/Lower%20South%20East%20Cave%20Reference%20%28Horne%2C%201993%29.pdf)
 - [ASF — Tindales Caves E](https://kid.caves.org.au/kid/)

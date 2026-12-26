@@ -1,30 +1,61 @@
 ---
 title: Minotauro - 61931948
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: cave
 feature_type: Cave
-latitude: 20.481660000000034
-longitude: -87.27114
+region: "[[Mexico]]"
+sub-region: "[[Yucatan]]"
 state: Quintana Roo
 suburb: Solidaridad
-region: "[[Mexico]]"
-rating: TDI Full Cave
-cavedb: https://app.cavedb.net/share/61931948-8471-41ab-9134-71f8db8795f0.html
-catalog-type: cave
-sub-region: "[[Yucatan]]"
-altitude: "7 m"
 address: "Minotauro Office Rd, Solidaridad, Quintana Roo, MEX, 77734"
+latitude: 20.481660000000034
+longitude: -87.27114
+altitude: "7 m"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: https://app.cavedb.net/share/61931948-8471-41ab-9134-71f8db8795f0.html
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Minotauro - 61931948
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Mexico
+- **Subregion:** Yucatan
+- **State:** Quintana Roo
+- **Suburb:** Solidaridad
+- **Address:** Minotauro Office Rd, Solidaridad, Quintana Roo, MEX, 77734
+- **Latitude:** 20.48166
+- **Longitude:** -87.27114
+- **Altitude:** 7 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from www.cavediving.com.
 

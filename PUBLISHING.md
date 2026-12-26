@@ -2,6 +2,12 @@
 
 Karst-Database contains public copies of cave and regional notes maintained in a personal vault. The owner's local publisher checks for updates every 15 minutes, alongside the digital-garden website, and publishes verified changes directly to the main branch. Pull requests remain available when a separate review is wanted.
 
+## Reading a record
+
+The title and overview come first. Details are grouped by identification, location, access, cave and exploration data, diving, amenities and sources. Regional records include subregions and sites. Surveys, maps, images and notes precede the final references. Empty sections are omitted. Missing information does not imply a negative answer. Ratings, reported measurements and conflicting observations keep their original meaning and units.
+
+The YAML properties remain the machine-readable source. The website uses the same section order and preserves links to the public source. Reduced records retain their approved Markdown and receive the shared layout only when displayed on the website.
+
 ## What an update includes
 
 - Eligible cave and regional notes from `1 - Published`, with structured information in frontmatter and references last.

@@ -1,36 +1,75 @@
 ---
 title: "Woolwash Cave"
-created: 2023-02-04
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Sinkhole"
-latitude: -37.89114799999999
-longitude: 140.64078900000004
-suburb: "The District Council of Grant"
 aliases:
   - "Sheep Dip"
   - "Oil Well"
-region: "[[Australia]]"
-rating: CDAA Deep Cavern, TDI Cavern
-cavedb: "https://app.cavedb.net/share/dd808d5c-4558-4356-94b8-bc6c6ab5f28a.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
-altitude: "12 m"
-address: "923, Sisters Rd, The District Council of Grant, South Australia, AUS, 5291"
 reference: "L0048"
-source: "Forestry SA"
-cave_rating: "Basic"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "The District Council of Grant"
+address: "923, Sisters Rd, The District Council of Grant, South Australia, AUS, 5291"
+latitude: -37.89114799999999
+longitude: 140.64078900000004
+altitude: "12 m"
+access_and_warnings: "Scott's"
 vertical_access: "No"
 exploration_potential: "High"
 goes_to_water: "Yes"
-access_and_warnings: "Scott's"
+rating: CDAA Deep Cavern, TDI Cavern
+cave_rating: "Basic"
+source: "Forestry SA"
+cavedb: "https://app.cavedb.net/share/dd808d5c-4558-4356-94b8-bc6c6ab5f28a.html"
+tags:
+  - caving
+status: seed
+created: 2023-02-04
+updated: 2026-10-13
 ---
 
-# Source notes
+# Woolwash Cave
 
-## Lower South East Cave Reference — Page 106
+## Details
+
+### Identification
+
+- **Feature type:** Sinkhole
+- **Aliases:** Sheep Dip; Oil Well
+- **Reference:** L0048
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** The District Council of Grant
+- **Address:** 923, Sisters Rd, The District Council of Grant, South Australia, AUS, 5291
+- **Latitude:** -37.891148
+- **Longitude:** 140.640789
+- **Altitude:** 12 m
+
+### Access and warnings
+
+- **Access notes:** Scott's
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** High
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** CDAA Deep Cavern, TDI Cavern
+- **Cave rating:** Basic
+
+### Sources and verification
+
+- **Source:** Forestry SA
+
+## Source notes
+
+### Lower South East Cave Reference — Page 106
 
 This feature is not exactly the classic "cenote"-style waterfilled sinkhole, but it would fit the term "sinkhole" more accurately than anything else currently in popular caving nomenclature and is somewhat similar to The Sisters (5L43/44) in general form and depth. It is a 45 metre by 25 metre collapse with a degraded area and a shallow depression on its south-western side. The floor slopes to the north-east, where it drops down into a flat, reedy-floored area before reaching the lake which has overhanging walls. The cutting plants are thick and more than 2 metres high, and many stinging nettles lurk in wait for careless divers' fingers!
 A preliminary research/assessment dive by the author and CDAA Research Group Co-Ordinator, Andrew Cox in May 1990 revealed that the underwater extent of the sinkhole was minor; it is only 20 metres deep under the north-eastern wall and has almost no "potential" (except perhaps via some very nasty-looking squeezes between the walls and boulders). The water was not very clear, being a dark greenish-yellow in colour and unable to provide useful light beyond about 10 metres or so. A large rusting bore-pipe apparently a test-bore by the "Alliance Oil" company - was also found down the wall and into the floor in the deepest area.
@@ -40,7 +79,7 @@ Underwater flora and micro-fauna are prolific around the edges of the lake, and 
 Mia also stated that "...stromatolites are found on the north-east wall" and that "the fauna of this site are incredibly diverse and include many species not collected elsewhere" (World Wildlife Fund Project 104 unpub. report by M. Thurgate and Assoc. Prof. Neil Hallam, 1992).
 This sinkhole is therefore obviously not ideally suited to cater for hordes of budding cave divers!
 
-# References
+## References
 
 - [Lower South East Cave Reference (Horne, 1993)](../../Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/Lower%20South%20East%20Cave%20Reference%20%28Horne%2C%201993%29.pdf)
 - [Cave Diving Down Under — 5L-48.gif](https://www.cavediving.net.au/images/articles/maps/5L-48.gif)

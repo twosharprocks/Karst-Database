@@ -1,26 +1,28 @@
 ---
 title: "Shades of Death Cave"
-created: 2024-01-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: -37.40583000000001
-longitude: 148.21114999999998
-suburb: "Murrindal"
 aliases:
   - "M-3"
 region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/f82c12d9-3b8c-4c07-b296-a296d7579023.html"
-catalog-type: "cave"
 sub-region: "[[Victoria]]"
-altitude: "227 m"
+suburb: "Murrindal"
 address: "1465, Gelantipy Rd, Murrindal, Victoria, AUS, 3885"
+latitude: -37.40583000000001
+longitude: 148.21114999999998
+altitude: "227 m"
 tourism_potential: "High"
+cavedb: "https://app.cavedb.net/share/f82c12d9-3b8c-4c07-b296-a296d7579023.html"
+tags:
+  - caving
+status: seed
+created: 2024-01-11
+updated: 2026-10-13
 ---
 
-# About
+# Shades of Death Cave
+
+## Overview
 
 From [https://www.showcaves.com/english/au/showcaves/ShadesOfDeath.html](https://www.showcaves.com/english/au/showcaves/ShadesOfDeath.html)
 
@@ -37,3 +39,24 @@ In 1982, 2 ha of land with the cave on it where purchased by Dennis Rebbechi, th
 Rimstone Cooperative Inc is a sort of code name. It was founded in 1974 by members and friends of the Victorian Speleological Association (VSA). The cavers lost the hut they used for accommodation and were willing to put money into the purchase of a place to stay. Unfortunately, the Victorian Speleological Association was not a legal entity at that time. So they founded Rimstone as a Community Advancement Society registered under the Victorian Cooperative Act 1996. They purchased Homeleigh, a former guesthouse and the original Buchan Pub. The funds raised from accommodation fees are channelled into maintenance and major renovation projects.
 
 Murrindal valley has numerous cave reserves today. The Shades Of Death Cave is located in the Murrindal & Lilly Pilly Cave Reserve. Further south is the [Potholes Cave Reserve](Potholes%20Cave%20Reserve.md), where Graymont Buchan Quarry, a mining operator tried to quarry limestone, another project of the Rimstone. And there is the [Pyramids Cave Reserve](Pyramids%20Cave%20Reserve.md) with the Citadel Rocks.
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** M-3
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Victoria
+- **Suburb:** Murrindal
+- **Address:** 1465, Gelantipy Rd, Murrindal, Victoria, AUS, 3885
+- **Latitude:** -37.40583
+- **Longitude:** 148.21115
+- **Altitude:** 227 m
+
+### Amenities
+
+- **Tourism potential:** High

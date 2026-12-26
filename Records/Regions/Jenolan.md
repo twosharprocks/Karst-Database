@@ -1,21 +1,27 @@
 ---
-catalog-type: region
 title: Jenolan
-created: 2026-06-18
-updated: 2026-06-18
-status: seed
+catalog-type: region
+region:
+map: https://www.google.com/maps/place/
 tags:
   - caving
   - trips
   - expeditions
-region:
-map: https://www.google.com/maps/place/
+status: seed
+created: 2026-06-18
+updated: 2026-06-18
 ---
 
-# About
+# Jenolan
 
+## Details
 
-# Caves
+### Sources and verification
+
+- **Map:** <https://www.google.com/maps/place/>
+
+## Caves
+
 [Barralong Cave](https://www.cavediving.net.au/index.php/siteinfo/?site=57)
 [Blue Lake](https://www.cavediving.net.au/index.php/siteinfo/?site=94)
 [Cerberus Junction](https://www.cavediving.net.au/index.php/siteinfo/?site=97)
@@ -29,6 +35,7 @@ map: https://www.google.com/maps/place/
 [Slug Lake](https://www.cavediving.net.au/index.php/siteinfo/?site=98)
 [Spider Cave](https://www.cavediving.net.au/index.php/siteinfo/?site=89) - 2J-174
 [Styx River Spring](https://www.cavediving.net.au/index.php/siteinfo/?site=90) - 2J-163
-# Trips
-- 
+
+## Trips
+
 ---

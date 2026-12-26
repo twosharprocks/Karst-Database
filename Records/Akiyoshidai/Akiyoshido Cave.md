@@ -1,17 +1,30 @@
 ---
 title: "Akiyoshido Cave"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Japan]]"
 sub-region: "[[Akiyoshidai]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Akiyoshido Cave
+
+## Details
+
+### Location
+
+- **Region:** Japan
+- **Subregion:** Akiyoshidai
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 More than 400 limestone caves have been identified in Akiyoshidai, including Akiyoshido Cave , one of Japan's three largest limestone caves and a designated special natural monument.
 
@@ -23,6 +36,6 @@ Underwater surveys of Higashidai, particularly those concerning Akiyoshido Cave,
 
 2) Akiyoshidai Science Museum, "The Cutting Edge of Akiyoshido Cave Research," 2017, https://karusuto.com/wp-content/uploads/2017/12/event_20171212.pdf
 
-# References
+## References
 
 - [Akiyoshidai](../Regions/Akiyoshidai.md)

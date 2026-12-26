@@ -1,29 +1,59 @@
 ---
 title: "Vortex Spring"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Holmes County"
+address: "1518, Vortex Springs Ln, Holmes County, Florida, USA, 32455"
 latitude: 30.770449999999983
 longitude: -85.94844999999998
-suburb: "Holmes County"
-region: "[[United States]]"
-rating: TDI Open Water Scuba Diver
-cavedb: "https://app.cavedb.net/share/1d0e3514-65bf-4d7e-ac9d-ad3d6d7b8d3b.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "20 m"
-address: "1518, Vortex Springs Ln, Holmes County, Florida, USA, 32455"
+goes_to_water: "Yes"
+rating: TDI Open Water Scuba Diver
 cave_rating: "OpenWater"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/1d0e3514-65bf-4d7e-ac9d-ad3d6d7b8d3b.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Vortex Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Holmes County
+- **Address:** 1518, Vortex Springs Ln, Holmes County, Florida, USA, 32455
+- **Latitude:** 30.77045
+- **Longitude:** -85.94845
+- **Altitude:** 20 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Open Water Scuba Diver
+- **Cave rating:** OpenWater
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

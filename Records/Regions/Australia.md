@@ -1,15 +1,27 @@
 ---
 title: "Australia"
-created: 2026-09-11
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "[[Oceania]]"
 tags:
   - caving
-region: "[[Oceania]]"
-catalog-type: "region"
+status: seed
+created: 2026-09-11
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Australia
+
+## Overview
+
+Australia is a parent region used to organise cave notes. More specific administrative locations remain in each cave note's metadata.
+
+## Details
+
+### Location
+
+- **Region:** Oceania
+
+## Sub-regions
 
 - [ACT](ACT.md)
 - [Christmas Island](Christmas%20Island.md)
@@ -21,7 +33,7 @@ catalog-type: "region"
 - [Victoria](Victoria.md)
 - [Western Australia](Western%20Australia.md)
 
-# Caves
+## Caves
 
 - [Belfry Cave - Location TBC](../Australia/Belfry%20Cave%20-%20Location%20TBC.md)
 - [Bushrangers Cave - Location TBC](../Australia/Bushrangers%20Cave%20-%20Location%20TBC.md)
@@ -29,10 +41,6 @@ catalog-type: "region"
 - [Labertouche Cave - Entrance 2](../Australia/Labertouche%20Cave%20-%20Entrance%202.md)
 - [Moorba Cave](../Australia/Moorba%20Cave.md)
 
-# About
-
-Australia is a parent region used to organise cave notes. More specific administrative locations remain in each cave note's metadata.
-
-# References
+## References
 
 - [Cave Regions](Cave%20Regions.md)

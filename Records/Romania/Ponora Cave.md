@@ -1,19 +1,31 @@
 ---
 title: "Ponora Cave"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Romania]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Ponora Cave
+
+## Details
+
+### Location
+
+- **Region:** Romania
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 [Ponora Cave](https://www.facebook.com/groups/caversgroup/posts/10161500910203639/) - Transylvania Royal Forest
 
-# References
+## References
 
 - [Romania](../Regions/Romania.md)

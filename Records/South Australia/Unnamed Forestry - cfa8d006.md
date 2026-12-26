@@ -1,26 +1,52 @@
 ---
 title: "Unnamed Forestry - cfa8d006"
-created: 2023-07-31
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Tantanoola"
+address: "Logging Trak, Tantanoola, South Australia, AUS, 5280"
 latitude: -37.64595
 longitude: 140.47190999999998
-suburb: "Tantanoola"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/cfa8d006-baeb-4f0a-9bd4-4051fc5a6b0f.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
 altitude: "63 m"
-address: "Logging Trak, Tantanoola, South Australia, AUS, 5280"
-source: "Forestry"
 exploration_potential: "Medium"
+source: "Forestry"
+cavedb: "https://app.cavedb.net/share/cfa8d006-baeb-4f0a-9bd4-4051fc5a6b0f.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-31
+updated: 2026-10-13
 ---
 
-# Source notes
+# Unnamed Forestry - cfa8d006
 
-## Forestry
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Tantanoola
+- **Address:** Logging Trak, Tantanoola, South Australia, AUS, 5280
+- **Latitude:** -37.64595
+- **Longitude:** 140.47191
+- **Altitude:** 63 m
+
+### Cave and exploration data
+
+- **Exploration potential:** Medium
+
+### Sources and verification
+
+- **Source:** Forestry
+
+## Source notes
+
+### Forestry
 
 Thin Roof: ?, Fence: ?. Dimensions: ?. Features: Small cave opening surrounded by regen.

@@ -1,29 +1,59 @@
 ---
 title: "Ginnie Springs - Ginnie Spring"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Gilchrist County"
+address: "5000, NE 60th Ave, Gilchrist County, Florida, USA, 32643"
 latitude: 29.836149999999975
 longitude: -82.70017000000001
-suburb: "Gilchrist County"
-region: "[[United States]]"
-rating: TDI Open Water Scuba Diver
-cavedb: "https://app.cavedb.net/share/ea056d0d-65ff-4e96-a710-842cb7d66d08.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "7 m"
-address: "5000, NE 60th Ave, Gilchrist County, Florida, USA, 32643"
+goes_to_water: "Yes"
+rating: TDI Open Water Scuba Diver
 cave_rating: "OpenWater"
 highest_cave_rating: "Basic"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/ea056d0d-65ff-4e96-a710-842cb7d66d08.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Ginnie Springs - Ginnie Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Gilchrist County
+- **Address:** 5000, NE 60th Ave, Gilchrist County, Florida, USA, 32643
+- **Latitude:** 29.83615
+- **Longitude:** -82.70017
+- **Altitude:** 7 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Open Water Scuba Diver
+- **Cave rating:** OpenWater
+- **Highest recorded cave rating:** Basic
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

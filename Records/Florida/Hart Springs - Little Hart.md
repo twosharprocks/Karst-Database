@@ -1,29 +1,59 @@
 ---
 title: "Hart Springs - Little Hart"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Gilchrist County"
+address: "4321, SW 90th Ave, Gilchrist County, Florida, USA, 32619"
 latitude: 29.67574000000002
 longitude: -82.95170000000002
-suburb: "Gilchrist County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/c021c8ec-a277-4352-a5cc-c7bee1a4a2b5.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "3 m"
-address: "4321, SW 90th Ave, Gilchrist County, Florida, USA, 32619"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/c021c8ec-a277-4352-a5cc-c7bee1a4a2b5.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Hart Springs - Little Hart
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Gilchrist County
+- **Address:** 4321, SW 90th Ave, Gilchrist County, Florida, USA, 32619
+- **Latitude:** 29.67574
+- **Longitude:** -82.9517
+- **Altitude:** 3 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

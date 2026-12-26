@@ -1,19 +1,27 @@
 ---
 title: Moluccas
-created: 2026-06-19
-updated: 2026-06-19
-status: seed
-tags:
-  - caving
+catalog-type: region
 region: "[[Indonesia]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/asia/indonesia
-catalog-type: region
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-06-19
 ---
 
-# Caves
+# Moluccas
 
-No records are included in this section of the prepared update.
+## Details
 
-# References
+### Location
+
+- **Region:** Indonesia
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/asia/indonesia>
+
+## References
 
 - [Source](https://en.wikipedia.org/wiki/Maluku_Islands)

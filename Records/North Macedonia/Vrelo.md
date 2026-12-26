@@ -1,30 +1,70 @@
 ---
 title: "Vrelo"
-created: 2025-09-16
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 41.938101
-longitude: 21.304625
+region: "[[North Macedonia]]"
 state: "Greater Skopje"
 suburb: "Saraj"
-region: "[[North Macedonia]]"
-cavedb: "https://app.cavedb.net/share/84b13d26-c158-4828-a487-c59203adeaca.html"
-catalog-type: "cave"
-altitude: "365 m"
 address: "Rrugë Pa Emër, Saraj, Greater Skopje, MKD"
+latitude: 41.938101
+longitude: 21.304625
+altitude: "365 m"
 vertical_access: "No"
+entry_type: "Boat"
 goes_to_water: "Yes"
-minimum_depth: "5 m"
-maximum_depth: "242 m"
 water_type: "Fresh"
 tidal: "No"
-entry_type: "Boat"
+minimum_depth: "5 m"
+maximum_depth: "242 m"
+cavedb: "https://app.cavedb.net/share/84b13d26-c158-4828-a487-c59203adeaca.html"
+tags:
+  - caving
+status: seed
+created: 2025-09-16
+updated: 2026-10-13
 ---
 
-# Notes
+# Vrelo
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** North Macedonia
+- **State:** Greater Skopje
+- **Suburb:** Saraj
+- **Address:** Rrugë Pa Emër, Saraj, Greater Skopje, MKD
+- **Latitude:** 41.938101
+- **Longitude:** 21.304625
+- **Altitude:** 365 m
+
+### Access and warnings
+
+- **Vertical access:** No
+- **Entry type:** Boat
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Water type:** Fresh
+- **Tidal:** No
+- **Minimum depth:** 5 m
+- **Maximum depth:** 242 m
+
+## Images
+
+- [Vrelo - vrleo - cave](../../Assets/9d07b95084c6071a06b2982f30f1f23dbc0c8f9c4d49bc1a8a9ab2947f35b040.jpg)
+
+- [North Macedonia](../Regions/North%20Macedonia.md)
+
+## Notes
 
 - **Vrelo Cave**, Matka Canyon: This is perhaps the most famous cave in the country and where cave diving becomes especially relevant.
 
@@ -35,13 +75,7 @@ entry_type: "Boat"
 
 - [Vrelo Cave](https://cavevrelo.com/)
 
-# Images
-
-- [Vrelo - vrleo - cave](../../Assets/9d07b95084c6071a06b2982f30f1f23dbc0c8f9c4d49bc1a8a9ab2947f35b040.jpg)
-
-- [North Macedonia](../Regions/North%20Macedonia.md)
-
-# References
+## References
 
 - [Facebook Reel](https://www.facebook.com/reel/805241012159826)
 - [Club Vrelo](https://matka-vrelo.com.mk/)

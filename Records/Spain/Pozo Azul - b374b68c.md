@@ -1,31 +1,76 @@
 ---
 title: "Pozo Azul - b374b68c"
-created: 2023-06-29
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 42.73577105311938
-longitude: -3.7959855794906616
+system_name: "[[Pozo Azul]]"
+region: "[[Spain]]"
 state: "Castile and León"
 suburb: "Burgos"
-region: "[[Spain]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/b374b68c-2763-442b-aae9-ccbf938d812a.html"
-catalog-type: "cave"
-altitude: "710 m"
 address: "5, Vía Sin Nombre, Burgos, Castile and León, ESP, 09143"
-system_name: "[[Pozo Azul]]"
-source: "Cave Atlas"
-cave_rating: "Advanced"
+latitude: 42.73577105311938
+longitude: -3.7959855794906616
+altitude: "710 m"
+access_and_warnings: "Major expeditions coordinated by Jason Mallison"
 vertical_access: "No"
 exploration_potential: "High"
 goes_to_water: "Yes"
-access_and_warnings: "Major expeditions coordinated by Jason Mallison"
+rating: TDI Full Cave
+cave_rating: "Advanced"
+source: "Cave Atlas"
+cavedb: "https://app.cavedb.net/share/b374b68c-2763-442b-aae9-ccbf938d812a.html"
+tags:
+  - caving
+status: seed
+created: 2023-06-29
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Pozo Azul - b374b68c
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **System name:** Pozo Azul
+
+### Location
+
+- **Region:** Spain
+- **State:** Castile and León
+- **Suburb:** Burgos
+- **Address:** 5, Vía Sin Nombre, Burgos, Castile and León, ESP, 09143
+- **Latitude:** 42.735771
+- **Longitude:** -3.795986
+- **Altitude:** 710 m
+
+### Access and warnings
+
+- **Access notes:** Major expeditions coordinated by Jason Mallison
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** High
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+
+### Sources and verification
+
+- **Source:** Cave Atlas
+
+## Images
+
+- [Pozo Azul - pozo2014-whole](../../Assets/32ef045bfbe9ead63e6d7d323f2cb19ed3a4214f8bdc315e3e47c23dd5eb5376.png)
+- [Pozo Azul - 6C2W1azD1rBs8i715pX3pAHYgtGre4FqTwRNss7iwxg8C2HncV22jaE](../../Assets/9a3fb94af56a0ceb9d0b395ed29f8219cd0a96307292a7e46afc030c141e772e.jpg)
+- [Pozo Azul - Image 01](../../Assets/cddcb6ed2efe5545d7542517f71ffff2488413409cf4c33d95b7936088ffeab6.jpg)
+- [Pozo Azul - 6C2W1azD1rBs8i715pX3pAHYgtGre4FqTwRNss7oKtSvgnvxT4PhSZc](../../Assets/fe653ac1e5fa9859df37a5dcd21b2a74820d96eaf70fd2c4a1bd81f4fec41991.jpg)
+
+## Notes
 
 [Pozo Azul](Pozo%20Azul.md) is considered by many to be the best cave in Europe in which to train, and in fact it is very popular amongst the Spanish cave instructors. The entrance is a welcoming clear blue basin, 150m (flat) from the car park in the little village of Covenera, North of Burgos. The first and second sumps are separated by a beautiful 300m long dry section, although most of this can be done in the water, leaving only some 30 or so meters of more challenging terrain between the sumps.
 
@@ -119,13 +164,6 @@ For the expedition leader Jason Mallinson, who spend around 2 weeks under earth,
 Pictures: Peter Goossens
 Text: Jolanda Spronck
 
-# Images
-
-- [Pozo Azul - pozo2014-whole](../../Assets/32ef045bfbe9ead63e6d7d323f2cb19ed3a4214f8bdc315e3e47c23dd5eb5376.png)
-- [Pozo Azul - 6C2W1azD1rBs8i715pX3pAHYgtGre4FqTwRNss7iwxg8C2HncV22jaE](../../Assets/9a3fb94af56a0ceb9d0b395ed29f8219cd0a96307292a7e46afc030c141e772e.jpg)
-- [Pozo Azul - Image 01](../../Assets/cddcb6ed2efe5545d7542517f71ffff2488413409cf4c33d95b7936088ffeab6.jpg)
-- [Pozo Azul - 6C2W1azD1rBs8i715pX3pAHYgtGre4FqTwRNss7oKtSvgnvxT4PhSZc](../../Assets/fe653ac1e5fa9859df37a5dcd21b2a74820d96eaf70fd2c4a1bd81f4fec41991.jpg)
-
-# References
+## References
 
 - [Cave Atlas](http://www.caveatlas.com/systems/system.asp?ID=660&co=ES)

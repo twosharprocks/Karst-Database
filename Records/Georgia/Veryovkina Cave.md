@@ -1,14 +1,7 @@
 ---
 title: Veryovkina Cave
-created: 2023-08-07
-updated: 2026-10-29
-status: seed
-tags:
-  - caving
+catalog-type: cave
 feature_type: Cave
-latitude: 43.41556000000003
-longitude: 40.35639000000003
-suburb: გაგრა
 aliases:
   - Verëvkina Cave
   - Вериовкин иҳаԥы
@@ -16,17 +9,26 @@ aliases:
   - S-115
   - P1-7
 region: "[[Georgia]]"
-cavedb: https://app.cavedb.net/share/ba70c4fb-b776-44ed-ba87-d36cabe17b18.html
-catalog-type: cave
-altitude: 2626 m
+suburb: გაგრა
 address: გაგრა, GEO
-data_quality_notes: "The opening comparison describes Krubera Cave. The stored altitude and the quoted Veryovkina entrance elevation disagree and remain unverified."
+latitude: 43.41556000000003
+longitude: 40.35639000000003
+altitude: 2626 m
 goes_to_water: "Yes"
+data_quality_notes: "The opening comparison describes Krubera Cave. The stored altitude and the quoted Veryovkina entrance elevation disagree and remain unverified."
+cavedb: https://app.cavedb.net/share/ba70c4fb-b776-44ed-ba87-d36cabe17b18.html
+tags:
+  - caving
+status: seed
+created: 2023-08-07
+updated: 2026-10-29
 ---
 
-# About
+# Veryovkina Cave
 
-## Comparison: Krubera Cave
+## Overview
+
+### Comparison: Krubera Cave
 
 [Krubera Cave](Krubera%20Cave.md), also known as Voronya Cave, is the second-deepest-known cave on Earth, after the Veryovkina Cave. It is located in the Arabika Massif of the Gagra Range of the Western Caucasus, in the Gagra District of Abkhazia, an occupied region of Georgia ¹. The difference in elevation of the highest cave entrance (Arbaika) and its deepest explored point is 2,199 ± 20 meters (7,215 ± 66 feet) ¹. Ukrainian diver Gennadiy Samokhin extended the cave by diving in the terminal sump to 46 meters' depth in 2007 and then to 52 m in 2012, setting successive world records of 2,191 m and 2,197 m, respectively ¹.
 
@@ -35,15 +37,39 @@ goes_to_water: "Yes"
 3. 5 dive sites to tempt you east - Diving in Ukraine - PADI Blog. https://blog.padi.com/5-dive-sites-to-tempt-you-east-diving-in-ukraine/.
 4. THINGS YOU SHOULD KNOW ABOUT CAVING IN UKRAINE. https://activeukraine.com/ukraine-guide/article/things-you-should-know-about-caving-in-ukraine.
 
-# Additional Notes
+## Details
 
-"Veryovkina is in the Arabika Massif, in the Gagra mountain range of the Western Caucasus, on the pass between the Krepost[3] and Zont[4] mountains, close to the slopes of Mount Krepost. Its entrance is 2,285 metres (7,497 ft) above sea level.[5] The entrance of the cave has a cross section of 3 m × 4 m (9.8 ft × 13.1 ft), and the depth of the entrance shaft is 32 metres (105 ft)."
+### Identification
 
-# Images
+- **Feature type:** Cave
+- **Aliases:** Verëvkina Cave; Вериовкин иҳаԥы; veriovk'inis mghvime; S-115; P1-7
+
+### Location
+
+- **Region:** Georgia
+- **Suburb:** გაგრა
+- **Address:** გაგრა, GEO
+- **Latitude:** 43.41556
+- **Longitude:** 40.35639
+- **Altitude:** 2626 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Sources and verification
+
+- **Data quality notes:** The opening comparison describes Krubera Cave. The stored altitude and the quoted Veryovkina entrance elevation disagree and remain unverified.
+
+## Images
 
 - [Veryovkina Cave - Verëvkina_cave_-_profile_with_surface](../../Assets/95b471c45b6f14b4d8d7a3278d387af7c2e9bc7778330b372fbf2cb9b85b1519.svg)
 - [Veryovkina Cave - План_English_(сер)](../../Assets/d30d0f3bc2b936e626b10d1acd827c60f29f7b2ca3e6039812e6c50217051986.jpg)
 
-# References
+## Notes
+
+"Veryovkina is in the Arabika Massif, in the Gagra mountain range of the Western Caucasus, on the pass between the Krepost[3] and Zont[4] mountains, close to the slopes of Mount Krepost. Its entrance is 2,285 metres (7,497 ft) above sea level.[5] The entrance of the cave has a cross section of 3 m × 4 m (9.8 ft × 13.1 ft), and the depth of the entrance shaft is 32 metres (105 ft)."
+
+## References
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Veryovkina_Cave)

@@ -1,34 +1,68 @@
 ---
 title: "Nuttlar"
-created: 2023-12-12
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Mine"
-latitude: 51.367002000000014
-longitude: 8.43106899999998
+region: "[[Germany]]"
 state: "Nordrhein-Westfalen"
 suburb: "Bestwig"
-region: "[[Germany]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/c0dada27-6114-4f1d-911a-6c2e37278bcb.html"
-catalog-type: "cave"
-altitude: "304 m"
 address: "48A, Briloner Straße, Bestwig, Nordrhein-Westfalen, DEU, 59909"
-cave_rating: "Advanced"
-highest_cave_rating: "Advanced"
+latitude: 51.367002000000014
+longitude: 8.43106899999998
+altitude: "304 m"
 vertical_access: "No"
 goes_to_water: "Yes"
+rating: TDI Full Cave
+cave_rating: "Advanced"
+highest_cave_rating: "Advanced"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/c0dada27-6114-4f1d-911a-6c2e37278bcb.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-12
+updated: 2026-10-13
 ---
 
-# About
+# Nuttlar
+
+## Overview
 
 - [Source](https://www.facebook.com/Bergwerktauchen?mibextid=ZbWKwL)
 
-# Images
+## Details
+
+### Identification
+
+- **Feature type:** Mine
+
+### Location
+
+- **Region:** Germany
+- **State:** Nordrhein-Westfalen
+- **Suburb:** Bestwig
+- **Address:** 48A, Briloner Straße, Bestwig, Nordrhein-Westfalen, DEU, 59909
+- **Latitude:** 51.367002
+- **Longitude:** 8.431069
+- **Altitude:** 304 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Images
 
 - [Nuttlar - Image 05](../../Assets/36f429fcd9bd9b27869aa50b6f959815038e43414748b9f1b3fb45fc09ee7d8a.jpg)
 - [Nuttlar - Image 08](../../Assets/9d24bb494dd500a2844d3af9b6e722d79df0f3aa626feb6ccf7dbfb6b79fc278.jpg)

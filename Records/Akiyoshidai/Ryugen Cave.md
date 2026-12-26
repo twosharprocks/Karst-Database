@@ -1,20 +1,33 @@
 ---
 title: "Ryugen Cave"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Japan]]"
 sub-region: "[[Akiyoshidai]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Ryugen Cave
+
+## Details
+
+### Location
+
+- **Region:** Japan
+- **Subregion:** Akiyoshidai
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 - Ryugen Cave
 
-# References
+## References
 
 - [Akiyoshidai](../Regions/Akiyoshidai.md)

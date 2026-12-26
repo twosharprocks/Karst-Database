@@ -1,27 +1,58 @@
 ---
 title: "Motlow Cave"
-created: 2025-09-30
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 35.286
-longitude: -86.3675
-suburb: "Moore County"
 aliases:
   - "MR7"
 region: "[[United States]]"
-cavedb: "https://app.cavedb.net/share/8e80f56f-780d-4f29-82f7-4c4b534555b4.html"
-catalog-type: "cave"
 sub-region: "[[Tennessee]]"
-altitude: "266 m"
+suburb: "Moore County"
 address: "Unnamed Road, Moore County, Tennessee, USA, 37352"
+latitude: 35.286
+longitude: -86.3675
+altitude: "266 m"
 exploration_potential: "Low"
 disabled_access_potential: "Low"
+cavedb: "https://app.cavedb.net/share/8e80f56f-780d-4f29-82f7-4c4b534555b4.html"
+tags:
+  - caving
+status: seed
+created: 2025-09-30
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Motlow Cave
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** MR7
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Tennessee
+- **Suburb:** Moore County
+- **Address:** Unnamed Road, Moore County, Tennessee, USA, 37352
+- **Latitude:** 35.286
+- **Longitude:** -86.3675
+- **Altitude:** 266 m
+
+### Cave and exploration data
+
+- **Exploration potential:** Low
+
+### Amenities
+
+- **Disabled access potential:** Low
+
+## Images
+
+- [Motlow Cave - Motlow Cave](../../Assets/a1bf771cf34c3cc366e82addb4099c6e82fb64e105c6f6da1c9558046f31858e.jpg)
+
+## Notes
 
 In the fall of 2016, Jason Hardy and I were contacted by the Jack Daniels Distillery about surveying a cave on their property, Motlow Cave. We of course jumped on the wonderful opportunity and enlisted a few of our good friends to help out (Ben Miller, Katie Ingram, Brian Ham, Nicole Miller, Hali Steinmann & Jason Lavender). During September 2016 we surveyed the cave in two trips and made a third to document historical signatures with Marion O Smith and take photos. After we finished our survey, another fellow caver who is also a Tennessee Squire nominated both Jason and I to become Tennessee Squires. The Tennessee Squire Association is a private membership by nomination only and it was created more than 60 years ago to recognize loyal friends of Jack Daniels.
 
@@ -40,10 +71,6 @@ The Brown-Forman Corporation operated the cave as a commercial cave for approxim
 
 Jason with his Motlow Cave map. Motlow Cave sits on the hill above the world-famous Jack Daniel’s Distillery. In 2016, Jason and I were honored with an invitation to map it, a once-in-a-lifetime experience we’ll never forget
 
-# Images
-
-- [Motlow Cave - Motlow Cave](../../Assets/a1bf771cf34c3cc366e82addb4099c6e82fb64e105c6f6da1c9558046f31858e.jpg)
-
-# References
+## References
 
 - [TAG Caver](https://tagcaver.wixsite.com/undergroundearth/single-post/2017/02/08/motlow-cave-lynchburg-tennessee)

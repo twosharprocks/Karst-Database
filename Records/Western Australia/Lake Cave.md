@@ -1,29 +1,61 @@
 ---
 title: "Lake Cave"
-created: 2023-07-27
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: -34.07903400000001
-longitude: 115.02916800000003
-suburb: "Boranup"
 aliases:
   - "Cave Works"
 region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/51c50961-43a1-4e1e-b4c2-268be1f09459.html"
-catalog-type: "cave"
 sub-region: "[[Western Australia]]"
-altitude: "99 m"
+suburb: "Boranup"
 address: "Lake Cave Rd, Boranup, Western Australia, AUS, 6286"
-source: "ExploreParks"
+latitude: -34.07903400000001
+longitude: 115.02916800000003
+altitude: "99 m"
+goes_to_water: "Yes"
 tourism_potential: "High"
 disabled_access_potential: "Medium"
-goes_to_water: "Yes"
+source: "ExploreParks"
+cavedb: "https://app.cavedb.net/share/51c50961-43a1-4e1e-b4c2-268be1f09459.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-27
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Lake Cave
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** Cave Works
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Western Australia
+- **Suburb:** Boranup
+- **Address:** Lake Cave Rd, Boranup, Western Australia, AUS, 6286
+- **Latitude:** -34.079034
+- **Longitude:** 115.029168
+- **Altitude:** 99 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Amenities
+
+- **Tourism potential:** High
+- **Disabled access potential:** Medium
+
+### Sources and verification
+
+- **Source:** ExploreParks
+
+## Notes
 
 "At Cave Works, you can walk through a model of a cave featuring a flowing stream. Interactive touch screens allow visitors to explore subjects such as cave speleothems (formations), bones of our distant past and historical information. Accessible boardwalks lead to a viewing platform where visitors can glimpse into the depths of Lake Cave. There is also a theatrette and tearoom onsite.
 
@@ -41,6 +73,6 @@ Admission fees apply.
 Entry to Leeuwin-Naturaliste National Park is free.
 Toilets - No toilets at this location. Follow Leave No Trace principles.
 
-# References
+## References
 
 - [ExploreParks](https://exploreparks.dbca.wa.gov.au/site/cave-works-and-lake-cave)

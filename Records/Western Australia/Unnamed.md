@@ -1,23 +1,41 @@
 ---
 title: "Unnamed"
-created: 2024-07-23
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Australia]]"
+sub-region: "[[Western Australia]]"
+suburb: "Madura"
+address: "Madura, Western Australia, AUS, 6443"
 latitude: -32.09227200000001
 longitude: 126.51529800000003
-suburb: "Madura"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/018a5821-a506-43c8-ac4f-c593658e9b42.html"
-catalog-type: "cave"
-sub-region: "[[Western Australia]]"
 altitude: "8 m"
-address: "Madura, Western Australia, AUS, 6443"
+cavedb: "https://app.cavedb.net/share/018a5821-a506-43c8-ac4f-c593658e9b42.html"
+tags:
+  - caving
+status: seed
+created: 2024-07-23
+updated: 2026-10-13
 ---
 
-# Images
+# Unnamed
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Western Australia
+- **Suburb:** Madura
+- **Address:** Madura, Western Australia, AUS, 6443
+- **Latitude:** -32.092272
+- **Longitude:** 126.515298
+- **Altitude:** 8 m
+
+## Images
 
 - [Unnamed - Image 30](../../Assets/670a665fc9dc8f18f4a63bb3a708da54022107703d91858c0d4cb6114648109f.jpg)
 - [Unnamed - Image 33](../../Assets/337aff496e83dbf73ac973f46f0f420425a260bdbd3ced6927045b6ff23e3214.jpg)

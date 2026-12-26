@@ -1,29 +1,59 @@
 ---
 title: "Double Spring"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Hillsborough County"
+address: "9271-9299, Harney Rd, Hillsborough County, Florida, USA, 33592"
 latitude: 28.03449999999998
 longitude: -82.34235000000001
-suburb: "Hillsborough County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/ca8f7a20-bc8d-460a-95e2-db944b476d21.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "2 m"
-address: "9271-9299, Harney Rd, Hillsborough County, Florida, USA, 33592"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/ca8f7a20-bc8d-460a-95e2-db944b476d21.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Double Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Hillsborough County
+- **Address:** 9271-9299, Harney Rd, Hillsborough County, Florida, USA, 33592
+- **Latitude:** 28.0345
+- **Longitude:** -82.34235
+- **Altitude:** 2 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

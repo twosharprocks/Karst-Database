@@ -1,36 +1,70 @@
 ---
 title: "Tinkers Cave"
-created: 2024-11-03
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 58.43132801235373
-longitude: -3.0708994902670383
+region: "[[United Kingdom]]"
 state: "Scotland"
 suburb: "Wick"
-region: "[[United Kingdom]]"
-rating: TDI Cavern
-cavedb: "https://app.cavedb.net/share/601a40d3-8289-4204-936b-f7652363131b.html"
-catalog-type: "cave"
-altitude: "14 m"
 address: "3, South Head, Wick, Scotland, GBR, KW1 5"
-cave_rating: "Basic"
-highest_cave_rating: "Cave"
+latitude: 58.43132801235373
+longitude: -3.0708994902670383
+altitude: "14 m"
 vertical_access: "No"
 goes_to_water: "Yes"
+rating: TDI Cavern
+cave_rating: "Basic"
+highest_cave_rating: "Cave"
 water_type: "Salt"
 tidal: "Yes"
+cavedb: "https://app.cavedb.net/share/601a40d3-8289-4204-936b-f7652363131b.html"
+tags:
+  - caving
+status: seed
+created: 2024-11-03
+updated: 2026-10-13
 ---
 
-# About
+# Tinkers Cave
+
+## Overview
 
 Tinker's Cave on the South of Wick bay.
 Big sea cave with a climb to a squeeze that gives access to an inner chamber that's dry and there's just a hint of light. Jetsam evident through most of the outer chamber suggesting storm waves penetrate most of the way in.
 There seems to be confusion about cave dwellers. This is called Tinker's cave on maps and I literature, but photo of the last cave dwellers show a smaller cave on the North of the Bay and the description doesn't fit this cave.
 
-# Images
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United Kingdom
+- **State:** Scotland
+- **Suburb:** Wick
+- **Address:** 3, South Head, Wick, Scotland, GBR, KW1 5
+- **Latitude:** 58.431328
+- **Longitude:** -3.070899
+- **Altitude:** 14 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Cavern
+- **Cave rating:** Basic
+- **Highest recorded cave rating:** Cave
+- **Water type:** Salt
+- **Tidal:** Yes
+
+## Images
 
 - [Tinkers Cave - Image 03](../../Assets/c46ce61fe3da013ee985cd792ec08966071f9a29e9ee3ff5e37c1f62e38671cf.jpg)
 - [Tinkers Cave - Image 01](../../Assets/bc28a1fb63b7e121ca625ceda4101cb8f6b669e7d40efbe8fee525d1e66d0cc3.jpg)

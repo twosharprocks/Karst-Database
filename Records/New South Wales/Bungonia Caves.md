@@ -1,24 +1,26 @@
 ---
 title: "Bungonia Caves"
-created: 2023-06-28
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Australia]]"
+sub-region: "[[New South Wales]]"
+suburb: "Bungonia"
+address: "Bungonia Gorge Walk, Bungonia, New South Wales, AUS, 2580"
 latitude: -34.80337
 longitude: 150.01999
-suburb: "Bungonia"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/cee604f3-7f51-4d76-9a12-346b3053b604.html"
-catalog-type: "cave"
-sub-region: "[[New South Wales]]"
 altitude: "548 m"
-address: "Bungonia Gorge Walk, Bungonia, New South Wales, AUS, 2580"
 source: "NUCC"
+cavedb: "https://app.cavedb.net/share/cee604f3-7f51-4d76-9a12-346b3053b604.html"
+tags:
+  - caving
+status: seed
+created: 2023-06-28
+updated: 2026-10-13
 ---
 
-# About
+# Bungonia Caves
+
+## Overview
 
 More than 190 caves in the region, most well known are:
 [Drum Cave](Drum%20Cave.md)
@@ -30,7 +32,27 @@ B4-5 (Fossil Cave-[Hogans Hole](Hogans%20Hole.md))
 [Acoustic Pot](Acoustic%20Pot.md)
 Hollands Hole
 
-# Additional Notes
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** New South Wales
+- **Suburb:** Bungonia
+- **Address:** Bungonia Gorge Walk, Bungonia, New South Wales, AUS, 2580
+- **Latitude:** -34.80337
+- **Longitude:** 150.01999
+- **Altitude:** 548 m
+
+### Sources and verification
+
+- **Source:** NUCC
+
+## Notes
 
 - **National Parks NSW:** https://www.nationalparks.nsw.gov.au/visit-a-park/parks/bungonia-national-park
 
@@ -39,9 +61,9 @@ Hollands Hole
 
 - **Wikipedia:** https://en.wikipedia.org/wiki/Bungonia_Caves
 
-# Source notes
+## Source notes
 
-## ASF slide images
+### ASF slide images
 
 Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves the catalogue description and links to its source record.
 
@@ -125,6 +147,6 @@ Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves 
 
 <!-- ASF slide images: end -->
 
-# References
+## References
 
 - [NUCC](https://nucc.caves.org.au/locations/bungonia/)

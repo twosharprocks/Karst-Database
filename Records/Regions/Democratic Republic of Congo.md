@@ -1,26 +1,18 @@
 ---
 title: "Democratic Republic of Congo"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Africa]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Democratic Republic of Congo
 
-No records are included in this section of the prepared update.
-
-# Caves
-
-- [Matupi Cave](../Democratic%20Republic%20of%20Congo/Matupi%20Cave.md)
-- [Ngovo cave](../Democratic%20Republic%20of%20Congo/Ngovo%20cave.md)
-- [Thysville Caves](../Democratic%20Republic%20of%20Congo/Thysville%20Caves.md)
-
-# About
+## Overview
 
 [Katanga (Shaba) Plateau](https://en.wikipedia.org/wiki/Katanga_plateau)
 - **Why:** Massive, remote karst regions in southern DRC near the Zambian border.
@@ -30,7 +22,23 @@ No records are included in this section of the prepared update.
 
 [Mbanza-Ngungu](https://en.wikipedia.org/wiki/Mbanza-Ngungu) (aka Thysville/Thysstad)
 
-# Source notes
+## Details
+
+### Location
+
+- **Region:** Africa
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo>
+
+## Caves
+
+- [Matupi Cave](../Democratic%20Republic%20of%20Congo/Matupi%20Cave.md)
+- [Ngovo cave](../Democratic%20Republic%20of%20Congo/Ngovo%20cave.md)
+- [Thysville Caves](../Democratic%20Republic%20of%20Congo/Thysville%20Caves.md)
+
+## Source notes
 
 [La Venta](https://www.laventa.it/it/) Esplorazioni Geografiche - Italian Cavers Doing Annual Expeditions to Congo
 - 2025: [24-June to 08-July (Mbanza Ngungu via Kinshasa)](https://www.laventa.it/it/blog/742-drc-2025-ultimi-giorni-di-esplorazione-nell-area-di-mbanza-ngungu)

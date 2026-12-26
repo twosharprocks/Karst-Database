@@ -1,19 +1,31 @@
 ---
 title: "New South Wales"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "[[Australia]]"
 tags:
   - caving
-region: "[[Australia]]"
-catalog-type: "region"
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# New South Wales
 
-No records are included in this section of the prepared update.
+## Overview
 
-# Caves
+- [Mt Fairy](https://cdg.caves.org.au/CDG-Articles/NSW/OBRIEN-MtFairyMF-1MainCaveNov2020unpublished.pdf)
+- Wee Jaspar
+- Yarrangobilly
+- Cliefden
+- [Blair Athol Mine](https://www.sydneysubaquaclub.com/news/blair-athol-mine-2014/) & [DingoGap.net.au](https://dingogap.net.au/places/blair-athol-no-4-coal-mine)
+
+## Details
+
+### Location
+
+- **Region:** Australia
+
+## Caves
 
 - [Abercrombie Caves](../New%20South%20Wales/Abercrombie%20Caves.md)
 - [Acoustic Pot](../New%20South%20Wales/Acoustic%20Pot.md)
@@ -117,14 +129,6 @@ No records are included in this section of the prepared update.
 - [Wombeyan Caves](../New%20South%20Wales/Wombeyan%20Caves.md)
 - [Yarrangobilly Caves](../New%20South%20Wales/Yarrangobilly%20Caves.md)
 
-# About
-
-- [Mt Fairy](https://cdg.caves.org.au/CDG-Articles/NSW/OBRIEN-MtFairyMF-1MainCaveNov2020unpublished.pdf)
-- Wee Jaspar
-- Yarrangobilly
-- Cliefden
-- [Blair Athol Mine](https://www.sydneysubaquaclub.com/news/blair-athol-mine-2014/) & [DingoGap.net.au](https://dingogap.net.au/places/blair-athol-no-4-coal-mine)
-
-# References
+## References
 
 - [NSWCaveDivingReport2017](../../Assets/e683c3ff93174ef34424e3cf4fb44b9af537230f34c2b6de7aae8b0fac2eb164.pdf)

@@ -1,19 +1,31 @@
 ---
 title: "Buyukdipsiz Cave"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Türkiye-Turkey]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Buyukdipsiz Cave
+
+## Details
+
+### Location
+
+- **Region:** Türkiye-Turkey
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 - Buyukdipsiz Cave (Great Abyss Cave) - https://en.tourturka.com/discover/discover-buyukdipsiz-cave
 
-# References
+## References
 
 - [Türkiye-Turkey](../Regions/T%C3%BCrkiye-Turkey.md)

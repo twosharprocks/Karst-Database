@@ -1,26 +1,53 @@
 ---
 title: "Lettuce Lake Spring"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Tampa"
+address: "7809, US-301, Tampa, Florida, USA, 33637-6781"
 latitude: 28.017911000000026
 longitude: -82.35033299999998
-suburb: "Tampa"
-region: "[[United States]]"
-cavedb: "https://app.cavedb.net/share/dba89024-f6f6-4e76-bfd8-648c994a0e52.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "5 m"
-address: "7809, US-301, Tampa, Florida, USA, 33637-6781"
 goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/dba89024-f6f6-4e76-bfd8-648c994a0e52.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Lettuce Lake Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Tampa
+- **Address:** 7809, US-301, Tampa, Florida, USA, 33637-6781
+- **Latitude:** 28.017911
+- **Longitude:** -82.350333
+- **Altitude:** 5 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 From the intersection of Harney Road and US 301 in Tampa, drive south on US 301 approximately

@@ -1,38 +1,82 @@
 ---
 title: "Ewens Ponds 2"
-created: 2023-02-04
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Sinkhole"
+reference: "L0160"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Eight Mile Creek"
+address: "Ewens Ponds Rd, Eight Mile Creek, South Australia, AUS, 5291"
 latitude: -38.027367
 longitude: 140.79118700000004
-suburb: "Eight Mile Creek"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/5f5d1e83-be0f-490d-8828-a5d2002c20a2.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
 altitude: "2 m"
-address: "Ewens Ponds Rd, Eight Mile Creek, South Australia, AUS, 5291"
-reference: "L0160"
-source: "Forestry SA"
 vertical_access: "No"
-tourism_potential: "High"
-disabled_access_potential: "Low"
 goes_to_water: "Yes"
-maximum_depth: "6 m"
 water_type: "Fresh"
 tidal: "No"
+maximum_depth: "6 m"
 maximum_depth_alternatives:
   - "approx 9m — Cave Diving Down Under; differs from maximum_depth"
+tourism_potential: "High"
+disabled_access_potential: "Low"
+source: "Forestry SA"
 metadata_sources:
   - "maximum_depth_alternatives: Cave Diving Down Under; https://www.cavediving.net.au/index.php/siteinfo/?site=26"
+cavedb: "https://app.cavedb.net/share/5f5d1e83-be0f-490d-8828-a5d2002c20a2.html"
+tags:
+  - caving
+status: seed
+created: 2023-02-04
+updated: 2026-10-13
 ---
 
-# Source notes
+# Ewens Ponds 2
 
-## Lower South East Cave Reference — Page 314
+## Details
+
+### Identification
+
+- **Feature type:** Sinkhole
+- **Reference:** L0160
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Eight Mile Creek
+- **Address:** Ewens Ponds Rd, Eight Mile Creek, South Australia, AUS, 5291
+- **Latitude:** -38.027367
+- **Longitude:** 140.791187
+- **Altitude:** 2 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Water type:** Fresh
+- **Tidal:** No
+- **Maximum depth:** 6 m
+- **Other reported maximum depths:** approx 9m — Cave Diving Down Under; differs from maximum\_depth
+
+### Amenities
+
+- **Tourism potential:** High
+- **Disabled access potential:** Low
+
+### Sources and verification
+
+- **Source:** Forestry SA
+- **Metadata sources:** maximum\_depth\_alternatives: Cave Diving Down Under; https://www.cavediving.net.au/index.php/siteinfo/?site=26
+
+## Source notes
+
+### Lower South East Cave Reference — Page 314
 
 The freshwater spring system known as Ewens Ponds is one of the Lower South East's most popular recreational snorkelling and scuba sites. It consists of three quite large, roughly-circular spring-fed ponds and a smaller, final "fourth pond" which are linked via a series of shallow streams known as "races", and (with the exception of an isolated and much murkier, smaller feature in the swamp to the west) they contain fantastically-clear freshwater and various unusual and rare species of aquatic flora and fauna. The ponds were reportedly discovered sometime just prior to 1878 by a Mr. Thomas Ewens, whose dog chased a kangaroo into the area.
 The entire area surrounding the ponds - including a carpark, a trout farm and open paddocks - was originally a broad, shallow peat bog swamp which was so dense that, back in the early 1900s, it took three weeks for a party of police (who were investigating a murder case) to row from the First Pond to the sea, cutting a rough track through the tea-trees as they went! Between 1938 and the late '40s, the water-table was lowered via an extensive series of drains to provide new land for the settlement of returned World War II soldiers.
@@ -43,12 +87,12 @@ This pond is perhaps the most interesting feature in the system, as it has a sma
 The very clear, open bodies of water and beautiful aquatic growths make Ewens Ponds a unique and ideal photographers' paradise, and a considerable amount of biological research has been un- dertaken at this location. It is one of only a handful of areas of remaining natural vegetation in the entire State, and consequently needs to be respected and protected as much as possible.
 
 
-## Cave Diving Down Under — Ewens Ponds 2
+### Cave Diving Down Under — Ewens Ponds 2
 
 Three water filled shallow dolines located close to the coast. Spring fed. Connected by flowing streamways.  Small cave in third pond.
 
 
-## Trimix Divers — Ewens Ponds 2
+### Trimix Divers — Ewens Ponds 2
 
 Ewens Ponds is a beautiful series of ponds distributed over several hundred metres with strong flow running from pond 1 to 2 to 3 through a series of narrow channels (‘Races”) which eventually flows into the sea some 2-3km distant. It is located on the coast road between Port MacDonnell and Picanninnie Ponds.
 The water is cold, though exceptionally clear and emerges from sand boils in the bottom of the ponds as well as a small cavern in pond number 3. Each year the water flow from the cavern opens it up a little more. With luck this will enable penetration to greater depths and towards the water source.
@@ -58,7 +102,7 @@ A very pleasant experience is to dive this site on a clear, moonless night – t
 
 No qualifications or permits are necessary, just rock up with your dive gear, jump in at the custom built entrance jetty and swim down through the ponds to exit at number 3 where there is a ladder. A path takes you the few hundred metres through undergrowth back to your car.
 
-# References
+## References
 
 - [Lower South East Cave Reference (Horne, 1993)](../../Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/Lower%20South%20East%20Cave%20Reference%20%28Horne%2C%201993%29.pdf)
 - [Cave Diving Down Under — 5L-159-160-161.gif](https://www.cavediving.net.au/images/articles/maps/5L-159-160-161.gif)

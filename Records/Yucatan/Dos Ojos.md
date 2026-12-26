@@ -1,30 +1,61 @@
 ---
 title: Dos Ojos
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: cave
 feature_type: Cave
-latitude: 20.32452999999998
-longitude: -87.39083
+region: "[[Mexico]]"
+sub-region: "[[Yucatan]]"
 state: Quintana Roo
 suburb: Tulum Municipality
-region: "[[Mexico]]"
-rating: TDI Open Water Scuba Diver
-cavedb: https://app.cavedb.net/share/bc3a65ee-55b4-43ea-a957-4e5115dad8bd.html
-catalog-type: cave
-sub-region: "[[Yucatan]]"
-altitude: "11 m"
 address: "Tak Be Ha, Tulum Municipality, Quintana Roo, MEX, 77774"
+latitude: 20.32452999999998
+longitude: -87.39083
+altitude: "11 m"
+goes_to_water: "Yes"
+rating: TDI Open Water Scuba Diver
 cave_rating: "OpenWater"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: https://app.cavedb.net/share/bc3a65ee-55b4-43ea-a957-4e5115dad8bd.html
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Dos Ojos
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Mexico
+- **Subregion:** Yucatan
+- **State:** Quintana Roo
+- **Suburb:** Tulum Municipality
+- **Address:** Tak Be Ha, Tulum Municipality, Quintana Roo, MEX, 77774
+- **Latitude:** 20.32453
+- **Longitude:** -87.39083
+- **Altitude:** 11 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Open Water Scuba Diver
+- **Cave rating:** OpenWater
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from www.cavediving.com.
 

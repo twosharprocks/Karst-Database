@@ -1,20 +1,22 @@
 ---
 title: "Peru"
-created: 2026-09-11
-updated: 2026-10-22
-status: seed
+catalog-type: "region"
+region: "[[South America]]"
 tags:
   - caving
-region: "[[South America]]"
-catalog-type: "region"
+status: seed
+created: 2026-09-11
+updated: 2026-10-22
 ---
 
-# Sub-regions
+# Peru
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
+
+- **Region:** South America
+
+## Caves
 
 - [Tragadero de Parjugsha Grande](../Peru/Tragadero%20de%20Parjugsha%20Grande.md)
-
-# About

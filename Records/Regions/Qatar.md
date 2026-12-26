@@ -1,27 +1,31 @@
 ---
 title: "Qatar"
-created: 2026-09-11
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "Middle East"
 tags:
   - caving
-region: "Middle East"
-catalog-type: "region"
+status: seed
+created: 2026-09-11
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Qatar
 
-No records are included in this section of the prepared update.
+## Overview
 
-# Caves
+Qatar is a parent region used to organise cave notes. More specific administrative locations remain in each cave note's metadata.
+
+## Details
+
+### Location
+
+- **Region:** Middle East
+
+## Caves
 
 - [Dahl Al Misfar Cave](../Qatar/Dahl%20Al%20Misfar%20Cave.md)
 - [Musfur Sinkhole](../Qatar/Musfur%20Sinkhole.md)
 
-# About
-
-Qatar is a parent region used to organise cave notes. More specific administrative locations remain in each cave note's metadata.
-
-# References
+## References
 
 - [Cave Regions](Cave%20Regions.md)

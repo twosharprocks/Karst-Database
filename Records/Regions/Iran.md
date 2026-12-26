@@ -1,20 +1,28 @@
 ---
 title: "Iran"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "Middle East"
 smarttraveller: https://www.smartraveller.gov.au/destinations/middle-east/iran
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Iran
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
+
+- **Region:** Middle East
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/middle-east/iran>
+
+## Caves
 
 - [Deh-Sheikh Cave](../Iran/Deh-Sheikh%20Cave.md)
 - [Katale Khor](../Iran/Katale%20Khor.md)

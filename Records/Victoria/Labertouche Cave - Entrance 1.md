@@ -1,25 +1,48 @@
 ---
 title: "Labertouche Cave - Entrance 1"
-created: 2024-01-06
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+system_name: "Labertouche"
+region: "[[Australia]]"
+sub-region: "[[Victoria]]"
+suburb: "Gentle Annie"
+address: "Labertouche Creek Trak, Gentle Annie, Victoria, AUS, 3833"
 latitude: -38.00446199999999
 longitude: 145.84935599999994
-suburb: "Gentle Annie"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/80aab9e6-364e-4b3f-87dc-bee136db71f8.html"
-catalog-type: "cave"
-sub-region: "[[Victoria]]"
 altitude: "240 m"
-address: "Labertouche Creek Trak, Gentle Annie, Victoria, AUS, 3833"
-system_name: "Labertouche"
 vertical_access: "Yes"
+cavedb: "https://app.cavedb.net/share/80aab9e6-364e-4b3f-87dc-bee136db71f8.html"
+tags:
+  - caving
+status: seed
+created: 2024-01-06
+updated: 2026-10-13
 ---
 
-# Images
+# Labertouche Cave - Entrance 1
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **System name:** Labertouche
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Victoria
+- **Suburb:** Gentle Annie
+- **Address:** Labertouche Creek Trak, Gentle Annie, Victoria, AUS, 3833
+- **Latitude:** -38.004462
+- **Longitude:** 145.849356
+- **Altitude:** 240 m
+
+### Access and warnings
+
+- **Vertical access:** Yes
+
+## Images
 
 - [Labertouche Cave - Entrance 1 - Image 02](../../Assets/037bd4a99c4bf6c6adbca759a26c11fa616aab1f729095f3a673502371ad7b15.jpg)
 - [Labertouche Cave - Entrance 1 - Image 04](../../Assets/9fda03d44231f83c1add67ede7352165e6101aa15ea4c5cb5f5d4f706d2e9a94.jpg)

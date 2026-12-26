@@ -1,29 +1,59 @@
 ---
 title: "Cypress Spring"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Washington County"
+address: "3099-2989, Cypress Springs Rd, Washington County, Florida, USA, 32462"
 latitude: 30.658145999999988
 longitude: -85.684437
-suburb: "Washington County"
-region: "[[United States]]"
-rating: TDI Open Water Scuba Diver
-cavedb: "https://app.cavedb.net/share/653cd467-3914-4c47-8bbc-b311802a0035.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "6 m"
-address: "3099-2989, Cypress Springs Rd, Washington County, Florida, USA, 32462"
+goes_to_water: "Yes"
+rating: TDI Open Water Scuba Diver
 cave_rating: "OpenWater"
 highest_cave_rating: "Basic"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/653cd467-3914-4c47-8bbc-b311802a0035.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Cypress Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Washington County
+- **Address:** 3099-2989, Cypress Springs Rd, Washington County, Florida, USA, 32462
+- **Latitude:** 30.658146
+- **Longitude:** -85.684437
+- **Altitude:** 6 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Open Water Scuba Diver
+- **Cave rating:** OpenWater
+- **Highest recorded cave rating:** Basic
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 This system has a cavern and some cave system.  Although the cave system is
 

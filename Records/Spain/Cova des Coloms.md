@@ -1,25 +1,55 @@
 ---
 title: "Cova des Coloms"
-created: 2023-08-10
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 39.93288899999999
-longitude: 4.038936000000035
+region: "[[Spain]]"
 state: "Illes Balears"
 suburb: "Es Migjorn Gran"
-region: "[[Spain]]"
-cavedb: "https://app.cavedb.net/share/9f3c74ad-19f2-491a-bc25-3a044c1d353a.html"
-catalog-type: "cave"
-altitude: "77 m"
 address: "Es Migjorn Gran, Illes Balears, ESP, 07749"
-source: "Google"
+latitude: 39.93288899999999
+longitude: 4.038936000000035
+altitude: "77 m"
 tourism_potential: "Medium"
+source: "Google"
+cavedb: "https://app.cavedb.net/share/9f3c74ad-19f2-491a-bc25-3a044c1d353a.html"
+tags:
+  - caving
+status: seed
+created: 2023-08-10
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Cova des Coloms
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Spain
+- **State:** Illes Balears
+- **Suburb:** Es Migjorn Gran
+- **Address:** Es Migjorn Gran, Illes Balears, ESP, 07749
+- **Latitude:** 39.932889
+- **Longitude:** 4.038936
+- **Altitude:** 77 m
+
+### Amenities
+
+- **Tourism potential:** Medium
+
+### Sources and verification
+
+- **Source:** Google
+
+## Images
+
+- [Cova des Coloms - 800px-Cova_des_Coloms_es_Migjorn_Gran](../../Assets/e6905c9a411596aac7b406ffd984ebf436473357f7246b1dd0d54cc45409b637.jpg)
+
+## Notes
 
 Huge cave, around 24 meters high, accessed by a trail & believed to be an ancient burial site.
 - **Wikipedia:** https://en.wikipedia.org/wiki/Cova_des_Coloms
@@ -30,10 +60,6 @@ The cave was a burial site in the Talaiotic Period (550-123 ACN).[4] The French 
 
 The cave has been protected since 1966 as a Bien de Interés Cultural, with register number by the Spanish Ministry of Culture RI-51-0003660."
 
-# Images
-
-- [Cova des Coloms - 800px-Cova_des_Coloms_es_Migjorn_Gran](../../Assets/e6905c9a411596aac7b406ffd984ebf436473357f7246b1dd0d54cc45409b637.jpg)
-
-# References
+## References
 
 - [Google](https://goo.gl/maps/SYQvuKXzdENkSpXSA)

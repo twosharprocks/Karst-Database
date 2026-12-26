@@ -1,20 +1,33 @@
 ---
 title: "Cammoo Caves"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Australia]]"
 sub-region: "[[Queensland]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Cammoo Caves
+
+## Details
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Queensland
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 * Cammoo Caves (100m elevation)
 
-# References
+## References
 
 - [Queensland](../Regions/Queensland.md)

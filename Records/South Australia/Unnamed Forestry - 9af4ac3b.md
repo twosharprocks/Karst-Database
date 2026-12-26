@@ -1,24 +1,42 @@
 ---
 title: "Unnamed Forestry - 9af4ac3b"
-created: 2023-07-29
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Comaum"
+address: "Winter Rd, Comaum, South Australia, AUS, 5277"
 latitude: -37.21849399999999
 longitude: 140.91961700000002
-suburb: "Comaum"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/9af4ac3b-71b8-4e74-8334-bd100caa0bb2.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
 altitude: "116 m"
-address: "Winter Rd, Comaum, South Australia, AUS, 5277"
 source: "Forestry"
+cavedb: "https://app.cavedb.net/share/9af4ac3b-71b8-4e74-8334-bd100caa0bb2.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-29
+updated: 2026-10-13
 ---
 
-# Source notes
+# Unnamed Forestry - 9af4ac3b
 
-## Forestry
+## Details
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Comaum
+- **Address:** Winter Rd, Comaum, South Australia, AUS, 5277
+- **Latitude:** -37.218494
+- **Longitude:** 140.919617
+- **Altitude:** 116 m
+
+### Sources and verification
+
+- **Source:** Forestry
+
+## Source notes
+
+### Forestry
 
 Thin Roof: ?, Fence: ?. Dimensions: ?. Features: ?

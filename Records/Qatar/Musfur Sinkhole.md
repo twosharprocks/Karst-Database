@@ -1,25 +1,59 @@
 ---
 title: "Musfur Sinkhole"
-created: 2023-07-01
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Sinkhole"
+region: "[[Qatar]]"
+suburb: "الشيحانية"
+address: "الشيحانية, QAT"
 latitude: 25.17515000000003
 longitude: 51.21117000000004
-suburb: "الشيحانية"
-region: "[[Qatar]]"
-cavedb: "https://app.cavedb.net/share/8e2107cd-31a6-4cb4-bca6-dff6c3924be5.html"
-catalog-type: "cave"
 altitude: "47 m"
-address: "الشيحانية, QAT"
 vertical_access: "No"
-tourism_potential: "Medium"
 goes_to_water: "No"
+tourism_potential: "Medium"
+cavedb: "https://app.cavedb.net/share/8e2107cd-31a6-4cb4-bca6-dff6c3924be5.html"
+tags:
+  - caving
+status: seed
+created: 2023-07-01
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Musfur Sinkhole
+
+## Details
+
+### Identification
+
+- **Feature type:** Sinkhole
+
+### Location
+
+- **Region:** Qatar
+- **Suburb:** الشيحانية
+- **Address:** الشيحانية, QAT
+- **Latitude:** 25.17515
+- **Longitude:** 51.21117
+- **Altitude:** 47 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Goes to water:** No
+
+### Amenities
+
+- **Tourism potential:** Medium
+
+## Images
+
+- [Musfur Sinkhole - History-of-The-Musufur-Sinkhole-in-Qatar-min](../../Assets/70885d364fd8c5a944cfe951e27776f91d44ebe644478c5999558cf7ccc678cc.jpg)
+- [Musfur Sinkhole - Things-To-Do-In-Musfur-Sinkhole-min](../../Assets/1807991e29ea12a0aba918c30b4984a139c6cf8eeeb70849d376eab907451417.jpg)
+
+## Notes
 
 History of The Musufur Sinkhole in Qatar
 The Musufur Sinkhole in Qatar occurs with a geological layer called the Upper Dammam Unit. It was formed with the water created a dissolution layer of gypsum, that led to an overlaying stratum of lime-stone to collapse eventually, like any other Karst caves in the Middle East. A layer of Dolomite fell apart with the size of the chamber underneath. It continues to evolve and will in the future as well. Pieces of rock from the dolomite and limestone layers fall and huge sections of the roof could collapse one fine day.
@@ -44,11 +78,6 @@ The sinkhole has a chain- link fence around it but is open to visitors via a sma
 4. Heaven For Photographers
 5. In case your claustrophobic, don’t look down
 
-# Images
-
-- [Musfur Sinkhole - History-of-The-Musufur-Sinkhole-in-Qatar-min](../../Assets/70885d364fd8c5a944cfe951e27776f91d44ebe644478c5999558cf7ccc678cc.jpg)
-- [Musfur Sinkhole - Things-To-Do-In-Musfur-Sinkhole-min](../../Assets/1807991e29ea12a0aba918c30b4984a139c6cf8eeeb70849d376eab907451417.jpg)
-
-# References
+## References
 
 - [Regency Holidays](https://www.regencyholidays.com/blog/biggest-sinkhole-in-qatar/)

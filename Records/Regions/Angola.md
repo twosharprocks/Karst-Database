@@ -1,26 +1,30 @@
 ---
 title: "Angola"
-created: 2026-09-11
-updated: 2026-09-11
-status: seed
+catalog-type: "region"
+region: "[[Africa]]"
 tags:
   - caving
-region: "[[Africa]]"
-catalog-type: "region"
+status: seed
+created: 2026-09-11
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Angola
 
-No records are included in this section of the prepared update.
-
-# Caves
-
-- [Tchivinguiro](../Angola/Tchivinguiro.md)
-
-# About
+## Overview
 
 Angola is a parent region used to organise cave notes. More specific administrative locations remain in each cave note's metadata.
 
-# References
+## Details
+
+### Location
+
+- **Region:** Africa
+
+## Caves
+
+- [Tchivinguiro](../Angola/Tchivinguiro.md)
+
+## References
 
 - [Cave Regions](Cave%20Regions.md)

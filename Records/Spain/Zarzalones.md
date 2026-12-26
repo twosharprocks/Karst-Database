@@ -1,27 +1,58 @@
 ---
 title: "Zarzalones"
-created: 2023-06-29
-updated: 2026-12-23
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: 36.72181934129594
-longitude: -4.9302273988723755
+region: "[[Spain]]"
 state: "Andalucía"
 suburb: "Yunquera"
-region: "[[Spain]]"
-cavedb: "https://app.cavedb.net/share/fed34201-6517-4396-b347-5b70dd401c63.html"
-catalog-type: "cave"
-altitude: "598 m"
 address: "Yunquera, Andalucía, ESP, 29410"
+latitude: 36.72181934129594
+longitude: -4.9302273988723755
+altitude: "598 m"
 vertical_access: "No"
 exploration_potential: "Medium"
-tourism_potential: "Low"
 goes_to_water: "Yes"
+tourism_potential: "Low"
+cavedb: "https://app.cavedb.net/share/fed34201-6517-4396-b347-5b70dd401c63.html"
+tags:
+  - caving
+status: seed
+created: 2023-06-29
+updated: 2026-12-23
 ---
 
-# Additional Notes
+# Zarzalones
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Spain
+- **State:** Andalucía
+- **Suburb:** Yunquera
+- **Address:** Yunquera, Andalucía, ESP, 29410
+- **Latitude:** 36.721819
+- **Longitude:** -4.930227
+- **Altitude:** 598 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** Medium
+- **Goes to water:** Yes
+
+### Amenities
+
+- **Tourism potential:** Low
+
+## Notes
 
 Access is difficult – a 200m long walk down a 100m high cliff. No entrance fee. The nearest place to park the car is on a private road, and a key is required to open the gates to get there.
 
@@ -54,7 +85,7 @@ Geologically it is located in the Las Nieves Unit (Frontal Units), in the centra
 
 Survey Dive in Zarzalones in south Spain with Black Pearl suits (WX300)
 
-# References
+## References
 
 - [Cave Atlas](http://www.caveatlas.com/systems/system.asp?ID=661&co=ES)
 - [Saved Facebook reel 1](https://www.facebook.com/reel/1204780551576935)

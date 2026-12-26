@@ -1,20 +1,36 @@
 ---
 title: "Jimmie's Cave - Location TBC"
-created: 2023-08-14
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Yalata"
+address: "Yalata, South Australia, AUS, 5690"
 latitude: -31.315606000000002
 longitude: 131.04293699999994
-suburb: "Yalata"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/da6fdb80-be98-460a-b6a8-15719a26ea96.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
 altitude: "63 m"
-address: "Yalata, South Australia, AUS, 5690"
+cavedb: "https://app.cavedb.net/share/da6fdb80-be98-460a-b6a8-15719a26ea96.html"
+tags:
+  - caving
+status: seed
+created: 2023-08-14
+updated: 2026-10-13
 ---
 
+# Jimmie's Cave - Location TBC
 
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Yalata
+- **Address:** Yalata, South Australia, AUS, 5690
+- **Latitude:** -31.315606
+- **Longitude:** 131.042937
+- **Altitude:** 63 m

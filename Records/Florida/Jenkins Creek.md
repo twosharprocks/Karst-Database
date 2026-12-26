@@ -1,29 +1,59 @@
 ---
 title: "Jenkins Creek"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Hernando County"
+address: "6401, County Rd 597, Hernando County, Florida, USA, 34607"
 latitude: 28.521933999999987
 longitude: -82.63433700000002
-suburb: "Hernando County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/5fc6513a-e78c-4824-a82b-6572000329c1.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "0 m"
-address: "6401, County Rd 597, Hernando County, Florida, USA, 34607"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/5fc6513a-e78c-4824-a82b-6572000329c1.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Jenkins Creek
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Hernando County
+- **Address:** 6401, County Rd 597, Hernando County, Florida, USA, 34607
+- **Latitude:** 28.521934
+- **Longitude:** -82.634337
+- **Altitude:** 0 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Jenkins Spring is located inside Hernando Beach Park off Shoal Line Rd. in western Hernando County
 

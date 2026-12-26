@@ -1,26 +1,34 @@
 ---
 title: "Poland"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Europe]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/europe/poland
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Poland
 
-No records are included in this section of the prepared update.
+## Overview
 
-# Caves
+[Kowary Uranium Mine](https://xray-mag.com/content/kowary-uranium-mine-poland)
+
+## Details
+
+### Location
+
+- **Region:** Europe
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/europe/poland>
+
+## Caves
 
 - [Jaskinia Wielka Śnieżna](../Poland/Jaskinia%20Wielka%20%C5%9Anie%C5%BCna.md)
 - [Kowary Uranium Mine](../Poland/Kowary%20Uranium%20Mine.md)
 - [Maria Concordia Mine](../Poland/Maria%20Concordia%20Mine.md)
 - [Marie Agnes Mine](../Poland/Marie%20Agnes%20Mine.md)
-
-# About
-
-[Kowary Uranium Mine](https://xray-mag.com/content/kowary-uranium-mine-poland)

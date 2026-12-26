@@ -1,41 +1,43 @@
 ---
 title: "Graveyard Cave - Main Entrance"
-created: 2023-02-04
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: -37.54158448999999
-longitude: 140.47726458
-suburb: "Mount Burr"
 aliases:
   - "L37"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/1309fd89-2d44-42dd-858a-62be559c823d.html"
-catalog-type: "cave"
-sub-region: "[[South Australia]]"
-altitude: "74 m"
-address: "Mount Burr Rd, Mount Burr, South Australia, AUS, 5279"
 reference: "L0037"
 system_name: "Graveyard"
-source: "Forestry SA"
+region: "[[Australia]]"
+sub-region: "[[South Australia]]"
+suburb: "Mount Burr"
+address: "Mount Burr Rd, Mount Burr, South Australia, AUS, 5279"
+latitude: -37.54158448999999
+longitude: 140.47726458
+altitude: "74 m"
+access_and_warnings: "Forestry - Permit Required"
 vertical_access: "Yes"
-exploration_potential: "High"
-tourism_potential: "Medium"
-goes_to_water: "Yes"
 surveyed_length: "6 m"
-maximum_depth: "1 m"
+exploration_potential: "High"
+goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+maximum_depth: "1 m"
+parking: "Ok"
 has_showers: "No"
 has_toilets: "No"
 has_phone: "No"
-parking: "Ok"
-access_and_warnings: "Forestry - Permit Required"
+tourism_potential: "Medium"
+source: "Forestry SA"
+cavedb: "https://app.cavedb.net/share/1309fd89-2d44-42dd-858a-62be559c823d.html"
+tags:
+  - caving
+status: seed
+created: 2023-02-04
+updated: 2026-10-13
 ---
 
-# About
+# Graveyard Cave - Main Entrance
+
+## Overview
 
 Location checked 23-06-2023 by MW
 Beware bat roosting May-August
@@ -43,21 +45,55 @@ Some confusion in CEGSA map orientation - map from LSECR is 90deg out (L35 and L
 
 2024-DEC: Visited by MW on foot. Found some water but nothing substantial. Saw leads but didn't push far - realised afterwards that only saw the initial chamber, and from map there is considerably more beyond. 10m ladder required for access, and need to return with wetsuit & cave snorkel for proper inspection
 
-# Additional Notes
+## Details
 
-CAVE/KARST FEATURE NUMBERS: 5L35/36/37
-GRAVEYARD CAVE.
-Graveyard Cave is an interesting system located near two old graves on the opposite side of the highway near which Gran Gran Cave and [Quarry Cave](Quarry%20Cave.md) are found. There are three entrance tubes, with two (5L35 and SL.36) close together and the third (5L37) about 30 metres to the north-east, and they have long been known in the area.
-The main cave was originally accessed via the two nearby holes, while the other feature was often jokingly called simply "The [Unnamed Cave](../New%20South%20Wales/Unnamed%20Cave.md) Cave". However, on Easter Saturday in 1976, 5137 formally became part of the same system when noted speleologist Kevin Mott succeeded in digging a low crawlway connection between the two caves. Kevin's humorous Trip Report mentioned that the effort involved "self sacrificing, tortuous, painstaking digging with a jemmy bar...", indicating that it was far from a simple walk-through job!
-The cave is developed off to the north-west area of the main chamber in a series of small horizontal joint-controlled passages which are usually somewhat submerged. This water has made mapping rather difficult, so it is entirely possible that undiscovered extensions lie in wait for those who enjoy rummaging around in freezing, muddy water!
-- **Forestry SA:** L0037, Thin Roof: N, Fence: Y. Dimensions: ?. Features:  old graveyards nearby recently fenced; closest to road.(near L35/36)
-- **Minky Cockshell:** "Yeah when I first went in and we found the lake I got the map from Kevin Mott to see where it went after and the lake wasn't even on the map. Last January we went in past the lake and it's all full of little crawly passages. We didn't have heaps of time to go further but it would be interesting to see where and how far it goes and its obvious the water level is heaps higher than when it was surveyed and there's a whole passage of chest deep water before going up and over to the lake bit. I really like that cave :) good luck!!!"
+### Identification
 
-# Source notes
+- **Feature type:** Cave
+- **Aliases:** L37
+- **Reference:** L0037
+- **System name:** Graveyard
 
-## Lower South East Cave Reference — Page 86
+### Location
 
-# Images
+- **Region:** Australia
+- **Subregion:** South Australia
+- **Suburb:** Mount Burr
+- **Address:** Mount Burr Rd, Mount Burr, South Australia, AUS, 5279
+- **Latitude:** -37.541584
+- **Longitude:** 140.477265
+- **Altitude:** 74 m
+
+### Access and warnings
+
+- **Access notes:** Forestry - Permit Required
+- **Vertical access:** Yes
+
+### Cave and exploration data
+
+- **Surveyed length:** 6 m
+- **Exploration potential:** High
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Water type:** Fresh
+- **Tidal:** No
+- **Maximum depth:** 1 m
+
+### Amenities
+
+- **Parking:** Ok
+- **Showers:** No
+- **Toilets:** No
+- **Phone:** No
+- **Tourism potential:** Medium
+
+### Sources and verification
+
+- **Source:** Forestry SA
+
+## Images
 
 - [L0037 - Graveyard Cave - Main Entrance - Image 14](../../Assets/33e7fbeaf451b96ad0fdc963cfb1f28a63a5748ea751a2eda0f1783ef2e1947c.jpg)
 - [L0037 - Graveyard Cave - Main Entrance - Image 03](../../Assets/0f31c22a309767e9b60aba206904da0a93c67d4ae7012b6cefca087f54eada42.jpg)
@@ -79,6 +115,20 @@ The cave is developed off to the north-west area of the main chamber in a series
 - [L0037 - Graveyard Cave - Main Entrance - Image 11](../../Assets/456ad63d69d59da701d12587e2fbdde393e099bf7c14c4f6ad877c5e21ea09a3.jpg)
 - [L0037 - Graveyard Cave - Main Entrance - Image 15](../../Assets/ca9869748e37c60c4fb1f1645f88d7842037b30a65bfb2019cc8fc68f8521235.jpg)
 
-# References
+## Notes
+
+CAVE/KARST FEATURE NUMBERS: 5L35/36/37
+GRAVEYARD CAVE.
+Graveyard Cave is an interesting system located near two old graves on the opposite side of the highway near which Gran Gran Cave and [Quarry Cave](Quarry%20Cave.md) are found. There are three entrance tubes, with two (5L35 and SL.36) close together and the third (5L37) about 30 metres to the north-east, and they have long been known in the area.
+The main cave was originally accessed via the two nearby holes, while the other feature was often jokingly called simply "The [Unnamed Cave](../New%20South%20Wales/Unnamed%20Cave.md) Cave". However, on Easter Saturday in 1976, 5137 formally became part of the same system when noted speleologist Kevin Mott succeeded in digging a low crawlway connection between the two caves. Kevin's humorous Trip Report mentioned that the effort involved "self sacrificing, tortuous, painstaking digging with a jemmy bar...", indicating that it was far from a simple walk-through job!
+The cave is developed off to the north-west area of the main chamber in a series of small horizontal joint-controlled passages which are usually somewhat submerged. This water has made mapping rather difficult, so it is entirely possible that undiscovered extensions lie in wait for those who enjoy rummaging around in freezing, muddy water!
+- **Forestry SA:** L0037, Thin Roof: N, Fence: Y. Dimensions: ?. Features:  old graveyards nearby recently fenced; closest to road.(near L35/36)
+- **Minky Cockshell:** "Yeah when I first went in and we found the lake I got the map from Kevin Mott to see where it went after and the lake wasn't even on the map. Last January we went in past the lake and it's all full of little crawly passages. We didn't have heaps of time to go further but it would be interesting to see where and how far it goes and its obvious the water level is heaps higher than when it was surveyed and there's a whole passage of chest deep water before going up and over to the lake bit. I really like that cave :) good luck!!!"
+
+## Source notes
+
+### Lower South East Cave Reference — Page 86
+
+## References
 
 - [Lower South East Cave Reference (Horne, 1993)](../../Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/Lower%20South%20East%20Cave%20Reference%20%28Horne%2C%201993%29.pdf)

@@ -1,53 +1,80 @@
 ---
 title: Stafford Road Cave - 5L174
-created: 2025-11-03
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
-region: "[[South Australia]]"
+catalog-type: "cave"
 feature_type: Cave
-latitude: -37.80999400000002
-longitude: 140.66877499999998
-suburb: Compton
 aliases:
   - Crystal Cave
   - Crystal Palace
   - L174
-cavedb: "https://app.cavedb.net/share/f59b17b5-a516-4423-ab4c-bdab5eab5832.html"
-catalog-type: "cave"
-sub-region: "[[Mount Gambier - Lower South East]]"
-altitude: "69 m"
-address: "Siggers Rd, Compton, South Australia, AUS, 5291"
 reference: "L0174"
-source: "Forestry SA"
+region: "[[South Australia]]"
+sub-region: "[[Mount Gambier - Lower South East]]"
+suburb: Compton
+address: "Siggers Rd, Compton, South Australia, AUS, 5291"
+latitude: -37.80999400000002
+longitude: 140.66877499999998
+altitude: "69 m"
+access_and_warnings: "GTFP"
 vertical_access: "Yes"
 exploration_potential: "Medium"
-tourism_potential: "Low"
 goes_to_water: "No"
-access_and_warnings: "GTFP"
+tourism_potential: "Low"
+source: "Forestry SA"
+cavedb: "https://app.cavedb.net/share/f59b17b5-a516-4423-ab4c-bdab5eab5832.html"
+tags:
+  - caving
+status: seed
+created: 2025-11-03
+updated: 2026-10-13
 ---
 
-# About
+# Stafford Road Cave - 5L174
+
+## Overview
 
 15m solution tube with squeeze and drop at the bottom into large dry doline collapse. On further pentetration there is a highly decorated and decorated room which care is needed to not damage.
 
-# Maps
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** Crystal Cave; Crystal Palace; L174
+- **Reference:** L0174
+
+### Location
+
+- **Region:** South Australia
+- **Subregion:** Mount Gambier - Lower South East
+- **Suburb:** Compton
+- **Address:** Siggers Rd, Compton, South Australia, AUS, 5291
+- **Latitude:** -37.809994
+- **Longitude:** 140.668775
+- **Altitude:** 69 m
+
+### Access and warnings
+
+- **Access notes:** GTFP
+- **Vertical access:** Yes
+
+### Cave and exploration data
+
+- **Exploration potential:** Medium
+- **Goes to water:** No
+
+### Amenities
+
+- **Tourism potential:** Low
+
+### Sources and verification
+
+- **Source:** Forestry SA
+
+## Maps
 
 [5L174 - Stafford Road Cave (Horne, 1983) - MAP](../../Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/5L174%20-%20Stafford%20Road%20Cave%20%28Horne%2C%201983%29.jpg)
 
-# Source notes
-
-## Lower South East Cave Reference — Page 338
-
-Stafford Road Cave was named by the author after a visit in 1983 to roughly identify its location relative to a nearby track in a very heavily-forested and bland area. More recently, it has been called the Crystal Palace (see "Crystal Chamber" below) by other visitors, which is perhaps a more suitable and descriptive name.
-The entrance to this fascinating cave is a solution-tube "chimney" about 14 metres deep. The tube is fairly wide and sandy at the surface and it gradually narrows in small steps to about 6 metres, where the harder limestone is reached and the sandy overlying dune material terminates. From here the tube drops almost vertically as a neat but narrow circular tube for another 8 metres onto a small ledge which stands about 2m above the floor. "Larger" cavers could encounter trouble negotiating the lowest areas of the tube, and everybody needs to be careful of sand which blows in or out of it, depending on how the cave is "breathing" at the time.
-Upon reaching the ledge, one can see up a large rockpile collapse to the north, but the main cave in fact actually heads south, cutting back underneath the entrance tube ledge. It then follows a sloping dirt floor for about 10 metres into the start of a low, horizontal passage which contains many flat slabs and a flat ceiling.
-
-After negotiating this low section (between about 0.5 and one metre high) for perhaps 20 metres, one reaches a minor restriction and the start of a steep climb over a major breakdown area. Fortunately for cavers, the collapse has followed the shape of the walls all the way down without blocking off any section, so one can easily climb up to the highest levels of the cave, passing some nice and active decoration along the way. The climb ends in a final stepped chamber which has one of the most beautifully-decorated rooms of all caves in the Mount Gambier region. Its great delicate beauty was what prompted the author to name it the "Crystal Chamber" in 1983, and although the passage does continue for a little bit more (and has a couple of crawly offshoots along the sides), nothing else in the cave compares with this area of active straws, shawls, columns, rimstone pools, cave pearls, stalactites and stalagmites.
-This cave entered CEGSA's Records in the form of some notes by Ian Lewis in December 1971, and because of the damage which was occurring as the feature became more widely known, all access is now prohibited.
-
-# Images
+## Images
 
 - [5L174 - Stafford Road Cave - Image 01](../../Assets/4100aae4621d94683208f763245b8a4c583927a0041642ff8d4dc7e4664f15d8.jpg)
 - [5L174 - Stafford Road Cave - Image 02](../../Assets/fe20f26c0422ebd2fdd9f3873135180346917eb3f161358ca8a68b55029177d1.jpg)
@@ -65,6 +92,17 @@ This cave entered CEGSA's Records in the form of some notes by Ian Lewis in Dece
 - [5L174 - Stafford Road Cave - staff](../../Assets/12f12c4b3aadba96082f0bc635a19f6ab1bb9cf930339f547359a31f1701518f.jpg)
 - [5L174 - Stafford Road Cave - staff2](../../Assets/088bfd035494fd924763b9a056939051d6e0cf89a4e0ad14f646723aca49abde.jpg)
 
-# References
+## Source notes
+
+### Lower South East Cave Reference — Page 338
+
+Stafford Road Cave was named by the author after a visit in 1983 to roughly identify its location relative to a nearby track in a very heavily-forested and bland area. More recently, it has been called the Crystal Palace (see "Crystal Chamber" below) by other visitors, which is perhaps a more suitable and descriptive name.
+The entrance to this fascinating cave is a solution-tube "chimney" about 14 metres deep. The tube is fairly wide and sandy at the surface and it gradually narrows in small steps to about 6 metres, where the harder limestone is reached and the sandy overlying dune material terminates. From here the tube drops almost vertically as a neat but narrow circular tube for another 8 metres onto a small ledge which stands about 2m above the floor. "Larger" cavers could encounter trouble negotiating the lowest areas of the tube, and everybody needs to be careful of sand which blows in or out of it, depending on how the cave is "breathing" at the time.
+Upon reaching the ledge, one can see up a large rockpile collapse to the north, but the main cave in fact actually heads south, cutting back underneath the entrance tube ledge. It then follows a sloping dirt floor for about 10 metres into the start of a low, horizontal passage which contains many flat slabs and a flat ceiling.
+
+After negotiating this low section (between about 0.5 and one metre high) for perhaps 20 metres, one reaches a minor restriction and the start of a steep climb over a major breakdown area. Fortunately for cavers, the collapse has followed the shape of the walls all the way down without blocking off any section, so one can easily climb up to the highest levels of the cave, passing some nice and active decoration along the way. The climb ends in a final stepped chamber which has one of the most beautifully-decorated rooms of all caves in the Mount Gambier region. Its great delicate beauty was what prompted the author to name it the "Crystal Chamber" in 1983, and although the passage does continue for a little bit more (and has a couple of crawly offshoots along the sides), nothing else in the cave compares with this area of active straws, shawls, columns, rimstone pools, cave pearls, stalactites and stalagmites.
+This cave entered CEGSA's Records in the form of some notes by Ian Lewis in December 1971, and because of the damage which was occurring as the feature became more widely known, all access is now prohibited.
+
+## References
 
 - [Lower South East Cave Reference (Horne, 1993)](../../Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/Lower%20South%20East%20Cave%20Reference%20%28Horne%2C%201993%29.pdf)

@@ -1,23 +1,27 @@
 ---
 title: Kalimantan
-created: 2026-06-19
-updated: 2026-09-23
-status: seed
-tags:
-  - caving
+catalog-type: region
 region: "[[Indonesia]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/asia/indonesia
-catalog-type: region
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-09-23
 ---
 
-# Sub-regions
+# Kalimantan
 
-No records are included in this section of the prepared update.
-
-# Caves
-
-No records are included in this section of the prepared update.
-
-# About
+## Overview
 
 Marc Mentens running trips March/April each year
+
+## Details
+
+### Location
+
+- **Region:** Indonesia
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/asia/indonesia>

@@ -1,24 +1,32 @@
 ---
 title: "Ethiopia"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Africa]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/africa/ethiopia
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Ethiopia
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
+
+- **Region:** Africa
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/africa/ethiopia>
+
+## Caves
 
 - [Sof Omar Cave](../Ethiopia/Sof%20Omar%20Cave.md)
 
-# Cave Notes
+## Notes
 
 - [Sof Omar Caves](../Ethiopia/Sof%20Omar%20Cave.md) 
 	- https://en.wikipedia.org/wiki/Sof_Omar_Caves

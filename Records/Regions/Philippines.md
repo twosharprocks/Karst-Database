@@ -1,26 +1,18 @@
 ---
 title: "Philippines"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Asia]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/asia/philippines
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Philippines
 
-- [Samar](Samar.md)
-
-# Caves
-
-- [Enchanted River Cave](../Philippines/Enchanted%20River%20Cave.md)
-- [Paglugaban Cave - Location Estimate](../Philippines/Paglugaban%20Cave%20-%20Location%20Estimate.md)
-- [St.Pauls Underground River Cave](../Philippines/St.Pauls%20Underground%20River%20Cave.md)
-
-# About
+## Overview
 
 - Best Time: November-May (Jan to April are driest)
 - Talk to Dave Tipping
@@ -56,6 +48,26 @@ Samar
 		- https://youtu.be/luZcmvi7dkU?feature=shared
 		- https://www.facebook.com/watch/?v=2150549755056561
 
-# References
+## Details
+
+### Location
+
+- **Region:** Asia
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/asia/philippines>
+
+## Sub-regions
+
+- [Samar](Samar.md)
+
+## Caves
+
+- [Enchanted River Cave](../Philippines/Enchanted%20River%20Cave.md)
+- [Paglugaban Cave - Location Estimate](../Philippines/Paglugaban%20Cave%20-%20Location%20Estimate.md)
+- [St.Pauls Underground River Cave](../Philippines/St.Pauls%20Underground%20River%20Cave.md)
+
+## References
 
 - [Palawan - Instagram](https://www.instagram.com/p/DJmVo08KLKq/)

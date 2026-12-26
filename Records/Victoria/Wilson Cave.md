@@ -1,26 +1,45 @@
 ---
 title: "Wilson Cave"
-created: 2023-08-13
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+system_name: "[[Buchan Caves]]"
+region: "[[Australia]]"
+sub-region: "[[Victoria]]"
+suburb: "Buchan"
+address: "Buchan-Orbost Rd, Buchan, Victoria, AUS, 3885"
 latitude: -37.50186200000002
 longitude: 148.21530600000006
-suburb: "Buchan"
-region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/5643fdcb-728a-43e8-b25a-807fd88a56d3.html"
-catalog-type: "cave"
-sub-region: "[[Victoria]]"
 altitude: "75 m"
-address: "Buchan-Orbost Rd, Buchan, Victoria, AUS, 3885"
-system_name: "[[Buchan Caves]]"
+cavedb: "https://app.cavedb.net/share/5643fdcb-728a-43e8-b25a-807fd88a56d3.html"
+tags:
+  - caving
+status: seed
+created: 2023-08-13
+updated: 2026-10-13
 ---
 
-# Source notes
+# Wilson Cave
 
-## ASF slide images
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **System name:** Buchan Caves
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Victoria
+- **Suburb:** Buchan
+- **Address:** Buchan-Orbost Rd, Buchan, Victoria, AUS, 3885
+- **Latitude:** -37.501862
+- **Longitude:** 148.215306
+- **Altitude:** 75 m
+
+## Source notes
+
+### ASF slide images
 
 Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves the catalogue description and links to its source record.
 

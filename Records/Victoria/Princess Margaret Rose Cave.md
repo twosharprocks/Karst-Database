@@ -1,27 +1,59 @@
 ---
 title: "Princess Margaret Rose Cave"
-created: 2023-04-16
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
-latitude: -37.98907714761475
-longitude: 140.99087476730347
-suburb: "Mumbannar"
 aliases:
   - "G-6"
 region: "[[Australia]]"
-cavedb: "https://app.cavedb.net/share/07e049de-ee42-400a-ba1e-2d29d964c01b.html"
-catalog-type: "cave"
 sub-region: "[[Victoria]]"
-altitude: "37 m"
+suburb: "Mumbannar"
 address: "Princess Margaret Rose Caves Rd, Mumbannar, Victoria, AUS, 3304"
+latitude: -37.98907714761475
+longitude: 140.99087476730347
+altitude: "37 m"
 vertical_access: "No"
 tourism_potential: "Medium"
+cavedb: "https://app.cavedb.net/share/07e049de-ee42-400a-ba1e-2d29d964c01b.html"
+tags:
+  - caving
+status: seed
+created: 2023-04-16
+updated: 2026-10-13
 ---
 
-# Additional Notes
+# Princess Margaret Rose Cave
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+- **Aliases:** G-6
+
+### Location
+
+- **Region:** Australia
+- **Subregion:** Victoria
+- **Suburb:** Mumbannar
+- **Address:** Princess Margaret Rose Caves Rd, Mumbannar, Victoria, AUS, 3304
+- **Latitude:** -37.989077
+- **Longitude:** 140.990875
+- **Altitude:** 37 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Amenities
+
+- **Tourism potential:** Medium
+
+## Images
+
+- [Princess Margaret Rose Cave - princess-margaret-rose-cave_gor_r_1235335_1600x900](../../Assets/6e9c2bcda31494bc78d64348d08640ecdc5b8c50949ed1e42185f0acf1c17282.jpg)
+- [Princess Margaret Rose Cave - VGO image PMR cave](../../Assets/46b09c273cf65396210eead9e0d4925934082fc825eb0771b9749147fbca61cc.jpg)
+
+## Notes
 
 Project status
 Princess Margaret Rose Cave is currently closed to the public. Essential safety works including new cave lighting, painting the visitor centre and electrical systems are complete. Work is continuing to upgrade toilets and the wastewater system.
@@ -75,11 +107,6 @@ Parks Victoria is looking for a tour provider at the Princess Margaret Rose Cave
 "The cave is not large when compared to Buchan caves in eastern Victoria, as it extends only 500 feet from the entrance. At its deepest point the floor of the cave is approximately 50 feet below the surface."
 - **Visit Melbourne:** https://www.visitmelbourne.com/regions/great-ocean-road/see-and-do/nature-and-wildlife/national-parks-and-reserves/vv-princess-margaret-rose-cave
 
-# Images
-
-- [Princess Margaret Rose Cave - princess-margaret-rose-cave_gor_r_1235335_1600x900](../../Assets/6e9c2bcda31494bc78d64348d08640ecdc5b8c50949ed1e42185f0acf1c17282.jpg)
-- [Princess Margaret Rose Cave - VGO image PMR cave](../../Assets/46b09c273cf65396210eead9e0d4925934082fc825eb0771b9749147fbca61cc.jpg)
-
-# References
+## References
 
 - [Princess Margaret Rose Cave Project](https://www.parks.vic.gov.au/projects/western-victoria/princess-margaret-rose-caves-project)

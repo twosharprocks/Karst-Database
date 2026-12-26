@@ -1,29 +1,59 @@
 ---
 title: "Morrison Springs"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Walton County"
+address: "1499-841, Morrison Springs Rd, Walton County, Florida, USA, 32455"
 latitude: 30.657528000000013
 longitude: -85.90460000000002
-suburb: "Walton County"
-region: "[[United States]]"
-rating: TDI Open Water Scuba Diver
-cavedb: "https://app.cavedb.net/share/d7700f69-9ce1-4dc3-ba27-5aac56c9ac6f.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "8 m"
-address: "1499-841, Morrison Springs Rd, Walton County, Florida, USA, 32455"
+goes_to_water: "Yes"
+rating: TDI Open Water Scuba Diver
 cave_rating: "OpenWater"
 highest_cave_rating: "Basic"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/d7700f69-9ce1-4dc3-ba27-5aac56c9ac6f.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Morrison Springs
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Walton County
+- **Address:** 1499-841, Morrison Springs Rd, Walton County, Florida, USA, 32455
+- **Latitude:** 30.657528
+- **Longitude:** -85.9046
+- **Altitude:** 8 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Open Water Scuba Diver
+- **Cave rating:** OpenWater
+- **Highest recorded cave rating:** Basic
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

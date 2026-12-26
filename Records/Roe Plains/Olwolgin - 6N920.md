@@ -1,58 +1,96 @@
 ---
 title: Olwolgin - 6N920
-created: 2026-06-18
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
-region: "[[Western Australia]]"
-rating: CDAA Advanced Cave, TDI Full Cave
+catalog-type: cave
 feature_type: Cave
+region: "[[Western Australia]]"
+sub-region: "[[Roe Plains]]"
+suburb: Shire of Dundas
+address: Shire of Dundas, Western Australia, AUS, 6443
 latitude: -32.0794656015907
 longitude: 126.53383995904312
-suburb: Shire of Dundas
-cavedb: https://app.cavedb.net/share/864d1f22-80b9-46ab-8ba8-366612e72586.html
-catalog-type: cave
-sub-region: "[[Roe Plains]]"
 altitude: 11 m
-address: Shire of Dundas, Western Australia, AUS, 6443
-cave_rating: "Advanced"
 vertical_access: "No"
 exploration_potential: "Low"
-tourism_potential: "Low"
 goes_to_water: "Yes"
+rating: CDAA Advanced Cave, TDI Full Cave
+cave_rating: "Advanced"
 water_type: "Salt"
 tidal: "No"
 temperature: "16–19 °C"
+tourism_potential: "Low"
+cavedb: https://app.cavedb.net/share/864d1f22-80b9-46ab-8ba8-366612e72586.html
+tags:
+  - caving
+status: seed
+created: 2026-06-18
+updated: 2026-10-13
 ---
 
-# About
+# Olwolgin - 6N920
 
 ## Overview
+
+### Overview
 Located in the vast expanse of the Nullarbor desert, over 2500 km from Melbourne, Australia, lies a hidden gem known as the Olwolgin Cave. This underwater cave system, named after a nearby bluff on the Roe Plain escarpment, is a fascinating destination for adventurous divers and explorers.
 
-## Getting there
+### Getting there
 The journey to Olwolgin Cave is an adventure in itself. It begins with meticulous packing for a road trip to the middle of nowhere. The route takes you through major multilane highways, rolling hills, and farmed greenery, before the landscape gives way to the single-lane highway snaking along the southern coastline of the continent.
 
 After two days of travel, you arrive on the Nullarbor proper, where the Southern Ocean crashes against high limestone cliffs. The entrance to Olwolgin Cave is just a hundred meters from the campsite.
 
-## Unique Features
+### Unique Features
 Olwolgin Cave is unique in its structure, combining sculpted fissures and main conduits. The cave has two separate parts, Upstream on the left and Downstream on the right. It hosts numerous interesting features, including rocks covered in black bacteria, hanging roots, and green tannic water. Many of the passages are very tight and silty, requiring side mount configuration to pass.
 
 The water in the cave has very high salinity, similar to [Nurina Cave - 6N46](Nurina%20Cave%20-%206N46.md). The haloclines produce some amazing visual distortions. Unlike the clear-blue water and huge tunnels of the deep caves above the cliff line, Olwolgin features dark-green water. It a has approximately 2,700m of surveyed passage Upstream and 7,200m of passage Downstream.
 
-## Ecosystem
+### Ecosystem
 Despite its rugged exterior, Olwolgin Cave is a fragile ecosystem. The cave’s beauty and fragility make it a site of great interest for divers and researchers alike. However, the cave’s delicate environment also necessitates careful exploration to preserve its natural features.
 
-## Conclusion
+### Conclusion
 Olwolgin Cave is a testament to the hidden wonders that lie beneath the surface of our planet. Its unique features and fragile ecosystem make it a fascinating destination for divers and nature enthusiasts. As we continue to explore these subterranean marvels, we gain a deeper appreciation for the intricate and delicate balance of our natural world.
 
+## Details
 
-# Maps
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** Western Australia
+- **Subregion:** Roe Plains
+- **Suburb:** Shire of Dundas
+- **Address:** Shire of Dundas, Western Australia, AUS, 6443
+- **Latitude:** -32.079466
+- **Longitude:** 126.53384
+- **Altitude:** 11 m
+
+### Access and warnings
+
+- **Vertical access:** No
+
+### Cave and exploration data
+
+- **Exploration potential:** Low
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** CDAA Advanced Cave, TDI Full Cave
+- **Cave rating:** Advanced
+- **Water type:** Salt
+- **Tidal:** No
+- **Temperature:** 16–19 °C
+
+### Amenities
+
+- **Tourism potential:** Low
+
+## Maps
 
 - [Olwolgin - All - 11784db8-864d1f22](../../Assets/09786a282b2ff3b588e2edfd078443e6ba37547984ecff2e8e3e065fb185bb0a.kml)
 
-# Images
+## Images
 
 - [Olwolgin Cave - ol](../../Assets/bc604610c3e5d0505f1f0d7ff4b373fadf038030f1593967a85a53335f38958c.jpg)
 - [Olwolgin Cave - ol - 02](../../Assets/adabc693b348c3df01c40f3a0385c0bace35a32c06a53dabe407e5284c7da295.jpg)
@@ -72,7 +110,7 @@ Olwolgin Cave is a testament to the hidden wonders that lie beneath the surface 
 - [Olwolgin Cave - Image 06](../../Assets/ce7aac95d98590106f5f15677ab9748a1b22b7197789cfdf220c4e653f83d555.jpg)
 - [Olwolgin Cave - olwolgin2](../../Assets/08487c37f788729c40c1a808c9bbf6216037b0efafcd4a939483e04057eae117.jpg)
 
-# References
+## References
 
 - [6N920 - Olwolgin (DWG, 2022) (A0 size) - MAP](../../Regions/Oceania/Australia/6N%20-%20Nullabor%20and%20Roe%20Plains/Maps/6N920%20-%20Olwolgin%20%28DWG%2C%202022%29%20%28A0%20size%29.pdf)
 - [6N920 - Olwolgin (DWG, 2022) (A0 size - north up)](../../Regions/Oceania/Australia/6N%20-%20Nullabor%20and%20Roe%20Plains/Maps/6N920%20-%20Olwolgin%20%28DWG%2C%202022%29%20%28A0%20size%20-%20north%20up%29.pdf)

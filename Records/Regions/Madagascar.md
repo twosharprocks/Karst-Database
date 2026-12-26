@@ -1,33 +1,41 @@
 ---
 title: "Madagascar"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Africa]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/africa/madagascar
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Madagascar
 
-No records are included in this section of the prepared update.
+## Overview
 
-# Caves
+**Why:** Massive karst regions like the Tsingy de Bemaraha and Ankarana contain hundreds of limestone caves, many barely explored or surveyed. The warm climate and remoteness suggest the potential for flooded sections, especially during the wet season.  
+**Status:** Speleologists have mapped many dry caves, but little to no published cave diving.  
+**Opportunity:** First cave dives, exploration of submerged passages during seasonal floods.
+
+## Details
+
+### Location
+
+- **Region:** Africa
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/africa/madagascar>
+
+## Caves
 
 - [Aven Cave](../Madagascar/Aven%20Cave.md)
 - [Malamanga Cave](../Madagascar/Malamanga%20Cave.md)
 - [Marosakabe cave](../Madagascar/Marosakabe%20cave.md)
 - [Mitoho Cave](../Madagascar/Mitoho%20Cave.md)
 
-# About
-
-**Why:** Massive karst regions like the Tsingy de Bemaraha and Ankarana contain hundreds of limestone caves, many barely explored or surveyed. The warm climate and remoteness suggest the potential for flooded sections, especially during the wet season.  
-**Status:** Speleologists have mapped many dry caves, but little to no published cave diving.  
-**Opportunity:** First cave dives, exploration of submerged passages during seasonal floods.
-
-# Cave Notes
+## Notes
 
 - [Tsimanampetsotsa National Park](https://www.madacaves.com/) 
 	- Aven
@@ -39,7 +47,7 @@ No records are included in this section of the prepared update.
 		- [Insta - Indepth Magazine](https://www.instagram.com/p/DMpHevnx7ii/?img_index=1) 
 	- Anjanamba
 
-# Trips
+## Trips
 
 - Contact 
 	- **Ryan Dart** via Matt Waters
@@ -56,6 +64,6 @@ Fly Perth, Mauritius, Madagascar
 - 17day trip included 6days of travel
 ---
 
-# References
+## References
 
 - [Source](https://www.madacaves.com/)

@@ -1,22 +1,25 @@
 ---
 title: "Byaduk Caves"
-created: 2026-10-27
-updated: 2026-11-03
-status: "seed"
 catalog-type: "region"
+region: "[[Victoria]]"
 tags:
   - caving
-region: "[[Victoria]]"
+status: "seed"
+created: 2026-10-27
+updated: 2026-11-03
 ---
 
-# Sub-regions
+# Byaduk Caves
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
 
-No records are included in this section of the prepared update.
-## ASF slide images
+- **Region:** Victoria
+
+## Caves
+
+### ASF slide images
 
 Images are from the ASF Joe N. Jennings slide catalogue. Each caption preserves the catalogue description and links to its source record.
 

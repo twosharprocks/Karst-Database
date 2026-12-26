@@ -1,20 +1,28 @@
 ---
 title: "Bahamas"
-created: 2026-06-19
-updated: 2026-09-11
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[Central America]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/americas/bahamas
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-09-11
 ---
 
-# Sub-regions
+# Bahamas
 
-No records are included in this section of the prepared update.
+## Details
 
-# Caves
+### Location
+
+- **Region:** Central America
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/americas/bahamas>
+
+## Caves
 
 - [8-Mile Cave - Location TBC](../Bahamas/8-Mile%20Cave%20-%20Location%20TBC.md)
 - [Bellycrawl Cave- Bucket Cave-](../Bahamas/Bellycrawl%20Cave-%20Bucket%20Cave-.md)
@@ -33,6 +41,6 @@ No records are included in this section of the prepared update.
 - [Sawmill Sink](../Bahamas/Sawmill%20Sink.md)
 - [Treasure Cay Blue Hole](../Bahamas/Treasure%20Cay%20Blue%20Hole.md)
 
-# Trips
+## Trips
 
 - Speak to Sam Bennett

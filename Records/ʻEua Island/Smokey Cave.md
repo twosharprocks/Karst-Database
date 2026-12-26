@@ -1,20 +1,33 @@
 ---
 title: "Smokey Cave"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Tonga]]"
 sub-region: "[[ʻEua Island]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Smokey Cave
+
+## Details
+
+### Location
+
+- **Region:** Tonga
+- **Subregion:** ʻEua Island
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 [Smokey Cave ('Eua Island)](https://timelesstonga.com/activities/smokey-cave/)
 
-# References
+## References
 
 - [Tonga](../Regions/Tonga.md)

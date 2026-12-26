@@ -1,20 +1,32 @@
 ---
 title: "Brazil"
-created: 2026-06-19
-updated: 2026-12-24
-status: seed
-tags:
-  - caving
+catalog-type: "region"
 region: "[[South America]]"
 smarttraveller: https://www.smartraveller.gov.au/destinations/americas/brazil
-catalog-type: "region"
+tags:
+  - caving
+status: seed
+created: 2026-06-19
+updated: 2026-12-24
 ---
 
-# Sub-regions
+# Brazil
 
-No records are included in this section of the prepared update.
+## Overview
 
-# Caves
+Contact Joffer Fernandes - d'Iraquara region
+
+## Details
+
+### Location
+
+- **Region:** South America
+
+### Sources and verification
+
+- **Travel advice:** <https://www.smartraveller.gov.au/destinations/americas/brazil>
+
+## Caves
 
 - [Abismo Anhumas](../Brazil/Abismo%20Anhumas.md)
 - [Buraco Das Abelhas](../Brazil/Buraco%20Das%20Abelhas.md)
@@ -36,23 +48,18 @@ No records are included in this section of the prepared update.
 - [Poço Encantado](../Brazil/Po%C3%A7o%20Encantado.md)
 - [Sistema Formoso](../Brazil/Sistema%20Formoso.md)
 
-# About
-
-Contact Joffer Fernandes - d'Iraquara region
-
-# Cave Notes
+## Notes
 
 - Anhumas Abyss (Bonito)
 - [Mimoso Cave](../Brazil/Gruta%20Do%20Mimoso.md) (Bonito)
 	- https://www.instagram.com/p/DKVqLuntaGD/?img_index=1
 
-# Source notes
+## Source notes
 
 SBAE Mapping - https://www.facebook.com/gabriel.hez.54/posts/pfbid02S26UKjGh8tUZd7SFHtRkoT3gZBkgFe96xADZc4kHi7SgbGCaTiEtH91ZSrXwECD1l
 
 Terra Ronca Expedition with [Wolff Diving (Tulum)](https://wolffdiving.com/)
--
 
-# References
+## References
 
 - [Instagram Post](https://www.instagram.com/p/DYaEMQ3RodJ0o1f-F-bPS3lbl5vF1ZeBSjRq6g0/)

@@ -1,29 +1,59 @@
 ---
 title: "Cow Spring"
-created: 2023-12-11
-updated: 2026-10-13
-status: seed
-tags:
-  - caving
+catalog-type: "cave"
 feature_type: "Cave"
+region: "[[United States]]"
+sub-region: "[[Florida]]"
+suburb: "Suwannee County"
+address: "17901, 186th Pl, Suwannee County, Florida, USA, 32060"
 latitude: 30.10629799999998
 longitude: -83.11243999999999
-suburb: "Suwannee County"
-region: "[[United States]]"
-rating: TDI Full Cave
-cavedb: "https://app.cavedb.net/share/821e6ac8-35ed-46d1-b9aa-038c0b5e6744.html"
-catalog-type: "cave"
-sub-region: "[[Florida]]"
 altitude: "15 m"
-address: "17901, 186th Pl, Suwannee County, Florida, USA, 32060"
+goes_to_water: "Yes"
+rating: TDI Full Cave
 cave_rating: "Advanced"
 highest_cave_rating: "Advanced"
-goes_to_water: "Yes"
 water_type: "Fresh"
 tidal: "No"
+cavedb: "https://app.cavedb.net/share/821e6ac8-35ed-46d1-b9aa-038c0b5e6744.html"
+tags:
+  - caving
+status: seed
+created: 2023-12-11
+updated: 2026-10-13
 ---
 
-# Source notes
+# Cow Spring
+
+## Details
+
+### Identification
+
+- **Feature type:** Cave
+
+### Location
+
+- **Region:** United States
+- **Subregion:** Florida
+- **Suburb:** Suwannee County
+- **Address:** 17901, 186th Pl, Suwannee County, Florida, USA, 32060
+- **Latitude:** 30.106298
+- **Longitude:** -83.11244
+- **Altitude:** 15 m
+
+### Cave and exploration data
+
+- **Goes to water:** Yes
+
+### Diving data
+
+- **Recorded rating:** TDI Full Cave
+- **Cave rating:** Advanced
+- **Highest recorded cave rating:** Advanced
+- **Water type:** Fresh
+- **Tidal:** No
+
+## Source notes
 
 Portions of the following information were taken from Florida Geological Survey Bulletin 66.
 

@@ -1,17 +1,30 @@
 ---
 title: "Langun-Gobingob Cave System"
-created: "2026-10-22"
-updated: "2026-10-22"
-status: "seed"
 catalog-type: "cave"
-tags:
-  - caving
 region: "[[Philippines]]"
 sub-region: "[[Samar]]"
 verification: "unverified"
+tags:
+  - caving
+status: "seed"
+created: "2026-10-22"
+updated: "2026-10-22"
 ---
 
-# Notes
+# Langun-Gobingob Cave System
+
+## Details
+
+### Location
+
+- **Region:** Philippines
+- **Subregion:** Samar
+
+### Sources and verification
+
+- **Verification:** unverified
+
+## Notes
 
 - Langun-Gobingob Cave System (aka Calbiga Caves)
 
@@ -19,6 +32,6 @@ verification: "unverified"
 
 - [A Dark night inside Langun Gobingob Cave - Samar](https://www.nomadicexperiences.com/2018/07/spending-dark-night-inside-langun.html)
 
-# References
+## References
 
 - [Philippines](../Regions/Philippines.md)
