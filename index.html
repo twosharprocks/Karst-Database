@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'">
+<title>Karst Database · Caves of the world</title>
+<meta name="description" content="Explore the worldwide cave and karst index by Josh Richards. Browse cave records, regions, maps, surveys and published references.">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#0b292b">
+<link rel="stylesheet" href="site.css"><link rel="icon" href="mark.svg">
+</head><body>
+<header><div class="wrap top"><a class="brand" href="#home"><img src="mark.svg" width="44" alt="">Karst Database</a>
+<nav><a href="#home" id="home">Cave index</a><a href="#places" id="places">Places</a><a href="#about" id="about">About</a></nav>
+<a class="git" href="https://github.com/twosharprocks/Karst-Database">GitHub <span aria-hidden="true">↗</span></a></div></header>
+<main><section class="hero"><div class="wrap">
+<div class="kicker"><i></i> Worldwide karst inventory</div>
+<h1>Caves of the world</h1>
+<p id="subtitle">Search the cave and karst collection.</p></div></section>
+<div class="wrap" id="layout">
+<section id="directory">
+<div class="bar">
+<label class="query"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.4"/><path d="M16 16L22 22"/></svg><input type="search" id="q" aria-label="Search caves, places and notes" placeholder="Search caves, aliases or locations…" autocomplete="off"><kbd>/</kbd></label>
+<label><span>Country</span><select id="country"></select></label>
+<label><span>Region</span><select id="region"></select></label>
+<label><span>Feature</span><select id="feature"></select></label>
+<button id="reset" title="Clear filters" aria-label="Clear filters"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button></div>
+<div id="context"></div>
+<div class="line"><h2 id="count" aria-live="polite"></h2>
+<div class="sort"><span>Sort by</span><select id="order" aria-label="Sort results"><option value="">Name A–Z</option><option value="reverse">Name Z–A</option><option value="country">Country</option><option value="date">Recently updated</option></select></div></div>
+<div class="table"><div class="row head"><span>Site name</span><span>Country</span><span>Region</span><span>Feature</span><span></span></div><div id="list"></div></div>
+<div id="pager"></div></section>
+<section id="atlas" hidden><div class="line"><h2>Browse places</h2><input type="search" id="find" aria-label="Filter places" placeholder="Find a country or region…"></div><div id="countries"></div><h2>Geographic reference pages</h2><div id="pages"></div></section>
+<section id="info" hidden><h2>About the database</h2><p>Josh Richards maintains this index of caves, springs, sinkholes and other karst features. Entries range from short location records to detailed surveys and research notes.</p><p>Search by name or alias, or choose a country to see its regions. Select a site to read the available notes and follow references to the original public record. You can bookmark a filtered search or a record.</p><h3>Using the records</h3><p>Descriptions, access conditions and locations may be incomplete or out of date. Some sensitive details are deliberately withheld. Inclusion does not imply permission to enter or dive. This is a reference catalog, not a navigation or dive-planning guide.</p><a href="https://github.com/twosharprocks/Karst-Database">View the public database on GitHub ↗</a></section>
+<noscript>Enable JavaScript to search, or <a href="https://github.com/twosharprocks/Karst-Database/tree/main/Records">browse the Markdown records</a>.</noscript>
+</div></main>
+<footer><div class="wrap">Karst Database · Josh Richards <a href="#about">About the data</a></div></footer>
+<dialog id="record" aria-labelledby="title"><div class="dock"><button id="back">← Back</button><button id="copy">Copy link</button><button id="close" aria-label="Close record">×</button></div><article id="entry"></article></dialog>
+<script src="catalog.js"></script><script src="app.js"></script>
+</body></html>
